@@ -22,6 +22,7 @@ export interface SafetyQuestion {
   stopGuidance: string
   image?: string // what to look for; path under public/
   alt?: string
+  coveredBy?: string // id of the safety question in the guide before that already asked this
 }
 
 // Readiness questions are yes/no and nudge the verdict, but never stop it.

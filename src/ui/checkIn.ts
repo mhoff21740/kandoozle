@@ -18,11 +18,13 @@ export function renderCheckIn(
   root: HTMLElement,
   job: Job,
   onDone: (answers: Record<string, Answer>) => void,
+  onDanger?: () => void, // a safety "yes" or "not sure", even if the reader then leaves
 ): void {
   const answers: Record<string, Answer> = {}
   let index = 0
 
   function choose(answer: Answer): void {
+    if (job.questions[index].kind === 'safety' && answer !== 'no') onDanger?.()
     answers[job.questions[index].id] = answer
     if (index === job.questions.length - 1) {
       onDone({ ...answers })
@@ -74,5 +76,6 @@ export function renderCheckIn(
     )
   }
 
-  show()
+  if (job.questions.length === 0) onDone({})
+  else show()
 }

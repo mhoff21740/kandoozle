@@ -29,6 +29,7 @@ Copy an existing job file, rename it (for example `toilet-flapper.json`), and ch
 | `variants` | Optional. Versions of the job, picked before the check-in: `id`, `label`, and optional extra `commonMistakes` |
 | `only` | Optional, on a step or tool. The variant ids it's for, like `["wood"]`. Leave it out to show it for every version |
 | `next` | Optional. The job that follows this one: `job` (its `id`) and `label` (the link text). If the next job has variants, they need the same ids as this job's; if it has none, the link goes straight to it |
+| `coveredBy` | Optional, on a safety question. The `id` of the safety question in the guide before (the one whose `next` is this job). A reader who passed it on the same wall confirms these on one screen. Only use it if the earlier question asks everything this one does, or nearly so: the reader answers this wording again, on today's wall |
 
 ### Questions
 

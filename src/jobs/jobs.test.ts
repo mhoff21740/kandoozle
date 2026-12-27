@@ -70,6 +70,18 @@ describe('job files', () => {
       expect(Boolean(job.variants)).toBe(true)
     })
 
+    test('every coveredBy names a safety question about the same hazard in the one guide before it', () => {
+      const covered = job.questions.filter((q) => q.kind === 'safety' && q.coveredBy !== undefined)
+      if (covered.length === 0) return
+      const before = jobFiles.map(([, j]) => j).filter((j) => j.next?.job === job.id)
+      expect(before.length).toBe(1)
+      for (const q of covered) {
+        if (q.kind !== 'safety') continue
+        const earlier = before[0].questions.find((e) => e.id === q.coveredBy)
+        expect(earlier?.kind === 'safety' ? earlier.hazard : undefined, q.id).toBe(q.hazard)
+      }
+    })
+
     test('passes validation with no problems', () => {
       expect(validateJob(job)).toEqual([])
     })

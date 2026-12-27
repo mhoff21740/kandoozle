@@ -1,7 +1,9 @@
 // @vitest-environment jsdom
-import { expect, test } from 'vitest'
+import { beforeEach, expect, test } from 'vitest'
 import { jobs } from './jobs'
 import { renderApp } from './app'
+
+beforeEach(() => localStorage.clear())
 
 function linkCount(root: HTMLElement): number {
   return root.querySelectorAll('a[href^="#/job/"]').length
@@ -111,4 +113,82 @@ test('finishing a variant check-in saves the answers so its result opens', () =>
   expect(window.location.hash).toBe('#/job/fixture/a/result')
   renderApp(root, window.location.hash, [withVariants], store)
   expect(root.textContent).toContain('Fixture: Wood')
+})
+
+// Answers one check-in by tapping buttons; returns how many questions were asked.
+function answer(root: HTMLElement, pick: (heading: string) => string = () => 'No'): number {
+  let asked = 0
+  while (!window.location.hash.endsWith('/result')) {
+    const label = pick(root.querySelector('h1')!.textContent!)
+    const button = Array.from(root.querySelectorAll('button.choice')).find((b) => b.textContent === label)
+    ;(button as HTMLButtonElement).click()
+    asked += 1
+  }
+  return asked
+}
+
+// A fresh in-memory store each time, as after a page reload.
+function open(hash: string): HTMLElement {
+  const root = document.createElement('div')
+  window.location.hash = ''
+  renderApp(root, hash, jobs, new Map())
+  return root
+}
+
+function press(root: HTMLElement, start: string): void {
+  Array.from(root.querySelectorAll('button')).find((b) => b.textContent!.startsWith(start))!.click()
+}
+
+const passInsulation = () => answer(open('#/job/insulate-wall/wood'))
+const HANG = '#/job/hang-drywall/wood'
+const CONFIRM = 'Same wall? Is any of this true today?'
+
+test('after insulating, hanging asks one confirmation and then only the readiness question', () => {
+  passInsulation()
+  const root = open(HANG)
+  expect(root.querySelector('h1')?.textContent).toBe(CONFIRM)
+  expect(root.querySelectorAll('li').length).toBe(6)
+  expect(root.textContent).toContain('Insulate a wall')
+  press(root, 'No, none')
+  expect(answer(root)).toBe(1)
+  expect(window.location.hash).toBe(`${HANG}/result`)
+})
+
+test('the confirmed answers reach the verdict', () => {
+  passInsulation()
+  const store = new Map()
+  const root = document.createElement('div')
+  renderApp(root, HANG, jobs, store)
+  press(root, 'No, none')
+  answer(root)
+  renderApp(root, window.location.hash, jobs, store)
+  expect(root.querySelector('h1')?.textContent).not.toBe('Stop')
+})
+
+test('saying it may not be so asks everything, and keeps asking if the reader leaves', () => {
+  passInsulation()
+  const root = open(HANG)
+  press(root, 'Yes, not sure')
+  expect(root.textContent).toContain('Question 1 of 7')
+  expect(open(HANG).textContent).toContain('Question 1 of 7')
+})
+
+test.each(['#/job/insulate-wall/wood', '#/job/tape-drywall', '#/job/light-switch-replace'])(
+  'one danger answer in %s forgets the earlier check, even if the reader leaves',
+  (hash) => {
+    passInsulation()
+    press(open(hash), 'Not sure')
+    expect(open(HANG).textContent).toContain('Question 1 of 7')
+  },
+)
+
+test('another wall type, or nothing saved, asks everything', () => {
+  expect(open(HANG).textContent).toContain('Question 1 of 7')
+  passInsulation()
+  expect(open('#/job/hang-drywall/metal').textContent).toContain('Question 1 of 7')
+})
+
+test('the tape guide is asked in full after hanging', () => {
+  answer(open(HANG))
+  expect(open('#/job/tape-drywall').textContent).toContain('Question 1 of 5')
 })

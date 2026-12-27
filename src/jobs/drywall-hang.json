@@ -44,6 +44,7 @@
     {
       "id": "wiring",
       "kind": "safety",
+      "coveredBy": "wiring",
       "hazard": "electrical",
       "text": "In the open wall, is any wiring damaged, cut, melted, missing its covering, loose, outside a box where it's joined, or rubbing on a sharp metal edge? Or is there wiring you aren't sure about?",
       "why": "Once the wall is closed you can't see a fault, and it can start a fire inside it.",
@@ -54,6 +55,7 @@
     {
       "id": "pipes",
       "kind": "safety",
+      "coveredBy": "pipes",
       "hazard": "plumbing",
       "text": "Is there a water or drain pipe in this wall that drips, sweats or shows rust or water marks, or new pipe work that hasn't been checked for leaks?",
       "why": "A slow leak behind new drywall rots the wall before you see it.",
@@ -64,6 +66,7 @@
     {
       "id": "gas",
       "kind": "safety",
+      "coveredBy": "gas",
       "hazard": "gas",
       "text": "Is there new or changed gas pipe in this wall that hasn't been tested, or a gas line that is damaged, rusty or loose?",
       "why": "A screw through a gas line can leak gas into the wall.",
@@ -74,6 +77,7 @@
     {
       "id": "damp",
       "kind": "safety",
+      "coveredBy": "damp",
       "hazard": "moisture-mold",
       "text": "Is anything wet or moldy: the framing, the insulation, or a concrete or block wall behind it? Look for stains, white chalky crust, rust or a musty smell.",
       "why": "Closing up a damp wall traps the water. Mold and rot then grow where you can't see them.",
@@ -84,6 +88,7 @@
     {
       "id": "vermiculite",
       "kind": "safety",
+      "coveredBy": "vermiculite",
       "hazard": "asbestos-lead",
       "text": "Is there any loose, pebble-like insulation (gray-brown or silver-gold) anywhere in this wall?",
       "why": "That is vermiculite. The EPA says to assume it contains asbestos.",
@@ -94,6 +99,7 @@
     {
       "id": "framing",
       "kind": "safety",
+      "coveredBy": "framing",
       "hazard": "structural",
       "text": "Is any part of the framing rotted, cracked, crushed, cut through, rusted through or loose from the floor or ceiling?",
       "why": "Drywall hides damage but doesn't fix it, and the wall may be holding up the house.",
