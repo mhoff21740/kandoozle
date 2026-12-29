@@ -300,6 +300,32 @@ li {
   font-weight: 700;
 }
 
+.tick-box {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  min-height: var(--tap);
+  margin-top: 0.5rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tick-box input {
+  width: 1.75rem;
+  height: 1.75rem;
+  margin: 0;
+}
+
+/* The ticked box carries the meaning; the color is only extra help. */
+.steps li.done {
+  background: #d9f0d4;
+}
+
+.steps li.done::before {
+  content: '\2713';
+  border: 2px solid var(--text);
+}
+
 .steps img {
   display: block;
   max-width: 100%;

@@ -57,15 +57,59 @@ function consideredSection(job: Job): HTMLElement[] {
   return [section('What we considered', bulletList(job.notApplicable.map((entry) => `${entry.hazard}: ${entry.reason}`)))]
 }
 
-function stepList(steps: Step[]): HTMLElement {
+export interface Ticks {
+  done: string[] // the wording of each ticked step
+  onChange: (done: string[]) => void
+}
+
+// Only the label toggles the box, so tapping a step's picture does nothing.
+function tickBox(item: HTMLElement, checked: boolean, onToggle: () => void): HTMLInputElement {
+  const box = element('input')
+  box.type = 'checkbox'
+  box.checked = checked
+  item.classList.toggle('done', checked)
+  box.addEventListener('change', () => {
+    item.classList.toggle('done', box.checked)
+    onToggle()
+  })
+  const label = element('label', undefined, 'tick-box')
+  label.append(box, 'Done')
+  item.append(label)
+  return box
+}
+
+// The Steps section. With ticks it adds a box to every step, a count and a way to start again.
+function stepContent(steps: Step[], ticks?: Ticks): HTMLElement[] {
   const list = element('ol', undefined, 'steps')
+  const tally = element('p', undefined, 'tally')
+  const boxes: [string, HTMLInputElement][] = []
+  const count = () => {
+    tally.textContent = `${boxes.filter(([, box]) => box.checked).length} of ${steps.length} done`
+  }
+  const changed = () => {
+    count()
+    ticks!.onChange(boxes.filter(([, box]) => box.checked).map(([text]) => text))
+  }
   for (const step of steps) {
     const item = element('li', step.text)
     if (step.image) item.append(picture(step.image, step.alt ?? ''))
     if (step.caption) item.append(element('p', step.caption, 'caption'))
+    if (ticks) boxes.push([step.text, tickBox(item, ticks.done.includes(step.text), changed)])
     list.append(item)
   }
-  return list
+  if (!ticks) return [list]
+  count()
+  const again = element('button', 'Start again', 'back')
+  again.type = 'button'
+  again.addEventListener('click', () => {
+    if (!window.confirm('Clear all your check marks for this guide?')) return
+    for (const [, box] of boxes) {
+      box.checked = false
+      box.closest('li')!.classList.remove('done')
+    }
+    changed()
+  })
+  return [tally, list, again]
 }
 
 function comparisonBox(comparison: Comparison): HTMLElement {
@@ -87,9 +131,9 @@ function nextLink(next: NonNullable<Job['next']>): HTMLElement {
 }
 
 // How-to sections are for jobs you can try or practice. Not for Stop or Call a pro.
-function howToSections(job: Job): HTMLElement[] {
+function howToSections(job: Job, ticks?: Ticks): HTMLElement[] {
   return [
-    ...(job.steps?.length ? [section('Steps', stepList(job.steps))] : []),
+    ...(job.steps?.length ? [section('Steps', ...stepContent(job.steps, ticks))] : []),
     section('Tools you’ll need (rough cost)', toolList(job.tools)),
     section('A practice step', element('p', job.practiceStep)),
     section('Common mistakes', bulletList(job.commonMistakes), ...(job.comparisons ?? []).map(comparisonBox)),
@@ -98,21 +142,21 @@ function howToSections(job: Job): HTMLElement[] {
   ]
 }
 
-function bodySections(job: Job, decision: Decision): HTMLElement[] {
+function bodySections(job: Job, decision: Decision, ticks?: Ticks): HTMLElement[] {
   if (decision.verdict === 'stop') return stopSections(decision)
   const canDoIt = decision.verdict === 'try-it' || decision.verdict === 'practice-first'
-  return [bulletList(decision.reasons), ...(canDoIt ? howToSections(job) : []), ...consideredSection(job)]
+  return [bulletList(decision.reasons), ...(canDoIt ? howToSections(job, ticks) : []), ...consideredSection(job)]
 }
 
 // Draws the final screen. Stop shows why it's unsafe; Call a pro shows why a pro;
 // Try it and Practice first also show the how-to.
-export function renderVerdict(root: HTMLElement, job: Job, decision: Decision): void {
+export function renderVerdict(root: HTMLElement, job: Job, decision: Decision, ticks?: Ticks): void {
   const start = element('a', 'Start over', 'back')
   start.href = '#/'
   root.replaceChildren(
     element('p', job.title, 'progress'),
     ...verdictHeading(decision),
-    ...bodySections(job, decision),
+    ...bodySections(job, decision, ticks),
     element('p', DISCLAIMER, 'disclaimer'),
     start,
   )

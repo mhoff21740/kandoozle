@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { describe, expect, test } from 'vitest'
+import { describe, expect, vi, test } from 'vitest'
 import { jobs } from '../jobs'
 import type { Decision, Verdict } from '../types'
 import { renderVerdict } from './verdictPage'
@@ -199,5 +199,58 @@ describe('next job link', () => {
 
   test('does not show for a job without one', () => {
     expect(links('try-it', false)).toEqual([])
+  })
+})
+
+describe('step check boxes', () => {
+  const twoSteps = { ...job, steps: [{ text: 'Trim the loose paper.' }, { text: 'Stick on the patch.' }] }
+
+  function drawTicks(done: string[] = [], decision: Decision = practiceDecision) {
+    const root = document.createElement('div')
+    const onChange = vi.fn()
+    renderVerdict(root, twoSteps, decision, { done, onChange })
+    const boxes = () => [...root.querySelectorAll<HTMLInputElement>('ol.steps input[type=checkbox]')]
+    const tally = () => root.querySelector('.tally')?.textContent
+    const again = () => [...root.querySelectorAll('button')].find((b) => b.textContent === 'Start again')!
+    return { root, onChange, boxes, tally, again }
+  }
+
+  test('each step has a Done box, ticked from saved wording', () => {
+    const { boxes, tally } = drawTicks(['Stick on the patch.'])
+    expect(boxes().map((b) => b.checked)).toEqual([false, true])
+    expect(boxes().map((b) => b.closest('li')!.classList.contains('done'))).toEqual([false, true])
+    expect(boxes().map((b) => b.closest('label')!.textContent)).toEqual(['Done', 'Done'])
+    expect(tally()).toBe('1 of 2 done')
+  })
+
+  test('ticking reports the wording', () => {
+    const { boxes, tally, onChange } = drawTicks()
+    boxes()[0].click()
+    expect(onChange).toHaveBeenLastCalledWith(['Trim the loose paper.'])
+    expect(tally()).toBe('1 of 2 done')
+    boxes()[0].click()
+    expect(onChange).toHaveBeenLastCalledWith([])
+  })
+
+  test('saved wording that no longer exists is not counted', () => {
+    expect(drawTicks(['Old wording.']).tally()).toBe('0 of 2 done')
+  })
+
+  test('Start again clears only after a yes', () => {
+    const confirm = vi.spyOn(window, 'confirm').mockReturnValue(false)
+    const { boxes, tally, again, onChange } = drawTicks(['Stick on the patch.'])
+    again().click()
+    expect(onChange).not.toHaveBeenCalled()
+    expect(tally()).toBe('1 of 2 done')
+    confirm.mockReturnValue(true)
+    again().click()
+    expect(onChange).toHaveBeenLastCalledWith([])
+    expect(boxes().some((b) => b.checked)).toBe(false)
+    expect(tally()).toBe('0 of 2 done')
+    confirm.mockRestore()
+  })
+
+  test('stop shows no boxes', () => {
+    expect(drawTicks([], stopDecision).root.querySelector('input')).toBeNull()
   })
 })
