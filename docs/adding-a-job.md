@@ -48,3 +48,7 @@ Run `npm test`. Problems with a job are written in plain English and name the jo
 > toilet-flapper: the hazard 'gas' isn't covered. Add a safety question about it, or add a 'notApplicable' entry with a reason.
 
 An error mentioning `JSON` or `Unexpected token` usually means a missing comma or quote near the line it points to.
+
+## Step wording and saved ticks
+
+A reader's ticks are saved by each step's wording. Rewording a step unticks just that step. Two steps in the same version of a guide must not read the same.

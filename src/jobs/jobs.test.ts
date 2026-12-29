@@ -3,6 +3,7 @@ import { decide } from '../verdict'
 import { validateJob } from '../validateJob'
 import type { Answer, Job } from '../types'
 import { forVariant } from '../variants'
+import { jobs } from '.'
 
 // Loads every job file in this folder, so new jobs are tested automatically.
 const modules = import.meta.glob('./*.json', { eager: true, import: 'default' })
@@ -188,4 +189,14 @@ describe('insulate-wall', () => {
     }
     expect(text).not.toMatch(/\bbatts?\b/i)
   })
+})
+
+// Ticks are matched to steps by their wording (progress.ts).
+test('no version of a guide repeats a step’s wording', () => {
+  for (const job of jobs) {
+    for (const version of job.variants ? job.variants.map((v) => forVariant(job, v.id)!) : [job]) {
+      const texts = (version.steps ?? []).map((step) => step.text)
+      expect(new Set(texts).size, version.title).toBe(texts.length)
+    }
+  }
 })
