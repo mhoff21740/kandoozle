@@ -1,0 +1,243 @@
+{
+  "id": "basement-wall-prep",
+  "title": "Prep a basement wall",
+  "summary": "Take old furring strips and plastic off a concrete or block basement wall, and check it's dry and sound before anything new goes on.",
+  "sources": [
+    "University of Minnesota Agricultural Extension Service, basement moisture publication (taped foil test, 24 to 48 hours): https://conservancy.umn.edu/server/api/core/bitstreams/1c70c7b6-cac7-4ba3-89d3-25f426b0a102/content",
+    "This Old House, how to waterproof a basement (foil test: wet outside means humid air, wet behind means seepage): https://www.thisoldhouse.com/foundations/how-to-waterproof-a-basement",
+    "University of Minnesota Extension, moisture in basements (walls must be dry before insulating, white crust is a sign of moisture): https://extension.umn.edu/moisture-and-mold-indoors/moisture-basements-causes-and-solutions",
+    "U.S. Department of Energy, Building America, basement insulation systems (no plastic sheeting inside basement walls, foam must sit tight to the wall): https://www.energy.gov/sites/default/files/2014/01/f6/1_1a_ba_innov_basementinsulationsystems_011713.pdf",
+    "U.S. EPA, Protect Your Family from Exposures to Asbestos (you can't tell by looking, don't sample it yourself, don't disturb it): https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+    "U.S. EPA, Protect Your Family from Asbestos-Contaminated Vermiculite Insulation: https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation",
+    "U.S. EPA, Lead-Safe Renovations for DIYers (homes built before 1978, professional testing): https://www.epa.gov/lead/lead-safe-renovations-diyers",
+    "U.S. EPA, A Brief Guide to Mold, Moisture and Your Home (N-95, gloves and goggles, when to call a pro): https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+    "CDC/NIOSH, silica at work (keep dust wet, HEPA vacuum, avoid dry sweeping): https://www.cdc.gov/niosh/silica/work/index.html",
+    "HBG Civil, concrete foundation cracks (an engineering firm; hairline is under 1/16 inch, sideways cracks are never normal): https://www.hbgcivil.com/concrete-foundation-cracks-normal-or-serious/",
+    "JLC, efflorescence on block walls (white crust: fix the water first, then a stiff dry brush, no washing): https://www.jlconline.com/how-to/foundations/efflorescence-on-cmu_o"
+  ],
+  "questions": [
+    {
+      "id": "wiring",
+      "kind": "safety",
+      "hazard": "electrical",
+      "text": "Is there any wire, cable, outlet, switch or light on this wall or its strips that a licensed electrician hasn't looked at and said is safe to work around?",
+      "why": "Pulling a strip can tear a cable or loosen a box that is fastened to it.",
+      "stopGuidance": "Call an electrician first. They can take the wiring off the strips, or tell you it's safe to work around. Then come back and answer again.",
+      "image": "signs/old-wiring.webp",
+      "alt": "Two open walls: one with a melted cable showing bare copper, one with an old single wire on a white china knob and through a china tube."
+    },
+    {
+      "id": "pipes",
+      "kind": "safety",
+      "hazard": "plumbing",
+      "text": "Is there any water or drain pipe on this wall or its strips that a plumber hasn't looked at and said is safe to work around, or any pipe that drips or sweats?",
+      "why": "Prying next to a pipe can crack it or pull its joints apart.",
+      "stopGuidance": "Call a plumber first. Have any drip fixed, and ask whether the pipe has to come off the strips. Then come back and answer again.",
+      "image": "signs/leaking-pipe.webp",
+      "alt": "A copper pipe dripping from a stained joint, with a wet patch on the stud below."
+    },
+    {
+      "id": "gas",
+      "kind": "safety",
+      "hazard": "gas",
+      "text": "Is there any gas pipe on this wall, or right against it, that a licensed gas fitter hasn't looked at and said is safe to work around?",
+      "why": "A knock or a tug on a gas pipe can start a leak.",
+      "stopGuidance": "Call a licensed gas fitter first. If you smell gas at any time, leave and call your gas company from outside.",
+      "image": "signs/gas-pipe.webp",
+      "alt": "A rusty gas pipe with a valve, hanging loose from a broken strap."
+    },
+    {
+      "id": "damp",
+      "kind": "safety",
+      "hazard": "moisture-mold",
+      "text": "Does this wall have any water, stains, white chalky crust, musty smell or mold? Or, the last time you looked behind the damp test foil in this guide, was it wet, and that water hasn't been fixed since? (Foil still up, or no test yet? That part is a No.)",
+      "why": "These are signs that water gets in. New foam would hide it, not stop it.",
+      "stopGuidance": "Find and fix where the water comes from first. A basement waterproofing contractor can help. If mold covers more than about a 3 by 3 foot area, call a professional. Once the water is fixed and the wall has stayed dry, ask the contractor to clean off the old marks, then come back and answer again. If you had already done the damp test or the rain check, untick those steps and do them again.",
+      "image": "signs/damp-basement-wall.webp",
+      "alt": "A block basement wall with a dark damp patch, white chalky crust and black mold spots near the floor."
+    },
+    {
+      "id": "coatings",
+      "kind": "safety",
+      "hazard": "asbestos-lead",
+      "text": "On or behind this wall, can you see loose, pebble-like insulation? Or any paint, coating or old glue that hasn't been tested and found free of both lead and asbestos?",
+      "why": "You can't tell either one by looking. Homes built before 1978 may have lead paint. No building year rules out asbestos.",
+      "stopGuidance": "Don't touch, scrape, sweep or vacuum it. Have a certified professional take the samples; the EPA advises against doing it yourself. If either one is found, or if you see pebble-like insulation, keep people out and hire a licensed contractor to deal with it.",
+      "image": "signs/vermiculite.webp",
+      "alt": "Loose gray-brown and gold pebble-like insulation between two studs, spilling onto the floor."
+    },
+    {
+      "id": "wall-sound",
+      "kind": "safety",
+      "hazard": "structural",
+      "text": "Is the wall bowed or leaning, or does it have a crack that is wider than a hairline (1/16 inch), growing, sideways, stair-stepped, or higher on one side, that a structural engineer hasn't checked and said is safe to work on? Or do the strips hold up shelves, cabinets or a ceiling?",
+      "why": "These can mean the wall is moving. And anything the strips hold up can fall when they come off.",
+      "stopGuidance": "For a bowed, leaning or cracked wall, call a structural engineer before you do anything else. If they say it's safe to work on, come back and answer again. If the strips hold something up, have a contractor take it down or support it first.",
+      "image": "signs/cracked-basement-wall.webp",
+      "alt": "A block basement wall bulging inward, with a stair-stepped crack and a wide sideways crack."
+    },
+    {
+      "id": "pry-bar-before",
+      "kind": "readiness",
+      "text": "Have you used a pry bar before?",
+      "why": "Prying the wrong way can break chunks out of the wall."
+    }
+  ],
+  "notApplicable": [],
+  "rules": [
+    {
+      "questionId": "pry-bar-before",
+      "answer": "no",
+      "verdict": "practice-first",
+      "reason": "The pry bar is easy to learn, but it can chip the wall. One strip in a corner is enough to get the feel of it."
+    }
+  ],
+  "defaultVerdict": "try-it",
+  "defaultReason": "Nothing you can see so far says stop, and you've used a pry bar before. You'll check again as the wall is uncovered.",
+  "practiceStep": "When you reach the strips, take off one strip in a corner first. If it's taller than you, have a helper hold it. Go slowly, with a scrap block between the pry bar and the wall. Then look at the wall behind it. If it's chipped, use a wider block and smaller pushes before you do the rest.",
+  "commonMistakes": [
+    "Pulling the plastic down before looking behind it.",
+    "Prying against bare block or concrete, which chips it.",
+    "Grinding off nails or glue. It fills the air with harmful dust.",
+    "Brushing off white crust and carrying on. It's a sign of water.",
+    "Trusting a damp test done in dry weather."
+  ],
+  "goodEnough": "The wall is bare and flat, with no nails sticking out. It stayed dry behind the foil and after hard rain. Nothing on the stop list is there. Small chips and patched nail holes are fine.",
+  "comparisons": [
+    {
+      "caption": "Using the pry bar",
+      "good": "compare/basement-wall-prep-pry-good.webp",
+      "goodAlt": "A pry bar rests on a flat scrap of wood held against the block wall while it lifts a strip.",
+      "bad": "compare/basement-wall-prep-pry-bad.webp",
+      "badAlt": "A pry bar pushes straight against bare block and breaks a chunk out of it."
+    },
+    {
+      "caption": "Leftover nails",
+      "good": "compare/basement-wall-prep-nail-good.webp",
+      "goodAlt": "Seen from the side, a bare wall with no nail sticking out.",
+      "bad": "compare/basement-wall-prep-nail-bad.webp",
+      "badAlt": "Seen from the side, a nail sticks out of the wall and holds a sheet of foam away from it."
+    },
+    {
+      "caption": "Behind the foil after 48 hours",
+      "good": "compare/basement-wall-prep-foil-good.webp",
+      "goodAlt": "A foil square peeled back from a block wall. The wall and the back of the foil are dry.",
+      "bad": "compare/basement-wall-prep-foil-bad.webp",
+      "badAlt": "A foil square peeled back from a block wall. The wall is dark and wet, with drops on the back of the foil."
+    }
+  ],
+  "tools": [
+    { "name": "Flat pry bar", "cost": "$10-$20", "image": "tools/pry-bar.webp" },
+    { "name": "Hammer", "cost": "$10-$25", "image": "tools/hammer.webp" },
+    { "name": "Scrap wood block", "cost": "$0-$5", "note": "Goes between the pry bar and the wall.", "image": "tools/scrap-board.webp" },
+    { "name": "Utility knife with spare blades", "cost": "$8-$15", "image": "tools/utility-knife.webp" },
+    { "name": "Screwdrivers", "cost": "$10-$20", "note": "Only if your strips are held on with screws.", "image": "tools/screwdrivers.webp" },
+    { "name": "N95 mask with two straps, safety glasses and heavy gloves", "cost": "$20-$40", "note": "Look for \"NIOSH\" and \"N95\" printed on the mask.", "image": "tools/n95-gear.webp" },
+    { "name": "Plastic sheeting and heavy trash bags", "cost": "$15-$30", "note": "The sheeting is for the floor only.", "image": "tools/plastic-and-bags.webp" },
+    { "name": "Non-contact voltage tester", "cost": "$15-$30", "image": "tools/voltage-tester.webp" },
+    { "name": "Painter's tape", "cost": "$4-$8", "note": "To hold the breakers off.", "image": "tools/painters-tape.webp" },
+    { "name": "Battery work light", "cost": "$15-$30", "image": "tools/work-light.webp" },
+    { "name": "Aluminum foil and duct tape", "cost": "$8-$15", "note": "For the damp test.", "image": "tools/foil-and-tape.webp" },
+    { "name": "Spray bottle", "cost": "$3-$6", "image": "tools/spray-bottle.webp" },
+    { "name": "Vacuum with a HEPA filter", "cost": "$100-$300", "note": "Ask a tool rental shop first. An ordinary vacuum blows fine dust back out.", "image": "tools/hepa-vacuum.webp" },
+    { "name": "Masonry patch and putty knife", "cost": "$15-$30", "image": "tools/masonry-patch.webp" },
+    { "name": "Long level or straight board", "cost": "$0-$40", "image": "tools/level-and-board.webp" },
+    { "name": "Dehumidifier", "cost": "$150-$300", "note": "Only if the damp test shows humid air.", "image": "tools/dehumidifier.webp" },
+    { "name": "Sturdy step stool", "cost": "$20-$40", "image": "tools/step-stool.webp" }
+  ],
+  "steps": [
+    {
+      "text": "Know the words, and check this guide fits. Furring strips are flat pieces of wood fixed to the wall. Block is a wall built from big hollow concrete blocks. A hairline crack is thinner than 1/16 inch. This guide is only for a basement wall of block or poured concrete, with the strips and plastic already in view. It isn't for wood-framed walls, walls above ground, shower or garage walls, or a wall still covered by drywall or paneling. The guide for putting up new foam board isn't ready yet, so this one ends with a bare wall.",
+      "image": "steps/basement-wall-prep/words.webp",
+      "alt": "A block basement wall with upright wood strips and clear plastic behind them, below ground level."
+    },
+    {
+      "text": "Call your building department before you remove anything. Ask three things: do I need a permit, will you want to inspect the bare wall and when, and what do you want behind new foam board on a basement wall? Write down the answers.",
+      "image": "steps/basement-wall-prep/call-office.webp",
+      "alt": "Two hands with a phone and a notepad in front of a block wall with wood strips."
+    },
+    {
+      "text": "Get yourself and the room ready. Wear safety glasses, heavy gloves, long sleeves, sturdy closed shoes with thick soles, and a NIOSH-approved N95 mask that fits tightly, with both straps on. Close the door to the rest of the house. Lay plastic on the floor along the wall and tape it down so you don't trip. Pick one spot for old wood and one for trash bags. Use a sturdy step stool, never a chair or bucket.",
+      "image": "steps/basement-wall-prep/get-ready.webp",
+      "alt": "A person seen from behind in a two-strap mask and gloves, with plastic on the floor and trash bags ready."
+    },
+    {
+      "text": "Turn off the breakers for this part of the basement and tape them off. If one of them also runs a sump pump, a freezer or medical equipment, stop until an electrician has set up safe power for it. Use a battery work light. Test your non-contact voltage tester on something you know is live, then hold it at every box and along every cable on the wall. It must stay silent and dark. Then test it on the live item again to be sure it still works. If it signals on the wall, or you can't be sure it works, stop and call an electrician. It can't read through metal pipe or metal-covered cable, and silence doesn't prove there are no hidden wires. Do this whole check again every time you come back to the job.",
+      "image": "steps/insulate-wall/breakers-off.webp",
+      "alt": "A gloved hand puts blue tape over switched-off breakers in an open breaker panel."
+    },
+    {
+      "text": "First look, before you remove anything. Learn the stop list: water, stains, white crust, a musty smell or mold; any wire or pipe a pro hasn't cleared; loose, pebble-like insulation; paint, coating or glue that hasn't been tested and found free of lead and asbestos; a bowed or leaning wall, or a crack that is wider than a hairline, growing, sideways, stair-stepped, or higher on one side, that a structural engineer hasn't cleared. Now shine the light through the plastic. If you see anything on the list, don't cut. If not, cut one small flap near the top, keeping the blade shallow, and look and smell behind it. If you ever find something on the list, stop, leave it alone, keep people out and call a pro. If something spills out, don't clean it up. If it's a damaged or unexpected wire, leave the breakers off until an electrician says otherwise. If you smell gas, leave and call your gas company from outside. When the pro has finished, tap \"Start over\" at the bottom of this page and pick this guide again before you do any more.",
+      "image": "steps/basement-wall-prep/first-look.webp",
+      "alt": "A gloved hand lifts a small flap cut near the top of the plastic while a light shines behind it.",
+      "caption": "One small flap, near the top."
+    },
+    {
+      "text": "Take the plastic down. Cut it into strips you can manage, with a shallow blade, and roll each one up with the wall side in, so dirt stays inside. If the wall side is wet, stop: water is getting in. Leave any plastic trapped under a strip of wood. It will come off with the wood. Put the rolls straight into a trash bag.",
+      "image": "steps/basement-wall-prep/roll-plastic.webp",
+      "alt": "Gloved hands roll a cut piece of plastic downward with the wall side folded in."
+    },
+    {
+      "text": "Second look. Check everything the plastic was hiding, from floor to ceiling, with the light held close to the wall. Look hardest at the floor line, the corners and around windows and pipes. If you see anything from the stop list in the First look step, stop.",
+      "image": "steps/basement-wall-prep/second-look.webp",
+      "alt": "A work light held close to the floor line of a block wall between two wood strips."
+    },
+    {
+      "text": "If there is old insulation between the strips, take it out now. Only touch fluffy batts or foam board. If it's pebble-like, or you don't know what it is, stop and call a licensed asbestos contractor. Lift batts out gently and bag them right there. If foam is glued on, the glue has to have been tested first. Then take a Third look, at the wall the insulation was hiding, before you pry anything. If you see anything from the stop list, stop. No insulation? Just look again, then tick this step.",
+      "image": "steps/basement-wall-prep/bag-insulation.webp",
+      "alt": "Gloved hands lower a fluffy batt into an open trash bag beside a block wall."
+    },
+    {
+      "text": "Take the strips off, one at a time. Start with one strip in a corner for practice. If a strip is taller than you, have a helper hold it. Look behind each strip as it loosens. If you see a cable, pipe, glue that hasn't been tested, or anything else from the stop list, stop. If it has screws, back them out. If it has nails, slide the flat end of the pry bar behind the strip, right beside a nail. Put the scrap block between the bar and the wall, then push a little at a time and move to the next nail. Never pry on bare block. If it won't move, stop prying and shine the light behind its edges. If you see glue that hasn't been tested, or you can't tell, stop. If there's no glue, split the strip beside the nail with the pry bar and take it off in pieces. Carry each strip to your wood pile, nails pointing down, before you start the next one.",
+      "image": "steps/basement-wall-prep/pry-strip.webp",
+      "alt": "A pry bar behind a wood strip, beside a nail, resting on a scrap block held against the block wall.",
+      "caption": "The scrap block protects the wall."
+    },
+    {
+      "text": "Check the floor and the wood pile. Every strip should lie flat with its nails pointing down, and no loose nails or pieces should be left where you walk. A nail can go straight through a shoe. Ask your local dump how it takes old wood with nails.",
+      "image": "steps/basement-wall-prep/stack-strips.webp",
+      "alt": "A neat pile of old wood strips lying flat with the nails pointing down."
+    },
+    {
+      "text": "Deal with nails left in the wall. Keep your safety glasses on, because these nails can snap and fly. Pull each one with the claw of the hammer, resting it on the scrap block. If it won't come, tap it from the side, then from the other side, until it loosens or snaps off. If a stub still sticks out, mark it with tape and ask a contractor how to get it off. Never grind it: grinding makes dust that harms your lungs.",
+      "image": "steps/basement-wall-prep/pull-nails.webp",
+      "alt": "A hammer claw resting on a scrap block pulls a nail out of a block wall."
+    },
+    {
+      "text": "Deal with old glue. If it hasn't been tested and found free of both lead and asbestos, don't touch it, and stop. If it's tested and safe, use a putty knife to lift off only the bits that are already loose. Never sand or grind it. If a hard lump is left, leave it and ask the foam maker whether it matters. No glue? Tick this step.",
+      "image": "steps/basement-wall-prep/loose-glue.webp",
+      "alt": "A putty knife lifts a loose bit of old glue off a block wall."
+    },
+    {
+      "text": "Fourth look, now the whole wall is bare. Go over all of it slowly with the light. Step back and look along it from one end to see if it bows. If you see anything from the stop list, stop. If it's clear, photograph the whole wall in sections, with a tape measure in each picture. You'll compare against these photos later.",
+      "image": "steps/basement-wall-prep/fourth-look.webp",
+      "alt": "Two hands hold up a phone to photograph a bare block wall."
+    },
+    {
+      "text": "Start the damp test, before the main cleaning and patching. Keep the breakers off for now. Keep the cloth and foil at least 1 foot away from any outlet, switch, light, box or cable. Wipe the dust off a few spots with a damp cloth: low on the wall, halfway up, in the corners, and wherever looks darkest. Let them dry. Tape a square of aluminum foil, about 1 foot wide, over each spot with duct tape, sealing all four sides. If any wire is damaged or waiting for an electrician, leave the power off and call one. If not, turn the power back on now, so nothing in the basement stays off for days. Tick this step, then tap \"Start over\" at the bottom of this page. Wait 48 hours. Then pick this guide again. It will ask you the safety questions again and bring you back here.",
+      "image": "steps/basement-wall-prep/tape-foil.webp",
+      "alt": "Foil squares taped on all four sides, low on a bare block wall, halfway up and in a corner.",
+      "caption": "Seal all four sides."
+    },
+    {
+      "text": "Read the damp test after 48 hours. Look at the front of each square, then peel it off and look at the back and the wall. If it's wet or darker behind any square, stop: water is coming through the wall, and it has to be fixed first. If a square came loose, test that spot again. If only the front is wet, the air is humid: run a dehumidifier, then test again. If the wall has paint or a coating on it, this test can miss damp, so ask a basement waterproofing contractor to check it, and don't tick this step until they say the wall is dry. When every square is dry on both sides, take them all down.",
+      "image": "steps/basement-wall-prep/read-foil.webp",
+      "alt": "A gloved hand peels a foil square back from a block wall to look behind it."
+    },
+    {
+      "text": "Rain check. Don't tick this step until it has rained hard and the wall is still dry. Look the same day and again the day after, low down and in the corners. This can take weeks, and the bare wall is fine while you wait. Don't clean or patch anything yet, because that can hide the signs. If you see any damp, stop.",
+      "image": "steps/basement-wall-prep/rain-check.webp",
+      "alt": "Rain falls past a small basement window while a hand shines a light along the bottom of the bare wall."
+    },
+    {
+      "text": "Clean off and patch the wall. First turn the breakers off, tape them and do the whole tester check again. Put your N95 mask, glasses and gloves back on. If you see white crust, stop: that means water, so don't clean it away. Mist the loose dust lightly with the spray bottle, wipe it up, and let the wall dry. Then vacuum what's left with the HEPA vacuum, plugged into a circuit that is still on, in a dry spot. Don't sweep. Fill nail holes, chips and hairline cracks with masonry patch, and let it cure for as long as the label says. Then hold a long straight board against the wall in several directions. If it rocks or shows a gap, mark the spot and ask the foam maker if it's flat enough. Don't grind it.",
+      "image": "steps/basement-wall-prep/clean-and-patch.webp",
+      "alt": "A putty knife presses gray patch into a nail hole, with a spray bottle and a vacuum on the floor."
+    },
+    {
+      "text": "Last look. Hold the work light close to the wall and compare every section with your photos. If a crack has grown, or there's anything from the stop list, stop. If not, turn the power back on, unless a wire is damaged or waiting for an electrician. Bag the floor plastic with the dust folded inside. The bare wall can stay open for as long as you like. Don't cover it until your building department has answered you, and don't put plastic sheeting back up: it traps water in the wall.",
+      "image": "steps/basement-wall-prep/last-look.webp",
+      "alt": "A clean, bare, patched block wall with a work light shining along it and a hand holding a phone photo beside it."
+    }
+  ]
+}

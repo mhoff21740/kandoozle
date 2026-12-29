@@ -3,6 +3,7 @@ import { element } from './dom'
 import { icon, type IconName } from './icons'
 
 const JOB_ICONS: Record<string, IconName> = {
+  'basement-wall-prep': 'wall',
   'drywall-cut-fit': 'wall',
   'drywall-patch-hole': 'patch',
   'hang-drywall': 'wall',
