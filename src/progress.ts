@@ -24,7 +24,7 @@ function read(): Record<string, unknown> {
 export function findProgress(key: string): Progress | undefined {
   const entry = read()[key] as Partial<Progress> | undefined
   if (!entry || !Array.isArray(entry.done) || typeof entry.answers !== 'object' || entry.answers === null) return undefined
-  return /^\d{4}-\d{2}-\d{2}$/.test(String(entry.date)) ? (entry as Progress) : undefined
+  return typeof entry.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(entry.date) ? (entry as Progress) : undefined
 }
 
 export function saveProgress(key: string, done: string[], answers: Record<string, Answer>, now = new Date()): void {

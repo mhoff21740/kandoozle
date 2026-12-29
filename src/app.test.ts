@@ -266,6 +266,26 @@ describe('saved progress', () => {
     expect(open(`#/job/${key}`).root.textContent).toContain('Question 1 of')
   })
 
+  test('a safety yes forgets the old answers, even if the reader then leaves', () => {
+    const before = open(`#/job/${key}`)
+    for (const question of guide.questions) before.click(question.kind === 'safety' ? 'No' : 'Yes')
+    boxes(open(`#/job/${key}/result`, before.store).root)[0].click()
+
+    const later = open(`#/job/${key}`, before.store)
+    later.click('Yes or not sure')
+    later.click('Yes') // the first question is a safety one; the reader leaves here
+    expect(guide.questions[0].kind).toBe('safety')
+    expect(boxes(open(`#/job/${key}/result`, before.store).root)).toEqual([])
+    expect(heading(open(`#/job/${key}`, before.store).root)).not.toBe(welcome)
+    expect(findProgress(key)?.done).toEqual([first])
+  })
+
+  test('normal check-in when a saved readiness answer is not yes or no', () => {
+    const readiness = guide.questions.find((q) => q.kind === 'readiness')!
+    saveProgress(key, [first], { ...allNo, [readiness.id]: 'not-sure' })
+    expect(open(`#/job/${key}`).root.textContent).toContain('Question 1 of')
+  })
+
   test('wood ticks do not appear for metal', () => {
     saveProgress('fixture/a', [first], allNo)
     expect(heading(open('#/job/fixture/a', new Map(), [withVariants]).root)).toBe(welcome)

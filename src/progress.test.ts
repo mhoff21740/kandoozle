@@ -33,6 +33,7 @@ test.each([
   '{"a":{"done":"x","answers":{},"date":"2026-12-28"}}',
   '{"a":{"done":[],"answers":null,"date":"2026-12-28"}}',
   '{"a":{"done":[],"answers":{},"date":"soon"}}',
+  '{"a":{"done":[],"answers":{},"date":["2026-12-28"]}}',
 ])('ignores damaged entries: %s', (raw) => {
   localStorage.setItem('nofeardiy-app:progress', raw)
   expect(findProgress('a')).toBeUndefined()

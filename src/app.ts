@@ -28,7 +28,10 @@ const longDate = (date: string) => {
 function canResume(job: Job, saved: Progress): boolean {
   return (
     (job.steps ?? []).some((step) => saved.done.includes(step.text)) &&
-    job.questions.every((q) => (q.kind === 'safety' ? saved.answers[q.id] === 'no' : q.id in saved.answers))
+    job.questions.every((q) => {
+      const answer = saved.answers[q.id]
+      return answer === 'no' || (q.kind === 'readiness' && answer === 'yes')
+    })
   )
 }
 
@@ -40,6 +43,7 @@ function startCheckIn(
   jobs: Job[],
   variantId: string | undefined,
   onDone: (answers: Record<string, Answer>) => void,
+  forget: () => void, // the reader reported a danger, or may have
 ): void {
   const isCovered = (q: Question) => q.kind === 'safety' && q.coveredBy !== undefined
   const ask = (questions: Question[], alreadyNo: Question[]) =>
@@ -53,7 +57,7 @@ function startCheckIn(
         if (next?.questions.some(isCovered) && decide(job, answers).verdict !== 'stop') savePassed(found.id, variantId)
         onDone(answers)
       },
-      clearPassed,
+      forget,
     )
 
   // Read the plain job list: forVariant rewrites the next link.
@@ -71,7 +75,7 @@ function startCheckIn(
     if (noneTrue) {
       ask(job.questions.filter((q) => !isCovered(q)), covered)
     } else {
-      clearPassed()
+      forget()
       ask(job.questions, [])
     }
   })
@@ -97,12 +101,27 @@ export function renderApp(root: HTMLElement, hash: string, jobs: Job[], store: A
       store.set(key, answers)
       window.location.hash = `#/job/${key}/result`
     }
+    // Keeps the ticks, but nothing answered before may open the guide again.
+    const forget = () => {
+      clearPassed()
+      store.delete(key)
+      const done = findProgress(key)?.done
+      if (done) saveProgress(key, done, {})
+    }
     const checkIn = () =>
-      startCheckIn(root, job, found, jobs, route.variantId, (answers) => {
-        const done = findProgress(key)?.done
-        if (done) saveProgress(key, done, answers)
-        finish(answers)
-      })
+      startCheckIn(
+        root,
+        job,
+        found,
+        jobs,
+        route.variantId,
+        (answers) => {
+          const done = findProgress(key)?.done
+          if (done) saveProgress(key, done, answers)
+          finish(answers)
+        },
+        forget,
+      )
     const saved = findProgress(key)
     if (!saved || !canResume(job, saved)) {
       checkIn()
@@ -119,7 +138,7 @@ export function renderApp(root: HTMLElement, hash: string, jobs: Job[], store: A
           resumeKey = key
           finish(saved.answers)
         } else {
-          clearPassed()
+          forget()
           checkIn()
         }
       },
