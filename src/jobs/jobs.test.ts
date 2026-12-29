@@ -213,6 +213,48 @@ describe('basement-wall-prep', () => {
   })
 })
 
+describe('foam-board-wall', () => {
+  const find = (id: string) => jobFiles.map(([, j]) => j).find((j) => j.id === id)!
+  const stepAt = (phrase: string) => find('foam-board-wall').steps!.findIndex((s) => s.text.includes(phrase))
+  const stepText = (phrase: string) => find('foam-board-wall').steps![stepAt(phrase)].text
+
+  test('checks for damp before gluing, seals before the strips, and ends by covering the foam', () => {
+    const order = ['Call your building department', 'Look at the bare wall again', 'Glue the first sheet', 'Seal every joint', 'Turn off the breakers', 'Drill one test hole', 'Put up the strips', 'Cover the foam'].map(stepAt)
+    expect(order).not.toContain(-1)
+    expect(order).toEqual([...order].sort((a, b) => a - b))
+    expect(new Set(order).size).toBe(order.length)
+    expect(order.at(-1)).toBe(find('foam-board-wall').steps!.length - 1)
+  })
+
+  // Figures come from the Johns Manville, Tapcon and DOE papers in the job's sources.
+  test('states the sourced figures', () => {
+    expect(stepText('Buy everything')).toContain('3-1/4 inch screws')
+    expect(stepText('Buy everything')).toContain('3-3/4 inch screws')
+    expect(stepText('Drill one test hole')).toContain('1/4 inch longer than your screw')
+    expect(stepText('Put up the strips')).toContain('no more than 24 inches apart')
+    expect(stepText('Put up the strips')).toContain('1 inch into the wall')
+    expect(stepText('Cover the foam')).toContain('at least 1/2 inch thick')
+    expect(stepText('Seal every joint')).toMatch(/never add plastic/i)
+  })
+
+  test('asks every safety question in full, and drilling experience decides try or practice', () => {
+    const job = find('foam-board-wall')
+    for (const q of job.questions) expect(q).not.toHaveProperty('coveredBy')
+    expect(decide(job, { ...calmAnswers(job), 'drilled-before': 'yes' }).verdict).toBe('try-it')
+    expect(decide(job, calmAnswers(job)).verdict).toBe('practice-first')
+  })
+
+  test('the prep guide leads here, and hang drywall allows for foam behind the strips', () => {
+    expect(find('basement-wall-prep').next?.job).toBe('foam-board-wall')
+    const furring = forVariant(find('hang-drywall'), 'furring')!.steps!.map((s) => s.text).join(' ')
+    expect(furring).toContain('If foam board sits behind the strips')
+    expect(furring).toContain('1/2-inch gap')
+    for (const id of ['wood', 'metal']) {
+      expect(forVariant(find('hang-drywall'), id)!.steps!.map((s) => s.text).join(' ')).not.toContain('foam')
+    }
+  })
+})
+
 // Ticks are matched to steps by their wording (progress.ts).
 test('no version of a guide repeats a step’s wording', () => {
   for (const job of jobs) {

@@ -6,6 +6,7 @@ const JOB_ICONS: Record<string, IconName> = {
   'basement-wall-prep': 'wall',
   'drywall-cut-fit': 'wall',
   'drywall-patch-hole': 'patch',
+  'foam-board-wall': 'wall',
   'hang-drywall': 'wall',
   'insulate-wall': 'wall',
   'light-switch-replace': 'switch',

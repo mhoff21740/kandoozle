@@ -1,0 +1,236 @@
+{
+  "id": "foam-board-wall",
+  "title": "Put up continuous foam board",
+  "summary": "Glue unbroken foam board to a bare, dry basement wall, seal it, and screw wood strips through it so drywall has something to hold on to.",
+  "sources": [
+    "Johns Manville, AP Foil foam board on basement walls, BID-0148 (this method: tight joints, upright wood strips up to 24 inches apart, fasteners every 24 inches and about 1 inch into the wall, 1/2-inch drywall over it, no other vapor barrier): https://jm.com/content/dam/jm/global/en/building-insulation/Files/BI%20Toolbox/BID-0148_AP_Foil_Residential_Installation_Instructions-Below_Grade_Interior_Walls.pdf",
+    "Owens Corning, FOAMULAR NGX installation (clean, dry, flat wall, start in a corner, keep away from chimneys and heat, don't leave it bare): https://www.owenscorning.com/dms/10026629",
+    "Tapcon, installation instructions (screw lengths, drill bits, hole 1/4 inch deeper than the screw, clean the hole, hammer mode off to drive): https://www.buildsite.com/pdf/itwredhead/Tapcon-Anchors-Installation-Instructions-2088905.pdf",
+    "Tapcon, technical notes (hollow block, distance from block edges): https://www.buildsite.com/pdf/itwredhead/Tapcon-Anchors-Technical-Notes-2088748.pdf",
+    "U.S. Department of Energy, Building America, basement insulation systems (no air space behind foam, seal edges and seams, no plastic, 1/2-inch gap between drywall and floor): https://www.energy.gov/sites/default/files/2014/01/f6/1_1a_ba_innov_basementinsulationsystems_011713.pdf",
+    "Pacific Northwest National Laboratory, Building America, insulated basements (strips through foam as a base for drywall, foam must be covered, termite gap): https://basc.pnnl.gov/resource-guides/air-sealed-insulated-basements",
+    "DuPont, foam board on basement walls (foam-safe glue, spray foam safety, the wood at the top of the wall needs its own insulation): https://inspectapedia.com/insulation/Styrofoam-Installation-procedures-for-basement-walls-DuPont.pdf",
+    "CDC/NIOSH, silica at work (concrete dust, HEPA vacuum, no dry sweeping): https://www.cdc.gov/niosh/silica/work/index.html",
+    "U.S. EPA, Protect Your Family from Asbestos-Contaminated Vermiculite Insulation: https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation",
+    "U.S. EPA, Lead-Safe Renovations for DIYers (homes built before 1978, professional testing): https://www.epa.gov/lead/lead-safe-renovations-diyers"
+  ],
+  "questions": [
+    {
+      "id": "wiring",
+      "kind": "safety",
+      "hazard": "electrical",
+      "text": "Is there any wire, cable, outlet, switch or light on this wall that a licensed electrician hasn't looked at and said is safe to cover? Or do you want new ones here that aren't in yet?",
+      "why": "You will drill into this wall. And adding wiring later means tearing out the foam.",
+      "stopGuidance": "Call an electrician first. Tell them foam board and 3/4-inch wood strips are going on the wall, so they can plan the boxes and cables around that. When their work is done and inspected, come back and answer again.",
+      "image": "signs/old-wiring.webp",
+      "alt": "Two open walls: one with a melted cable showing bare copper, one with an old single wire on a white china knob and through a china tube."
+    },
+    {
+      "id": "pipes",
+      "kind": "safety",
+      "hazard": "plumbing",
+      "text": "Is there any water or drain pipe on this wall, or inside it, that a plumber hasn't looked at and said is safe to work around? Or any pipe that drips or sweats?",
+      "why": "A drill can go through a pipe, and foam would hide a leak.",
+      "stopGuidance": "Call a plumber first. Have any drip fixed, and ask whether the pipe can be covered or has to stay in reach. Then come back and answer again.",
+      "image": "signs/leaking-pipe.webp",
+      "alt": "A copper pipe dripping from a stained joint, with a wet patch on the stud below."
+    },
+    {
+      "id": "gas-heat",
+      "kind": "safety",
+      "hazard": "gas",
+      "text": "Is there any gas pipe on this wall that a licensed gas fitter hasn't looked at and said is safe to work around? Or is there a chimney, flue, furnace, water heater or other heater on or close to it?",
+      "why": "Foam board burns, and heat can melt it. A drill or a knock can make a gas pipe leak.",
+      "stopGuidance": "For a gas pipe, call a licensed gas fitter first. For a chimney, flue or heater, ask your building department how far the foam has to stay away and what to use instead. If you smell gas at any time, leave and call your gas company from outside.",
+      "image": "signs/gas-pipe.webp",
+      "alt": "A rusty gas pipe with a valve, hanging loose from a broken strap."
+    },
+    {
+      "id": "damp",
+      "kind": "safety",
+      "hazard": "moisture-mold",
+      "text": "Does this wall or the floor beside it have any water, stains, white chalky crust, musty smell or mold? Or has the wall not yet passed both the damp test and the rain check in the Prep a basement wall guide?",
+      "why": "Foam hides water. It doesn't stop it.",
+      "stopGuidance": "If you haven't done the damp test and the rain check, do them first, using the Prep a basement wall guide. If you see damp, find and fix where the water comes from. A basement waterproofing contractor can help. If mold covers more than about a 3 by 3 foot area, call a professional. Then come back and answer again.",
+      "image": "signs/damp-basement-wall.webp",
+      "alt": "A block basement wall with a dark damp patch, white chalky crust and black mold spots near the floor."
+    },
+    {
+      "id": "coatings",
+      "kind": "safety",
+      "hazard": "asbestos-lead",
+      "text": "Does this wall have any paint, coating or old glue that hasn't been tested and found free of both lead and asbestos? Or can you see any loose, pebble-like insulation, which is sometimes poured inside block walls?",
+      "why": "Drilling turns whatever is there into dust. You can't tell by looking whether it's safe.",
+      "stopGuidance": "Don't drill, scrape, sweep or vacuum it. Have a certified professional take the samples. If either one is found, or if you see pebble-like insulation, keep people out and hire a licensed contractor to deal with it.",
+      "image": "signs/vermiculite.webp",
+      "alt": "Loose gray-brown and gold pebble-like insulation between two studs, spilling onto the floor."
+    },
+    {
+      "id": "wall-sound",
+      "kind": "safety",
+      "hazard": "structural",
+      "text": "Is the wall crumbling, bowed or leaning? Or does it have a crack that is wider than a hairline (1/16 inch), growing, sideways, stair-stepped, or higher on one side, that a structural engineer hasn't checked and said is safe to work on?",
+      "why": "The wall may be moving, and screws won't hold in crumbling block. Once foam is up, you can't watch a crack.",
+      "stopGuidance": "Call a structural engineer before you do anything else. If they say the wall is safe to cover and drill, come back and answer again.",
+      "image": "signs/cracked-basement-wall.webp",
+      "alt": "A block basement wall bulging inward, with a stair-stepped crack and a wide sideways crack."
+    },
+    {
+      "id": "drilled-before",
+      "kind": "readiness",
+      "text": "Have you drilled into concrete or block before?",
+      "why": "A hammer drill is loud, dusty and kicks a little. It's easier after a few practice holes."
+    }
+  ],
+  "notApplicable": [],
+  "rules": [
+    {
+      "questionId": "drilled-before",
+      "answer": "no",
+      "verdict": "practice-first",
+      "reason": "Drilling into concrete or block takes a little getting used to. A few holes in a spare block will show you how it feels."
+    }
+  ],
+  "defaultVerdict": "try-it",
+  "defaultReason": "The wall passed every safety check, and you've drilled into concrete or block before.",
+  "practiceStep": "Buy one loose concrete block at a home center. Set it on the ground outside, against something solid. Lay a scrap of strip on a scrap of foam, hold both against the block, and drill and drive two or three screws the way the test hole step describes. Wear your mask, glasses and ear protection. Stop when a screw pulls the strip snug without crushing the foam or spinning.",
+  "commonMistakes": [
+    "Putting foam up before the building department has answered.",
+    "Leaving joints or edges unsealed, so damp room air reaches the cold wall.",
+    "Adding plastic sheeting. It can trap water.",
+    "Forgetting where the block joints are, then drilling into the edge of a block.",
+    "Driving screws so hard that the strip sinks into the foam.",
+    "Leaving the foam bare for later. It burns."
+  ],
+  "goodEnough": "The foam sits flat with every joint and edge sealed. Every strip is upright and snug, and doesn't move when you push and pull on it. There's a strip in each corner, over every upright foam joint, and wherever a sheet of drywall will end. A few dents in the foam are fine.",
+  "comparisons": [
+    {
+      "caption": "Joints between boards",
+      "good": "compare/foam-board-wall-joint-good.webp",
+      "goodAlt": "Two foam boards meet tightly, with a smooth line of sealant covering the joint.",
+      "bad": "compare/foam-board-wall-joint-bad.webp",
+      "badAlt": "Two foam boards with an open gap between them, showing the block wall behind."
+    },
+    {
+      "caption": "Where the strip goes",
+      "good": "compare/foam-board-wall-strip-good.webp",
+      "goodAlt": "A wood strip runs straight down the middle of the joint between two foam boards.",
+      "bad": "compare/foam-board-wall-strip-bad.webp",
+      "badAlt": "A wood strip sits to one side of the joint between two foam boards, leaving the joint uncovered."
+    },
+    {
+      "caption": "How tight the screw is",
+      "good": "compare/foam-board-wall-screw-good.webp",
+      "goodAlt": "Seen from the side, a strip sits flat on the foam and the screw reaches into the wall.",
+      "bad": "compare/foam-board-wall-screw-bad.webp",
+      "badAlt": "Seen from the side, a screw has pulled the strip so hard that it is bent and sunk into crushed foam."
+    }
+  ],
+  "tools": [
+    { "name": "Foam board, 1 to 2 inches thick", "cost": "$20-$60 a sheet", "note": "Your building department decides the kind and thickness.", "image": "tools/foam-board.webp" },
+    { "name": "Adhesive and sealant, both labeled for foam board", "cost": "$10-$20", "image": "tools/foam-adhesive.webp" },
+    { "name": "Caulk gun", "cost": "$5-$15", "image": "tools/caulk-gun.webp" },
+    { "name": "1x3 wood strips, straight and dry", "cost": "$3-$6 each", "note": "A 1x3 is really 3/4 inch thick and 2-1/2 inches wide.", "image": "tools/wood-strips.webp" },
+    { "name": "1/4-inch masonry screws, the matching bit and a hammer drill", "cost": "$20-$40 for screws; rent the drill", "note": "Read the steps for the length before you buy.", "image": "tools/masonry-screws-and-drill.webp" },
+    { "name": "1/2-inch drywall sheets", "cost": "$12-$20 each", "note": "Buy these before any foam goes up.", "image": "tools/drywall-sheet.webp" },
+    { "name": "N95 mask with two straps, safety glasses and gloves", "cost": "$20-$40", "note": "Also get ear plugs or ear muffs for drilling.", "image": "tools/n95-gear.webp" },
+    { "name": "Vacuum with a HEPA filter", "cost": "$100-$300", "note": "Ask a tool rental shop first. An ordinary vacuum blows fine dust back out.", "image": "tools/hepa-vacuum.webp" },
+    { "name": "Utility knife with spare blades, and a small drywall saw", "cost": "$15-$30", "image": "tools/utility-knife.webp" },
+    { "name": "25-foot tape measure and pencil", "cost": "$10-$25", "image": "tools/tape-measure.webp" },
+    { "name": "Level (4 feet or longer) and a long straight board", "cost": "$20-$45", "image": "tools/level-and-board.webp" },
+    { "name": "Shims", "cost": "$3-$8", "note": "Thin wedges for strips that sit too low.", "image": "tools/shims-stapler-plane.webp" },
+    { "name": "Non-contact voltage tester", "cost": "$15-$30", "image": "tools/voltage-tester.webp" },
+    { "name": "Painter's tape", "cost": "$4-$8", "note": "To hold the breakers off and mark the drill bit.", "image": "tools/painters-tape.webp" },
+    { "name": "Battery work light", "cost": "$15-$30", "image": "tools/work-light.webp" },
+    { "name": "Sturdy step stool", "cost": "$20-$40", "image": "tools/step-stool.webp" }
+  ],
+  "steps": [
+    {
+      "text": "Know the words, and check this guide fits. Foam board is a stiff sheet of insulation. A joint is where two boards meet. Furring strips are flat pieces of wood that the drywall gets screwed to. Sealant is a flexible paste that closes gaps. This guide is only for a bare basement wall of block or poured concrete that has passed the Prep a basement wall guide. It isn't for wood-framed walls, walls above ground, shower or garage walls, foam thicker than 2 inches, or more than one layer. It also doesn't cover the wood that sits on top of the wall, called the rim joist. That needs its own insulation.",
+      "image": "steps/foam-board-wall/words.webp",
+      "alt": "A block basement wall half covered in blue foam board, with upright wood strips on top of the foam."
+    },
+    {
+      "text": "Call your building department before you buy anything. Ask: do I need a permit, and at which stages will you inspect? Which kind of foam board, and how thick? Can I screw 3/4-inch wood strips through the foam into the wall, with which screws, and how far apart? Must the strips be treated wood? Should I leave a gap for termite inspections, and where? How should I insulate the wood on top of the wall? How big a gap should the drywall have at the floor? Write down the answers. If they differ from this guide, follow them. If they want foam thicker than 2 inches, this guide doesn't fit: ask them and the foam maker what to do.",
+      "image": "steps/foam-board-wall/call-office.webp",
+      "alt": "Two hands with a phone and a notepad in front of a bare block wall."
+    },
+    {
+      "text": "Buy everything, and check that it matches. Read the foam maker's own instructions for basement walls. If they differ from this guide, follow them. Get glue and sealant that say they're safe for your kind of foam, because the wrong glue can melt it. Get 1x3 wood strips and 1/4-inch masonry screws. With 3/4-inch strips, foam 1 to 1-1/2 inches thick takes 3-1/4 inch screws, and 2-inch foam takes 3-3/4 inch screws. Get the drill bit the screw's package names. Buy the drywall now too, at least 1/2 inch thick. Foam burns, so don't put any up until you have the drywall to cover it.",
+      "image": "steps/foam-board-wall/buy-everything.webp",
+      "alt": "Blue foam boards, drywall sheets, wood strips, tubes and a box of screws stacked on a dry basement floor."
+    },
+    {
+      "text": "Look at the bare wall again with a work light, on the day you start. Stop if you see water, stains, white crust, mold, a crack wider than a hairline or one that has grown, or any wire or pipe a pro hasn't cleared. Stop if you notice a musty smell too. The wall must be clean, dry and flat, with nothing sticking out. If anything here stops you, get it fixed, then tap \"Start over\" at the bottom of this page and answer the questions again. If you smell gas, leave and call your gas company from outside.",
+      "image": "steps/basement-wall-prep/second-look.webp",
+      "alt": "A work light held close to the floor line of a block wall."
+    },
+    {
+      "text": "Get yourself and the room ready. Wear safety glasses, gloves, long sleeves and sturdy closed shoes. Clear the floor along the wall. Open a window or run a fan that blows outside. Glue, sealant and spray foam can give off fumes that burn, so read each label, keep flames, cigarettes and heaters away, and ask your gas company or a heating contractor how to deal with a pilot light nearby. Never use spray foam without gloves, eye protection and fresh air.",
+      "image": "steps/foam-board-wall/get-ready.webp",
+      "alt": "A person seen from behind in safety glasses and gloves, in a cleared basement with a fan in an open window."
+    },
+    {
+      "text": "Measure the wall and plan the boards on paper. Measure the width at the top, middle and bottom, and the height in several places. Boards usually stand upright, side by side, starting in a corner. Take off any termite gap your building department asked for. Draw every board, and mark any window or pipe. If the wall has a window, ask your building department how to cover the edge of the foam around it.",
+      "image": "steps/foam-board-wall/plan-boards.webp",
+      "alt": "A pencil sketch of a wall divided into upright boards, with a tape measure lying beside it."
+    },
+    {
+      "text": "Plan the strips, because soon you won't see the wall. Strips run straight up and down, with their centers no more than 24 inches apart. You need one in each corner, one over every upright foam joint, one on each side of a window, and one wherever a sheet of drywall will end. With 4-foot boards starting tight in a corner, centers at 24, 48, 72 and 96 inches do all of that. Mark each center on the floor and the ceiling. On a block wall, also measure up from the floor to the middle of each row of blocks and write those heights down. That's where the screws go, away from the edges of the blocks. Photograph the bare wall with the tape measure in the picture.",
+      "image": "steps/foam-board-wall/plan-strips.webp",
+      "alt": "Tape marks on the floor and ceiling in front of a bare block wall, with a tape measure standing up the wall.",
+      "caption": "Write down the middle of each row of blocks."
+    },
+    {
+      "text": "Cut the foam. Mark the size at two points and hold a straightedge on the line. Wear a glove on that hand and keep your fingers out of the blade's path. Score the board (cut partway through) with a sharp utility knife, then snap it over the edge of a table and cut any skin on the back. Don't use a power saw: it throws dust. Try each board against the wall dry, before any glue. If it's tight, shave the edge. Never force it.",
+      "image": "steps/insulate-wall/furring-cut-foam.webp",
+      "alt": "A foam board on a table is scored with a utility knife along a straightedge."
+    },
+    {
+      "text": "Glue the first sheet of foam in a corner. Put the glue on the back in the pattern the foam maker and the glue label say. If one side is shiny, it usually faces the room, but check the instructions. Set the board in place and press all over with flat hands, so it touches the wall everywhere. Check that it's plumb (straight up and down) with a level. Air behind the foam can turn to water, so if the board rocks or bows away from the wall, take it down and find out why. If the glue won't hold it, prop it with a board until it does.",
+      "image": "steps/foam-board-wall/glue-first-board.webp",
+      "alt": "Two gloved hands press a blue foam board flat against a block wall in a corner."
+    },
+    {
+      "text": "Put up the rest of the foam, one board at a time, each pushed tight against the last. Around a pipe or cable that a pro has cleared, hold the dry board up, mark the spot, take the board down and cut the hole with the small saw. Never cut foam on the wall near a pipe or cable, and never press foam hard on a cable. Keep checking that the joints fall on your floor marks. If one has drifted, trim the next board.",
+      "image": "steps/foam-board-wall/rest-of-boards.webp",
+      "alt": "Gloved hands push a second foam board tight against the first one on a block wall."
+    },
+    {
+      "text": "Seal every joint, and every edge along the floor, the top, the corners and around pipes. Use the foam-safe sealant, or the tape the foam maker names. Damp room air that slips through a gap can turn to water on the cold wall behind. If a gap is wider than the sealant's label allows, cut a thin piece of foam to fill it first. Keep any termite gap open. Patch dents that go right through. Never add plastic sheeting on top: it can trap water.",
+      "image": "steps/foam-board-wall/seal-joints.webp",
+      "alt": "A caulk gun runs a line of sealant down the joint between two foam boards."
+    },
+    {
+      "text": "Let the glue and sealant set for as long as their labels say. Keep the fresh air going. Then push gently on each board. None should move or sound hollow behind. Stay on the job: the foam is bare now, so keep flames, heaters and hot tools away, and don't store anything against it.",
+      "image": "steps/foam-board-wall/let-set.webp",
+      "alt": "A flat gloved hand presses on a finished wall of sealed foam boards."
+    },
+    {
+      "text": "Turn off the breakers for this part of the basement and tape them off before you drill. If one of them also runs a sump pump, a freezer or medical equipment, stop until an electrician has set up safe power for it. Test your non-contact voltage tester on something you know is live, then hold it at every box and along every cable on the wall. It must stay silent and dark. Then test it on the live item again. If it signals on the wall, or you can't be sure it works, stop and call an electrician. Silence doesn't prove there are no hidden wires, so check your photos too, and don't drill in line with a box, cable or pipe. Plug the drill into a circuit that is still on, at an outlet with GFCI protection (the kind with a test button), in a dry spot. Do this whole check again every time you come back to drill.",
+      "image": "steps/insulate-wall/breakers-off.webp",
+      "alt": "A gloved hand puts blue tape over switched-off breakers in an open breaker panel."
+    },
+    {
+      "text": "Drill one test hole before you do the rest. Put on your N95 mask, glasses and ear protection, and take loose gloves off so the drill can't catch them. Hold a strip on its marks, plumb. Wrap tape around the drill bit so the part past the tape is 1/4 inch longer than your screw. At the height of the middle of a block, drill through the strip and the foam with hammer mode off. Then turn hammer mode on and drill straight into the wall until the tape touches the strip. In hollow block the bit may break through into the empty middle, which is normal. If water, or loose pebbles like insulation, come out, stop, leave it alone and call a pro. Vacuum the dust out of the hole and off the strip. Turn hammer mode off and drive the screw until the strip is snug. If the screw spins, or the wall crumbles, stop and ask the screw maker or a contractor what to use.",
+      "image": "steps/foam-board-wall/test-hole.webp",
+      "alt": "Side view of a drill bit with blue tape on it going through a strip and foam into a block wall.",
+      "caption": "The tape shows when to stop."
+    },
+    {
+      "text": "Put up the strips, one at a time, with a helper. Cut each one so it stops 1/2 inch above the floor, because wood that touches concrete can soak up water. Drill and drive each screw like the test one. Put screws no more than 24 inches apart along the strip, with one near the top and one near the bottom. Every screw should go at least 1 inch into the wall and stay in the middle of a block, not in the joints between blocks. Drill through the strip every time so it doesn't split. If a hole goes wrong, move to the next row of blocks. Stop when the strip is snug. If it starts to sink into the foam, back the screw off a little.",
+      "image": "steps/foam-board-wall/put-up-strips.webp",
+      "alt": "Two people hold a wood strip upright over a foam joint while one drives a screw."
+    },
+    {
+      "text": "Check the strips. Push and pull on each one: none should move. Measure again that no two centers are more than 24 inches apart, and that there's wood in both corners, over every foam joint and wherever a drywall sheet will end. Hold a long straight board across them. If a strip sits more than 1/8 inch low, loosen it, slide shims behind it beside each screw, and tighten it again. A shim takes up some of the screw's length, so if less than 1 inch would be left in the wall, use the next longer screw and drill the hole deeper to match. Vacuum up the dust. Don't sweep.",
+      "image": "steps/foam-board-wall/check-strips.webp",
+      "alt": "A long straight board is held sideways across several upright strips on a foam-covered wall."
+    },
+    {
+      "text": "Cover the foam right away with drywall at least 1/2 inch thick. If your building department wants to inspect first, get that done now, and don't cover anything until it passes. Then open the Hang drywall guide and pick \"Furring strips\". It will ask you its own safety questions. Until the drywall is up, keep flames and heaters away and don't use the room for anything else. If you have to stop partway, don't leave it for days: bare foam burns fast and gives off thick smoke. Leave the breakers off while you hang the drywall, or do the full tester check again.",
+      "image": "steps/foam-board-wall/cover-foam.webp",
+      "alt": "Two people lift a sheet of drywall onto upright wood strips over blue foam board."
+    }
+  ]
+}
