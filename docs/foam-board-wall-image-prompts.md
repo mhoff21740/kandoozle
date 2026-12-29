@@ -22,7 +22,7 @@ With Codex opened in this repo, ask for one batch at a time:
 - **Foam board:** a flat, stiff, pale blue sheet, a little thinner than a hand is wide, with straight edges. Each board is tall and upright, running from floor to ceiling, about three blocks wide. It lies flat against the block with no space behind it.
 - **Strips:** flat, narrow strips of tan wood, much thinner than a wall stud, running straight up and down on the room side of the foam. Never between the foam and the block. Each strip stops a finger's width above the floor.
 - **Sealant:** a thin, smooth white line.
-- **Screw:** a blue masonry screw with a flat head.
+- **Screw:** a blue masonry screw with a flat head that ends level with the wood, never a raised six-sided head.
 - **Order from the wall to the room, always:** block, then foam, then strip.
 - **No plastic sheeting, outlets or cables** in any picture.
 
@@ -43,7 +43,7 @@ Save into `public/steps/foam-board-wall/`.
 
 1. `call-office.webp`: Match the view in `public/steps/basement-wall-prep/call-office.webp` (two hands, a phone, a notepad with plain wavy lines), but the wall behind is bare block with no strips and no plastic.
 2. `buy-everything.webp`: On a dry basement floor in front of bare block: a stack of blue foam boards, a stack of white drywall sheets lying flat on wood scraps, a bundle of tan strips, two blank tubes and an open blank box of blue screws.
-3. `get-ready.webp`: A person seen from behind in long sleeves, yellow gloves and safety glasses (the strap shows around the back of the head), facing a bare block wall. The floor is clear. High on the wall is a small open basement window with a box fan sitting in it.
+3. `get-ready.webp`: A person seen from behind in long sleeves, yellow gloves and safety glasses (the strap shows around the back of the head), facing a bare block wall. The floor is clear. High on the wall is a small open basement window. No fan.
 4. `plan-boards.webp`: A sheet of paper on a table with a pencil sketch of a wide wall divided by upright lines into four equal tall boards. A yellow tape measure and a pencil lie beside it. No numbers.
 5. `plan-strips.webp`: A bare block wall. Short pieces of blue tape mark evenly spaced spots on the floor, with matching pieces on the ceiling directly above them. A yellow tape measure stands open from the floor up the wall, and a gloved hand points at the middle of one row of blocks.
 6. `rest-of-boards.webp`: Two yellow-gloved hands slide a second blue foam board sideways, tight against the first board already on the block wall. A thin gap between them is just closing. No strips.

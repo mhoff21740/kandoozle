@@ -228,8 +228,8 @@ describe('foam-board-wall', () => {
 
   // Figures come from the Johns Manville, Tapcon and DOE papers in the job's sources.
   test('states the sourced figures', () => {
-    expect(stepText('Buy everything')).toContain('3-1/4 inch screws')
-    expect(stepText('Buy everything')).toContain('3-3/4 inch screws')
+    expect(stepText('Buy everything')).toContain('1-inch foam takes 3-1/4 inch screws, 1-1/2 inch foam takes 3-3/4 inch, and 2-inch foam takes 4-inch')
+    expect(stepText('Buy everything')).toContain('flat head')
     expect(stepText('Drill one test hole')).toContain('1/4 inch longer than your screw')
     expect(stepText('Put up the strips')).toContain('no more than 24 inches apart')
     expect(stepText('Put up the strips')).toContain('1 inch into the wall')
@@ -242,6 +242,15 @@ describe('foam-board-wall', () => {
     for (const q of job.questions) expect(q).not.toHaveProperty('coveredBy')
     expect(decide(job, { ...calmAnswers(job), 'drilled-before': 'yes' }).verdict).toBe('try-it')
     expect(decide(job, calmAnswers(job)).verdict).toBe('practice-first')
+  })
+
+  // "No" must always be the safe answer, and a pro's all-clear must let the reader carry on.
+  test('its questions can be answered safely with a plain no', () => {
+    const text = (id: string) => find('foam-board-wall').questions.find((q) => q.id === id)!.text
+    expect(text('damp')).toContain('do you still need to do the damp test or the rain check')
+    expect(text('wall-sound')).toMatch(/^Is there anything wrong with this wall that a structural engineer hasn't checked/)
+    expect(text('gas-heat')).toContain("your building department hasn't told you")
+    expect(find('hang-drywall').questions.find((q) => q.id === 'damp')!.text).toContain('If foam board covers the wall')
   })
 
   test('the prep guide leads here, and hang drywall allows for foam behind the strips', () => {

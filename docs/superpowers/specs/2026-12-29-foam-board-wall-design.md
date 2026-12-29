@@ -12,7 +12,7 @@
 
 ## My calls (tell me if any are wrong)
 - **One version**, for basement walls of poured concrete or block that have passed the Prep guide.
-- **Foam up to 2 inches thick**, one layer, with strips 3/4 inch thick. Foam 1 to 1-1/2 inches takes 3-1/4 inch screws and 2-inch foam takes 3-3/4 inch (corrected while writing: one length would go too deep behind thin foam). Anyone told to use thicker foam is sent back to the building department and the foam maker.
+- **Foam up to 2 inches thick**, one layer, with strips 3/4 inch thick. Screws: 3-1/4 inch for 1-inch foam, 3-3/4 for 1-1/2 inch, 4 for 2-inch (corrected after the safety review: one length would go too deep behind thin foam, or leave nothing spare behind thick foam). Anyone told to use thicker foam is sent back to the building department and the foam maker.
 - **Every safety question is asked in full**, even straight after the Prep guide. Damp or a crack can appear between the two.
 - **New outlets or wires: electrician first**, before any foam goes up.
 - **No foam goes up until the drywall is bought and the building department has answered.**
