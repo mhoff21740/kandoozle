@@ -1,6 +1,6 @@
 # Picture prompts: Prep a basement wall
 
-33 pictures in 5 batches.
+33 pictures in 5 batches, plus 5 redos in batch 6.
 
 > **STOP after batch 1.** Tell Claude "batch 1 is done" and wait. Those 6 pictures set how everything else looks, so they get checked first. After that, batches 2 to 5 can be run one after another without stopping.
 
@@ -84,3 +84,13 @@ Save into `public/tools/`. Match `public/tools/wide-knife.webp`: one object, or 
 6. `hepa-vacuum.webp`: a small round shop vacuum with a hose, and one pleated white cylinder filter standing beside it
 7. `masonry-patch.webp`: an open tub of gray paste with a blank label and a putty knife lying across it
 8. `dehumidifier.webp`: a white upright portable dehumidifier with a front grille and a pull-out water bucket
+
+## Batch 6: redos (5 pictures)
+
+These replace pictures from the batches above. Overwrite the same files. Where a prompt here differs from the earlier one, follow this one. Follow "Rules for every batch".
+
+1. `public/steps/basement-wall-prep/pry-strip.webp`: Keep the current picture's front view, strip, nail and two gloved hands. Change only the scrap block. It is now a flat, pale wood rectangle lying flat against the block wall like a tile, right next to the strip. The pry bar crosses in front of it, so the scrap block shows both above and below the bar and is clearly sandwiched between the bar and the wall. It must not look like a shelf under the bar.
+2. `public/compare/basement-wall-prep-pry-good.webp`: The same fix as number 1. Keep everything else, including the view, size and position, matched to `public/compare/basement-wall-prep-pry-bad.webp`. Don't change the bad picture.
+3. `public/steps/basement-wall-prep/tape-foil.webp`: Keep the current layout and hand. Change only the three squares, so they look like crinkled aluminum foil and not like windows or mirrors: a solid silver-gray clearly different from the wall, with many short crease lines like crumpled foil, and no long diagonal shine lines.
+4. `public/steps/basement-wall-prep/last-look.webp`: Keep the current picture, with two changes. The work light runs on a battery, so remove the power cord completely. The wall on the phone screen shows no patched spots, because that photo was taken before patching.
+5. `public/tools/n95-gear.webp`: Keep the glasses and gloves. Redraw the mask with its two stretchy straps attached to it: each strap is joined to the left and right edges of the mask and loops out behind it, one higher and one lower. No loose bands lying apart from the mask. Square 600x600 WebP under 40 KB.
