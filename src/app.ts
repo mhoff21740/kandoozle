@@ -1,4 +1,5 @@
 import { clearPassed, findPassed, savePassed } from './carry'
+import { findProgress, saveProgress, type Progress } from './progress'
 import { decide } from './verdict'
 import type { Answer, Job, Question } from './types'
 import { parseRoute } from './router'
@@ -10,10 +11,26 @@ import { renderVariantPicker } from './ui/variantPicker'
 import { renderVerdict } from './ui/verdictPage'
 
 // Answers live only in memory, so a refresh starts the check-in over. Only the fact that a wall
-// passed its safety questions is saved (see carry.ts).
+// passed its safety questions (carry.ts) and a guide with ticked steps (progress.ts) are saved.
 export type AnswerStore = Map<string, Record<string, Answer>>
 
 const sharedAnswers: AnswerStore = new Map()
+
+// Set when a reader comes back, so the guide opens at their place instead of the top.
+let resumeKey: string | undefined
+
+const longDate = (date: string) => {
+  const [year, month, day] = date.split('-').map(Number)
+  return new Date(year, month - 1, day).toLocaleDateString('en-US', { dateStyle: 'long' })
+}
+
+// Saved work can be reopened only if it still fits the guide and its safety answers were all "No".
+function canResume(job: Job, saved: Progress): boolean {
+  return (
+    (job.steps ?? []).some((step) => saved.done.includes(step.text)) &&
+    job.questions.every((q) => (q.kind === 'safety' ? saved.answers[q.id] === 'no' : q.id in saved.answers))
+  )
+}
 
 // Runs the check-in, first offering to confirm what the guide before this one already asked.
 function startCheckIn(
@@ -47,8 +64,7 @@ function startCheckIn(
     ask(job.questions, [])
     return
   }
-  const [year, month, day] = passed.date.split('-').map(Number)
-  const when = new Date(year, month - 1, day).toLocaleDateString('en-US', { dateStyle: 'long' })
+  const when = longDate(passed.date)
   const wall = earlier.variants?.find((v) => v.id === variantId)?.label
   const checked = `You last checked it on ${when} (${[earlier.title, wall].filter(Boolean).join(', ')}).`
   renderConfirmWall(root, covered, checked, (noneTrue) => {
@@ -77,10 +93,38 @@ export function renderApp(root: HTMLElement, hash: string, jobs: Job[], store: A
   // The job's address, and the key its answers are saved under.
   const key = found.variants ? `${job.id}/${route.variantId}` : job.id
   if (route.screen === 'checkin') {
-    startCheckIn(root, job, found, jobs, route.variantId, (answers) => {
+    const finish = (answers: Record<string, Answer>) => {
       store.set(key, answers)
       window.location.hash = `#/job/${key}/result`
-    })
+    }
+    const checkIn = () =>
+      startCheckIn(root, job, found, jobs, route.variantId, (answers) => {
+        const done = findProgress(key)?.done
+        if (done) saveProgress(key, done, answers)
+        finish(answers)
+      })
+    const saved = findProgress(key)
+    if (!saved || !canResume(job, saved)) {
+      checkIn()
+      return
+    }
+    const steps = job.steps ?? []
+    const count = steps.filter((step) => saved.done.includes(step.text)).length
+    renderConfirmWall(
+      root,
+      job.questions.filter((q) => q.kind === 'safety'),
+      `You last worked on this on ${longDate(saved.date)}. You have done ${count} of ${steps.length} steps.`,
+      (noneTrue) => {
+        if (noneTrue) {
+          resumeKey = key
+          finish(saved.answers)
+        } else {
+          clearPassed()
+          checkIn()
+        }
+      },
+      { heading: 'Welcome back. Is any of this true today?', other: 'Yes or not sure' },
+    )
     return
   }
   const answers = store.get(key)
@@ -92,5 +136,12 @@ export function renderApp(root: HTMLElement, hash: string, jobs: Job[], store: A
   }
   // forVariant adds this version to the next link; a next job without versions takes its plain address.
   const isPlainNext = found.next && !jobs.find((j) => j.id === found.next!.job)?.variants
-  renderVerdict(root, isPlainNext ? { ...job, next: found.next } : job, decide(job, answers))
+  renderVerdict(root, isPlainNext ? { ...job, next: found.next } : job, decide(job, answers), {
+    done: findProgress(key)?.done ?? [],
+    onChange: (done) => saveProgress(key, done, answers),
+  })
+  if (resumeKey === key) {
+    resumeKey = undefined
+    root.querySelector('.steps li:not(.done)')?.scrollIntoView?.()
+  }
 }

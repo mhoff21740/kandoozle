@@ -1,7 +1,9 @@
 // @vitest-environment jsdom
-import { beforeEach, expect, test } from 'vitest'
+import { beforeEach, expect, test, describe } from 'vitest'
 import { jobs } from './jobs'
 import { renderApp } from './app'
+import { findProgress, saveProgress } from './progress'
+import { forVariant } from './variants'
 
 beforeEach(() => localStorage.clear())
 
@@ -191,4 +193,83 @@ test('another wall type, or nothing saved, asks everything', () => {
 test('the tape guide is asked in full after hanging', () => {
   answer(open(HANG))
   expect(open('#/job/tape-drywall').textContent).toContain('Question 1 of 5')
+})
+
+describe('saved progress', () => {
+  const guide = jobs.find((j) => j.id === 'drywall-cut-fit')!
+  const key = guide.id
+  const first = guide.steps![0].text
+  const allNo = Object.fromEntries(guide.questions.map((q) => [q.id, 'no' as const]))
+
+  function open(hash: string, store = new Map(), list = jobs) {
+    const root = document.createElement('div')
+    window.location.hash = ''
+    document.body.replaceChildren(root)
+    renderApp(root, hash, list, store)
+    const click = (label: string) => [...root.querySelectorAll('button')].find((b) => b.textContent === label)!.click()
+    return { root, store, click }
+  }
+  const heading = (root: HTMLElement) => root.querySelector('h1')?.textContent
+  const boxes = (root: HTMLElement) => [...root.querySelectorAll<HTMLInputElement>('.steps input')]
+  const welcome = 'Welcome back. Is any of this true today?'
+
+  test('ticks survive a reload after one safety screen', () => {
+    const before = open(`#/job/${key}`)
+    for (const question of guide.questions) before.click(question.kind === 'safety' ? 'No' : 'Yes')
+    const result = open(`#/job/${key}/result`, before.store)
+    boxes(result.root)[0].click()
+
+    const later = open(`#/job/${key}`)
+    expect(heading(later.root)).toBe(welcome)
+    expect(later.root.textContent).toContain(`You have done 1 of ${guide.steps!.length} steps.`)
+    expect(later.root.textContent).not.toContain('Question 1 of')
+    later.click('No, none of these')
+    expect(window.location.hash).toBe(`#/job/${key}/result`)
+    expect(boxes(open(`#/job/${key}/result`, later.store).root)[0].checked).toBe(true)
+  })
+
+  test('a reload on the result address shows the welcome screen', () => {
+    saveProgress(key, [first], allNo, new Date(2026, 11, 28))
+    const { root } = open(`#/job/${key}/result`)
+    expect(heading(root)).toBe(welcome)
+    expect(root.textContent).toContain('You last worked on this on December 28, 2026.')
+  })
+
+  test('Yes or not sure asks everything and keeps ticks', () => {
+    saveProgress(key, [first], allNo)
+    localStorage.setItem('nofeardiy-app:passed', '{"x":{"date":"2026-12-28"}}')
+    const { root, click } = open(`#/job/${key}`)
+    click('Yes or not sure')
+    expect(root.textContent).toContain(`Question 1 of ${guide.questions.length}`)
+    expect(findProgress(key)?.done).toEqual([first])
+    expect(localStorage.getItem('nofeardiy-app:passed')).toBeNull()
+  })
+
+  test('a redone check-in replaces the saved answers', () => {
+    saveProgress(key, [first], allNo)
+    const { click } = open(`#/job/${key}`)
+    click('Yes or not sure')
+    for (const question of guide.questions) click(question.kind === 'safety' ? 'Yes' : 'No')
+    expect(Object.values(findProgress(key)!.answers)).toContain('yes')
+    expect(heading(open(`#/job/${key}`).root)).not.toBe(welcome)
+  })
+
+  const safety = guide.questions.find((q) => q.kind === 'safety')!
+  const { [safety.id]: _gone, ...oneMissing } = allNo
+  test.each([
+    ['no ticks', [], allNo],
+    ['only reworded steps', ['Old wording.'], allNo],
+    ['a question with no saved answer', [first], oneMissing],
+    ['a saved safety yes', [first], { ...allNo, [safety.id]: 'yes' as const }],
+  ])('normal check-in with %s', (_name, done, answers) => {
+    saveProgress(key, done, answers)
+    expect(open(`#/job/${key}`).root.textContent).toContain('Question 1 of')
+  })
+
+  test('wood ticks do not appear for metal', () => {
+    saveProgress('fixture/a', [first], allNo)
+    expect(heading(open('#/job/fixture/a', new Map(), [withVariants]).root)).toBe(welcome)
+    expect(open('#/job/fixture/b', new Map(), [withVariants]).root.textContent).toContain('Question 1 of')
+    expect(forVariant(withVariants, 'b')!.steps![0].text).toBe(first)
+  })
 })

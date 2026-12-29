@@ -208,6 +208,7 @@ describe('step check boxes', () => {
   function drawTicks(done: string[] = [], decision: Decision = practiceDecision) {
     const root = document.createElement('div')
     const onChange = vi.fn()
+    document.body.append(root)
     renderVerdict(root, twoSteps, decision, { done, onChange })
     const boxes = () => [...root.querySelectorAll<HTMLInputElement>('ol.steps input[type=checkbox]')]
     const tally = () => root.querySelector('.tally')?.textContent
