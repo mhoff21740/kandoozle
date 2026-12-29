@@ -72,18 +72,16 @@ describe('validateJob', () => {
     const text = problemsFor((job) => {
       job.questions = job.questions.slice(0, 2)
     })
-    expect(text).toMatch(/needs 3 to 5 questions, but this has 2/)
+    expect(text).toMatch(/needs 3 to 7 questions, but this has 2/)
   })
 
-  test('rejects more than 5 questions', () => {
-    const text = problemsFor((job) => {
-      job.questions.push(
-        { id: 'a', kind: 'readiness', text: 'a?', why: 'a' },
-        { id: 'b', kind: 'readiness', text: 'b?', why: 'b' },
-        { id: 'c', kind: 'readiness', text: 'c?', why: 'c' },
-      )
-    })
-    expect(text).toMatch(/needs 3 to 5 questions, but this has 6/)
+  test('allows 7 questions but not 8', () => {
+    const extra = (count: number) =>
+      problemsFor((job) => {
+        for (let i = 0; i < count; i++) job.questions.push({ id: `extra${i}`, kind: 'readiness', text: 'a?', why: 'a' })
+      })
+    expect(extra(4)).toBe('')
+    expect(extra(5)).toMatch(/needs 3 to 7 questions, but this has 8/)
   })
 
   test('catches two questions sharing an id', () => {

@@ -18,7 +18,7 @@ Copy an existing job file, rename it (for example `toilet-flapper.json`), and ch
 | `id` | Short name used in the web address. Lowercase with dashes, different from every other job |
 | `title`, `summary` | What the job list shows |
 | `sources` | Real pages or manuals the advice comes from. At least one |
-| `questions` | 3 to 5 questions (up to 7 for a job with `variants`), including at least one safety question |
+| `questions` | 3 to 7 questions, including at least one safety question |
 | `notApplicable` | Dangers this job doesn't involve, each with a reason |
 | `rules` | What a readiness answer does to the verdict |
 | `defaultVerdict`, `defaultReason` | The result when no rule applies: `try-it`, `practice-first` or `call-a-pro` |

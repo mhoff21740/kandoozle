@@ -3,8 +3,7 @@ import { HAZARDS } from './types'
 type Obj = Record<string, unknown>
 
 const MIN_QUESTIONS = 3
-const MAX_QUESTIONS = 5
-const MAX_QUESTIONS_WITH_VARIANTS = 7
+const MAX_QUESTIONS = 7 // one per hazard, plus a readiness question
 const REQUIRED_TEXT_FIELDS = ['id', 'title', 'summary', 'defaultReason', 'practiceStep', 'goodEnough']
 const DEFAULT_VERDICTS = ['try-it', 'practice-first', 'call-a-pro']
 const VARIANT_KEYS = ['id', 'label', 'commonMistakes']
@@ -41,11 +40,11 @@ function checkRequiredFields(job: Obj, name: string): string[] {
   return problems
 }
 
-function checkQuestions(questions: Obj[], max: number, name: string): string[] {
+function checkQuestions(questions: Obj[], name: string): string[] {
   const problems: string[] = []
-  if (questions.length < MIN_QUESTIONS || questions.length > max) {
+  if (questions.length < MIN_QUESTIONS || questions.length > MAX_QUESTIONS) {
     problems.push(
-      `${name}: a check-in needs ${MIN_QUESTIONS} to ${max} questions, but this has ${questions.length}.`,
+      `${name}: a check-in needs ${MIN_QUESTIONS} to ${MAX_QUESTIONS} questions, but this has ${questions.length}.`,
     )
   }
   const seen = new Set<unknown>()
@@ -199,7 +198,7 @@ export function validateJob(job: unknown): string[] {
   const notApplicable = asList(job.notApplicable).filter(isObject)
   return [
     ...checkRequiredFields(job, name),
-    ...checkQuestions(questions, job.variants ? MAX_QUESTIONS_WITH_VARIANTS : MAX_QUESTIONS, name),
+    ...checkQuestions(questions, name),
     ...checkVariants(job, name),
     ...checkRules(rules, questions, name),
     ...checkHazards(questions, notApplicable, name),
