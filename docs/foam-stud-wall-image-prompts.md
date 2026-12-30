@@ -71,3 +71,17 @@ Save into `public/tools/`. Match `public/tools/wide-knife.webp`: one object, or 
 4. `construction-screws.webp`: a yellow drill driver beside three long tan-gold wood screws
 5. `hand-saw.webp`: a hand saw with a yellow handle
 6. `chalk-line.webp`: a yellow chalk line reel with a short blue string pulled out, beside a pointed metal plumb weight on a string
+
+## Redo (5 pictures)
+
+Replace only these files. Every other picture is approved: don't change any of them.
+
+> Read `docs/foam-stud-wall-image-prompts.md`. Follow "Rules for every batch", then generate the Redo pictures only.
+
+**How every level looks:** the little glass tube lies **across** the level, side to side, never up and down. It is wider than it is tall, with two short upright lines near its middle and one bubble. A level held upright has one such tube.
+
+1. `public/compare/foam-stud-wall-stud-good.webp`: Keep the current picture, but change the glass tube so it lies side to side across the level, with the bubble exactly between the two upright lines.
+2. `public/compare/foam-stud-wall-stud-bad.webp`: The same leaning stud and level as now, with the tube side to side across the level and the bubble clearly off to one end, outside the two lines.
+3. `public/steps/foam-stud-wall/mark-frame.webp`: Keep the current picture, but give the level one side-to-side tube with its bubble in the middle, in place of the three up-and-down tubes.
+4. `public/steps/foam-stud-wall/studs.webp`: Keep the current picture, with the same one change to the level.
+5. `public/steps/foam-stud-wall/fireblocking.webp`: A close view of one stud, seen from slightly to one side so both its narrow front edge and its wide side show clearly. The stud is plain tan wood, standing on the greenish bottom plate and reaching the top plate. A white strip of drywall lies flat against the stud's wide side. It reaches from the blue foam behind to the stud's front edge, and runs from the bottom plate to the top plate, closing that space. The stud's tan front edge stays fully visible beside the strip. One yellow-gloved hand holds a drill driver level, driving a screw sideways through the strip into the wide side of the stud. No screw goes toward or into the foam.
