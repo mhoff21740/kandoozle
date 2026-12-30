@@ -94,10 +94,12 @@ Screw lengths and drill sizes are checked against the maker's sheet while writin
 | Glue-only foam (no strips holding it) comes loose | Before writing, confirm the foam and glue makers allow glue with no screws |
 
 ## Numbers and where they come from
-None of these has been verified against its source yet. Each one a test checks must be confirmed before the guide is written; if one can't be, stop and ask you.
-- 2x3 allowed for walls that hold nothing, one top plate (IRC, the International Residential Code, R602.5).
-- Fireblocking at the ceiling and every 10 feet (IRC R602.8). Materials: 2-by lumber or 1/2 inch drywall.
-- Concrete screws 2-3/4 inches long, so about 1-1/4 inches reaches the floor through a 1-1/2 inch plate (Tapcon, a concrete screw maker).
+Checked 2026-12-29 against the sources named. The official IRC code text could not be opened.
+- **Method confirmed:** Owens Corning's FOAMULAR basement instructions: adhesive on the foam, then a stud wall framed in contact with it, anchored to the floor and the framing above (https://www.owenscorning.com/dms/10026629). DOE Building America's basement measure guide shows the same, and allows adhesive or mechanical fasteners.
+- **Fireblocking:** ceiling and floor level, and every 10 feet; 1/2 inch gypsum board is a listed material. From a City of Philadelphia presentation citing IRC R302.11 (https://www.phila.gov/media/20251215104531/Fireblocking-Draftstopping-Webinar-12.12.25.pdf).
+- **Tapcon 1/4 inch screws:** 3/16 inch bit, 1 to 1-3/4 inches into the concrete (the 2-3/4 inch screw suits a 1-1/2 inch plate), hole 1/4 inch deeper, 2 inches from edges, 4 inches between holes (tapcon.com installation and technical data sheets). Treated lumber: stated on retailer listings only, so the guide says to check the package.
+- **2x3 studs in a wall that holds nothing:** seen only in secondary summaries, so the guide asks the building department.
+- **Cover:** drywall at least 1/2 inch thick, as sourced in the foam guide.
 - Our own choices, not code figures: studs every 16 inches; floor screws every 24 inches and within 12 inches of each end; blocks every 24 inches. The building department's answer wins.
 
 ## Not included
