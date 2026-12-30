@@ -76,6 +76,13 @@ Every step that drills the floor or wall (8 and 16): mask, glasses, ear protecti
 
 Screw lengths and drill sizes are checked against the maker's sheet while writing.
 
+Changed after the safety review of the written guide (standard practice, not checked against a source; the guide asks the building department about the top detail):
+- A strip of 1/2 inch drywall goes up under the joists before the top plate, as the top fireblock; the plate takes 3-1/2 inch screws.
+- The chalk line marks the back edge of both plates.
+- Stud centers are measured from one end: 3/4 inch, then 16, 32, 48.
+- End studs against a concrete or block side wall are treated; the top plate stops 1/4 inch short.
+- Breaker and tester check, and a look for cables and pipes under joists, before anything is screwed overhead.
+
 ## The rest of the guide
 - **Tools:** the foam guide's, plus a saw for studs, brackets, concrete screws and a hammer drill.
 - **Counting:** studs = wall length in inches divided by 16, rounded up, plus 1, plus 2 spares.

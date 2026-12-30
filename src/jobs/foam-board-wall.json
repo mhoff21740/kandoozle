@@ -21,7 +21,7 @@
       "hazard": "electrical",
       "text": "Is there any outlet, switch, light or electrical box on this wall, or any cable running along it, or do you need one here? Or does a cable come through the wall that a licensed electrician hasn't looked at and said is safe to work around?",
       "why": "You will drill into this wall, and foam can't go flat over boxes or cables. Adding wiring later means tearing out the foam.",
-      "stopGuidance": "Call an electrician first. Ask whether everything electrical can be moved off this wall, and tell them you'll be drilling into it. When their work is done and inspected, come back and answer again. If it has to stay, or your building department says this wall needs outlets, this guide doesn't fit: have a contractor and an electrician do this wall. If you want outlets there, see the Foam board and a 2x3 wall guide.",
+      "stopGuidance": "Call an electrician first. Ask whether everything electrical can be moved off this wall, and tell them you'll be drilling into it. When their work is done and inspected, come back and answer again. If something has to stay, this guide doesn't fit: have a contractor and an electrician do this wall. If you only need new outlets, or your building department says this wall needs them, use the Foam board and a 2x3 wall guide.",
       "image": "signs/old-wiring.webp",
       "alt": "Two open walls: one with a melted cable showing bare copper, one with an old single wire on a white china knob and through a china tube."
     },

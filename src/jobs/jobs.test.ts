@@ -321,6 +321,30 @@ describe('foam-stud-wall', () => {
     for (const step of job().steps!) expect(step.text).not.toMatch(/strips|floor mark/i)
   })
 
+  // Each of these came from the safety review of the finished text.
+  test('checks for cables and pipes before anything is screwed overhead', () => {
+    expect(stepText('Mark where the frame goes')).toContain('breaker and tester check again')
+    expect(stepText('Mark where the frame goes')).toContain('Never clamp the plate over a cable')
+    expect(stepText('Fasten the top plate')).toContain('breaker and tester check')
+  })
+
+  test('says where each board goes, so the frame can actually be built', () => {
+    expect(stepText('Mark where the frame goes')).toContain('BACK edge')
+    expect(stepText('Fasten the top plate')).toContain('strip of 1/2 inch drywall')
+    expect(stepText('Fasten the top plate')).toContain('3-1/2 inch')
+    expect(stepText('Fasten the bottom plate')).toContain('Drill all the holes')
+    expect(stepText('Fasten the bottom plate')).toContain('2 inches from any stud mark')
+    expect(stepText('Put in the studs')).toContain('never on the front edge')
+    expect(stepText('Put in the studs')).toContain('treated')
+    expect(stepText('Measure the wall')).toContain('3/4 inch, then 16, 32, 48')
+  })
+
+  test('allows glued fireblocks to be resealed, and buys what is needed before the foam goes up', () => {
+    expect(stepText('Stop for the electrician')).toContain('seal the holes')
+    for (const item of ['foam boards', 'drywall screws', 'T-square', 'protector plates']) expect(stepText('Buy everything')).toContain(item)
+    expect(stepText('Add fireblocking')).toContain('wide side of the stud')
+  })
+
   test('allows new outlets, and stops for floor and tile dangers', () => {
     const text = (id: string) => job().questions.find((q) => q.id === id)!.text
     expect(text('wiring')).toContain('New outlets are fine')
@@ -341,6 +365,7 @@ test('neighbouring guides point to the 2x3 wall', () => {
   expect(w.kind === 'safety' && w.stopGuidance).toContain('Foam board and a 2x3 wall')
   expect(find('foam-board-wall').steps![1].text).toContain('Foam board and a 2x3 wall')
   expect(find('basement-wall-prep').steps![0].text).toContain('Foam board and a 2x3 wall')
+  expect(find('basement-wall-prep').steps![0].text).toContain('finish this guide first')
 })
 
 // Ticks are matched to steps by their wording (progress.ts).
