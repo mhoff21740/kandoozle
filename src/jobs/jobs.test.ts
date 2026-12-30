@@ -282,6 +282,58 @@ describe('foam-board-wall', () => {
   })
 })
 
+describe('foam-stud-wall', () => {
+  const job = () => jobFiles.map(([, j]) => j).find((j) => j.id === 'foam-stud-wall')!
+  const stepAt = (phrase: string) => job().steps!.findIndex((s) => s.text.includes(phrase))
+  const stepText = (phrase: string) => job().steps![stepAt(phrase)].text
+
+  test('tests the floor before gluing, marks and frames after sealing, and waits for the electrician before drywall', () => {
+    const order = ['Call your building department', 'Measure the wall', 'Buy everything', 'Turn off the breakers', 'Drill one test hole', 'Glue the first sheet', 'Seal every joint', 'Mark where the frame goes', 'Fasten the top plate', 'Fasten the bottom plate', 'Put in the studs', 'Add fireblocking', 'Stop for the electrician', 'Cover the frame'].map(stepAt)
+    expect(order).not.toContain(-1)
+    expect(order).toEqual([...order].sort((a, b) => a - b))
+    expect(order.at(-1)).toBe(job().steps!.length - 1)
+    expect(job().steps).toHaveLength(21)
+  })
+
+  test('states its key figures', () => {
+    expect(stepText('Measure the wall')).toContain('16 inches on center')
+    expect(stepText('Fasten the bottom plate')).toContain('treated')
+    expect(stepText('Add fireblocking')).toContain('every 10 feet')
+    expect(stepText('Stop for the electrician')).toContain('protector plates')
+    expect(stepText('Cover the frame')).toContain('at least 1/2 inch thick')
+    expect(stepText('Seal every joint')).toMatch(/never add plastic/i)
+  })
+
+  test('protects ears, eyes and lungs, and keeps the stop rules, wherever the floor is drilled', () => {
+    for (const phrase of ['Drill one test hole', 'Fasten the bottom plate']) {
+      expect(stepText(phrase)).toContain('ear protection')
+      expect(stepText(phrase)).toContain('N95')
+      expect(stepText(phrase)).toContain('asbestos')
+    }
+    expect(stepText('Drill one test hole')).toContain('turn the breakers back on')
+    expect(stepText('Fasten the bottom plate')).toContain('breaker and tester check again')
+  })
+
+  test('glues only once the floor screw held and the electrician is booked', () => {
+    expect(stepText('Glue the first sheet')).toContain('floor test screw held')
+    expect(stepText('Glue the first sheet')).toContain('electrician')
+    // The foam guide's wood strips are not part of this wall; a "plastic strip" over a drain still is.
+    for (const step of job().steps!) expect(step.text).not.toMatch(/strips|floor mark/i)
+  })
+
+  test('allows new outlets, and stops for floor and tile dangers', () => {
+    const text = (id: string) => job().questions.find((q) => q.id === id)!.text
+    expect(text('wiring')).toContain('New outlets are fine')
+    expect(text('wiring')).toContain('on or along this wall')
+    expect(text('pipes')).toContain('inside the floor')
+    expect(text('coatings')).toContain('floor tiles')
+    expect(text('wall-sound')).toContain('post-tensioned')
+    for (const id of ['damp', 'coatings', 'wall-sound']) expect(text(id)).toContain('If foam already covers the wall')
+    expect(decide(job(), { ...calmAnswers(job()), 'built-before': 'yes' }).verdict).toBe('try-it')
+    expect(decide(job(), calmAnswers(job())).verdict).toBe('practice-first')
+  })
+})
+
 // Ticks are matched to steps by their wording (progress.ts).
 test('no version of a guide repeats a step’s wording', () => {
   for (const job of jobs) {
