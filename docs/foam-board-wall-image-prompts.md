@@ -1,6 +1,6 @@
 # Picture prompts: Put up continuous foam board
 
-21 pictures in 4 batches.
+24 pictures in 4 batches.
 
 > **STOP after batch 1.** Tell Claude "batch 1 is done" and wait. Those 6 pictures set how everything else looks, so they get checked first. After that, batches 2 to 4 can be run one after another without stopping.
 
@@ -20,7 +20,7 @@ With Codex opened in this repo, ask for one batch at a time:
 **Draw these the same way every time:**
 - **Wall:** light gray concrete block with thin darker gray joints and a gray concrete floor. Clean, dry and unpainted.
 - **Foam board:** a flat, stiff, pale blue sheet, a little thinner than a hand is wide, with straight edges. Each board is tall and upright, running from floor to ceiling, about three blocks wide. It lies flat against the block with no space behind it.
-- **Strips:** flat, narrow strips of tan wood, much thinner than a wall stud, running straight up and down on the room side of the foam. Never between the foam and the block. Each strip stops a finger's width above the floor.
+- **Strips:** flat, narrow strips of tan wood, much thinner than a wall stud, running straight up and down on the room side of the foam. Never between the foam and the block. Each strip stops a finger's width above the floor. The one exception is `cut-and-mark-strips.webp`, where a strip stands against bare block before any foam is up.
 - **Sealant:** a thin, smooth white line.
 - **Screw:** a blue masonry screw with a flat head that ends level with the wood, never a raised six-sided head.
 - **Order from the wall to the room, always:** block, then foam, then strip.
@@ -30,14 +30,14 @@ With Codex opened in this repo, ask for one batch at a time:
 
 Save into `public/steps/foam-board-wall/`.
 
-1. `words.webp`: A whole basement wall seen from the front. The left half is covered by two blue foam boards with white sealant on the joint between them, and three upright tan strips on top of the foam: one in the corner, one halfway across the first board and one over the joint. The right half is still bare block.
+1. `words.webp`: A whole basement wall seen from the front. The left half is covered by two blue foam boards with white sealant on the joint between them, and three upright tan strips on top of the foam: one close to the corner, one halfway across the first board and one over the joint. The right half is still bare block.
 2. `glue-first-board.webp`: Two yellow-gloved hands press the first blue foam board flat against the block wall, tight in the left corner. The rest of the wall is bare block. No strips.
 3. `seal-joints.webp`: Close view of the joint between two foam boards. A gloved hand holds a caulk gun with a yellow handle and runs a smooth white line down the joint. The part above is sealed, the part below is still open. No strips.
-4. `test-hole.webp`: Seen from the side, cut through so the layers show from left to right: thick gray block, blue foam, thin tan strip. A drill at the right holds a long thin bit that passes straight and level through the strip and the foam and a short way into the block. A band of blue tape is wrapped around the bit and just touches the face of the strip.
+4. `test-hole.webp`: Seen from the side, cut through so the layers show from left to right: thick gray block, blue foam, thin tan strip. The foam and strip are short scraps, so bare block shows above and below them. A drill at the right holds a long thin bit that passes straight and level through the strip and the foam and a short way into the block. A band of blue tape is wrapped around the bit and just touches the face of the strip.
 5. `put-up-strips.webp`: Two people seen from behind at a wall covered in blue foam boards. One holds a long tan strip upright, centered over a sealed joint. The other drives a screw through it with a drill. Two finished strips stand to the left.
 6. `check-strips.webp`: Front view of a blue foam wall with four upright tan strips, evenly spaced. Two gloved hands hold a long straight yellow board sideways across the front of all the strips.
 
-## Batch 2: the other steps (8 pictures)
+## Batch 2: the other steps (10 pictures)
 
 Save into `public/steps/foam-board-wall/`.
 
@@ -45,10 +45,12 @@ Save into `public/steps/foam-board-wall/`.
 2. `buy-everything.webp`: On a dry basement floor in front of bare block: a stack of blue foam boards, a stack of white drywall sheets lying flat on wood scraps, a bundle of tan strips, two blank tubes and an open blank box of blue screws.
 3. `get-ready.webp`: A person seen from behind in long sleeves, yellow gloves and safety glasses (the strap shows around the back of the head), facing a bare block wall. The floor is clear. High on the wall is a small open basement window. No fan.
 4. `plan-boards.webp`: A sheet of paper on a table with a pencil sketch of a wide wall divided by upright lines into four equal tall boards. A yellow tape measure and a pencil lie beside it. No numbers.
-5. `plan-strips.webp`: A bare block wall. Short pieces of blue tape mark evenly spaced spots on the floor, with matching pieces on the ceiling directly above them. A yellow tape measure stands open from the floor up the wall, and a gloved hand points at the middle of one row of blocks.
+5. `plan-strips.webp`: A bare block wall. Short pieces of blue tape mark evenly spaced spots on the floor, each reaching from the wall out into the room. The first piece is close to the left corner. A yellow tape measure stands open from the floor up the wall. No ceiling, no hands, no strips.
 6. `rest-of-boards.webp`: Two yellow-gloved hands slide a second blue foam board sideways, tight against the first board already on the block wall. A thin gap between them is just closing. No strips.
 7. `let-set.webp`: One flat yellow-gloved hand presses on a wall fully covered in blue foam boards, with white sealant on every joint and along the floor. No strips.
 8. `cover-foam.webp`: Two people seen from behind lift a white drywall sheet, long side level, onto the upper part of a wall of upright tan strips over blue foam.
+9. `cut-and-mark-strips.webp`: A bare block wall with no foam. One tan strip stands upright against the block, on a small white spacer on the floor. A yellow-gloved hand holds a pencil and draws a short line across the strip, level with the middle of a block. Two more pencil lines are already on the strip higher up, and a plain arrow pointing up is drawn near its top. Another cut strip lies flat on the floor.
+10. `cut-foam.webp`: A blue foam board lies flat on a table. One yellow-gloved hand holds a long straightedge on it, and the other runs a utility knife with a yellow handle along the edge, leaving a cut line. Behind the table is bare block wall: no strips and no foam on it.
 
 ## Batch 3: good/bad pairs (6 pictures)
 
@@ -61,8 +63,9 @@ Save into `public/compare/`. Within a pair, use the same view, size and position
 5. `foam-board-wall-screw-good.webp`: Seen from the side, cut through, left to right: block, blue foam, tan strip. The strip is straight and flat on the foam. A blue screw passes through the strip and the foam and ends a short way inside the block.
 6. `foam-board-wall-screw-bad.webp`: The same view, but the screw is driven too far. The strip is bent inward at the screw and has sunk into the foam, which is clearly crushed around it.
 
-## Batch 4: tools (1 picture)
+## Batch 4: tools (2 pictures)
 
 Save into `public/tools/`. Match `public/tools/wide-knife.webp`: one object, or the group named, centered on a plain `#f3ece0` background with a little empty margin. No hands. Recognizable at 56 px wide. Square 600x600 WebP under 40 KB.
 
-1. `wood-strips.webp`: a small bundle of four long, flat, narrow tan wood strips lying at an angle, tied with a yellow band
+1. `wood-strips.webp`: a small bundle of four long, flat, narrow tan wood strips lying at an angle, tied with a yellow band, with a hand saw with a yellow handle in front
+2. `flat-head-masonry-screws.webp`: a yellow hammer drill with a long thin bit, beside three large blue masonry screws. Each screw has a flat, cone-shaped head with a star-shaped socket in its top, never a raised six-sided head

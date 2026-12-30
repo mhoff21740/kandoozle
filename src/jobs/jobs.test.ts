@@ -218,8 +218,8 @@ describe('foam-board-wall', () => {
   const stepAt = (phrase: string) => find('foam-board-wall').steps!.findIndex((s) => s.text.includes(phrase))
   const stepText = (phrase: string) => find('foam-board-wall').steps![stepAt(phrase)].text
 
-  test('checks for damp before gluing, seals before the strips, and ends by covering the foam', () => {
-    const order = ['Call your building department', 'Look at the bare wall again', 'Glue the first sheet', 'Seal every joint', 'Turn off the breakers', 'Drill one test hole', 'Put up the strips', 'Cover the foam'].map(stepAt)
+  test('proves the bare wall holds a screw before gluing, seals before the strips, and ends by covering the foam', () => {
+    const order = ['Call your building department', 'Measure the wall', 'Plan the strips', 'Buy everything', 'Look at the bare wall again', 'Turn off the breakers', 'Cut and mark the strips', 'Drill one test hole', 'Glue the first sheet', 'Seal every joint', 'Put up the strips', 'Cover the foam'].map(stepAt)
     expect(order).not.toContain(-1)
     expect(order).toEqual([...order].sort((a, b) => a - b))
     expect(new Set(order).size).toBe(order.length)
@@ -235,6 +235,21 @@ describe('foam-board-wall', () => {
     expect(stepText('Put up the strips')).toContain('1 inch into the wall')
     expect(stepText('Cover the foam')).toContain('at least 1/2 inch thick')
     expect(stepText('Seal every joint')).toMatch(/never add plastic/i)
+    expect(stepText('Plan the strips')).toContain('2-1/2 inches out from the corner')
+    expect(stepText('Plan the strips')).toContain('24, 48, 72')
+    expect(stepText('Drill one test hole')).toContain('4 inches to one side')
+  })
+
+  // The room sits unused between the test hole and the strips, so the power goes on and off twice.
+  test('turns the power back on after the test hole, and checks it again before the strips', () => {
+    expect(stepText('Drill one test hole')).toContain('turn the breakers back on')
+    expect(stepText('Put up the strips')).toContain('Do the whole breaker and tester check again')
+  })
+
+  test('a wall with outlets, or cable running along it, does not fit', () => {
+    const wiring = find('foam-board-wall').questions.find((q) => q.id === 'wiring')!.text
+    expect(wiring).toMatch(/^Is there any outlet, switch, light or electrical box on this wall, or any cable running along it/)
+    expect(find('foam-board-wall').steps![0].text).toContain('outlets')
   })
 
   test('asks every safety question in full, and drilling experience decides try or practice', () => {
@@ -251,6 +266,9 @@ describe('foam-board-wall', () => {
     expect(text('wall-sound')).toMatch(/^Is there anything wrong with this wall that a structural engineer hasn't checked/)
     expect(text('gas-heat')).toContain("your building department hasn't told you")
     expect(find('hang-drywall').questions.find((q) => q.id === 'damp')!.text).toContain('If foam board covers the wall')
+    expect(find('hang-drywall').questions.find((q) => q.id === 'framing')!.text).toContain('a small gap at the floor is fine')
+    // Readers who come back partway are asked again, when foam may already hide the wall.
+    for (const id of ['damp', 'coatings', 'wall-sound']) expect(text(id)).toContain('If foam already covers the wall')
   })
 
   test('the prep guide leads here, and hang drywall allows for foam behind the strips', () => {

@@ -101,7 +101,7 @@
       "kind": "safety",
       "coveredBy": "framing",
       "hazard": "structural",
-      "text": "Is any part of the framing rotted, cracked, crushed, cut through, rusted through or loose from the floor or ceiling?",
+      "text": "Is any part of the framing rotted, cracked, crushed, cut through, rusted through or loose from the floor or ceiling? If yours are furring strips screwed to a concrete or block wall, a small gap at the floor is fine: answer whether any strip is loose from the wall.",
       "why": "Drywall hides damage but doesn't fix it, and the wall may be holding up the house.",
       "stopGuidance": "Don't cover it. Have a carpenter or contractor repair the framing first.",
       "image": "signs/damaged-stud.webp",
