@@ -277,7 +277,7 @@ describe('foam-board-wall', () => {
     expect(furring).toContain('If foam board sits behind the strips')
     expect(furring).toContain('1/2-inch gap')
     for (const id of ['wood', 'metal']) {
-      expect(forVariant(find('hang-drywall'), id)!.steps!.map((s) => s.text).join(' ')).not.toContain('foam')
+      expect(forVariant(find('hang-drywall'), id)!.steps!.map((s) => s.text).join(' ')).toContain('If foam is behind the studs')
     }
   })
 })
@@ -332,6 +332,15 @@ describe('foam-stud-wall', () => {
     expect(decide(job(), { ...calmAnswers(job()), 'built-before': 'yes' }).verdict).toBe('try-it')
     expect(decide(job(), calmAnswers(job())).verdict).toBe('practice-first')
   })
+})
+
+test('neighbouring guides point to the 2x3 wall', () => {
+  const find = (id: string) => jobFiles.map(([, j]) => j).find((j) => j.id === id)!
+  expect(find('hang-drywall').variants![0].label).toBe('Wood studs (2x3, 2x4 or 2x6)')
+  const w = find('foam-board-wall').questions.find((q) => q.id === 'wiring')!
+  expect(w.kind === 'safety' && w.stopGuidance).toContain('Foam board and a 2x3 wall')
+  expect(find('foam-board-wall').steps![1].text).toContain('Foam board and a 2x3 wall')
+  expect(find('basement-wall-prep').steps![0].text).toContain('Foam board and a 2x3 wall')
 })
 
 // Ticks are matched to steps by their wording (progress.ts).
