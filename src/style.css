@@ -6,10 +6,46 @@
   --card: #fffaf2;
   --line: rgb(42 38 34 / 0.16);
   --focus: #0b5cd5;
+  --done: #d9f0d4;
+  --danger: #8f1d17;
+  --good: #1d7a34;
+  --ink: #2a2622; /* the text color on bright boxes, the same in both modes */
   --tape: #f2b705; /* tape-measure yellow: fills only, always with ink text on it */
   --radius: 1rem;
   --display: 'Nunito', ui-rounded, system-ui, sans-serif;
   --tap: 3.25rem; /* at least 52px: easy to hit with a thumb */
+}
+
+/* Screens only, so a guide always prints dark on white. */
+@media screen {
+  :root[data-theme='dark'] {
+    color-scheme: dark; /* checkboxes and scroll bars */
+    --text: #f1e9dc;
+    --muted: #bdb2a3;
+    --page: #1c1916;
+    --card: #2a2621;
+    --line: rgb(241 233 220 / 0.2);
+    --focus: #8ab8ff;
+    --done: #22382a;
+    --danger: #f08a80;
+    --good: #6cc084;
+  }
+
+  /* Less glare. Safety and right/wrong pictures stay at full brightness, so no detail is lost. */
+  [data-theme='dark'] :is(.steps, .tools) img {
+    filter: brightness(0.9);
+  }
+}
+
+/* Boxes that stay bright in both modes, so everything in them keeps its dark ink. */
+.job-icon,
+.tick.done,
+.choice[aria-pressed='true'],
+.verdict,
+.steps li::before {
+  --text: var(--ink);
+  --danger: #8f1d17;
+  color: var(--text);
 }
 
 * {
@@ -24,10 +60,25 @@ body {
   overflow-wrap: anywhere; /* long words and links never push the page sideways */
 }
 
+header,
 #app {
   max-width: 38rem;
   margin: 0 auto;
-  padding: 1.25rem 1rem 3rem;
+  padding: 0 1rem;
+}
+
+header {
+  text-align: right;
+}
+
+@media print {
+  header {
+    display: none;
+  }
+}
+
+#app {
+  padding-bottom: 3rem;
 }
 
 h1,
@@ -246,7 +297,7 @@ li {
 
 .verdict-stop {
   background: #f9d3cf;
-  border-color: #8f1d17;
+  border-color: var(--danger);
   box-shadow: none;
 }
 
@@ -254,7 +305,7 @@ li {
   margin-top: 1rem;
   padding: 1rem;
   background: var(--card);
-  border: 2px solid #8f1d17;
+  border: 2px solid var(--danger);
   border-radius: var(--radius);
 }
 
@@ -318,7 +369,7 @@ li {
 
 /* The ticked box carries the meaning; the color is only extra help. */
 .steps li.done {
-  background: #d9f0d4;
+  background: var(--done);
 }
 
 .steps li.done::before {
@@ -376,12 +427,12 @@ li {
 .label {
   margin: 0.75rem 0 0.25rem;
   padding-left: 0.5rem;
-  border-left: 0.35rem solid #1d7a34;
+  border-left: 0.35rem solid var(--good);
   font-weight: 700;
 }
 
 .label.bad {
-  border-color: #8f1d17;
+  border-color: var(--danger);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -391,8 +442,8 @@ li {
 }
 
 @media (min-width: 40rem) {
-  #app {
-    padding-top: 2.5rem;
+  header {
+    padding-top: 1.25rem;
   }
 }
 

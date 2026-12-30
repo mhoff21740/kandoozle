@@ -4,6 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>nofeardiy</title>
+    <script>
+      // Runs before anything is drawn, so the wrong mode never flashes. The button is in src/theme.ts.
+      ;(() => {
+        let saved
+        try {
+          saved = localStorage.getItem('nofeardiy-app:theme')
+        } catch {
+          // Storage is blocked: match the phone.
+        }
+        const phone = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : phone
+      })()
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700&display=swap" rel="stylesheet" />
