@@ -179,6 +179,13 @@ li {
   font-size: 1rem;
 }
 
+.job-text .job-progress {
+  display: block;
+  margin-top: 0.5rem;
+  color: var(--text);
+  font-weight: 700;
+}
+
 /* Check-in */
 .progress {
   margin: 0;

@@ -1,4 +1,6 @@
+import { findProgress } from '../progress'
 import type { Job } from '../types'
+import { forVariant } from '../variants'
 import { element } from './dom'
 import { icon, type IconName } from './icons'
 
@@ -14,6 +16,16 @@ const JOB_ICONS: Record<string, IconName> = {
   'tape-drywall': 'wall',
 }
 
+// One line per started version of a guide, so a returning reader can see their ticks were kept.
+function progressLines(job: Job): HTMLElement[] {
+  const versions = job.variants?.map((v) => ({ key: `${job.id}/${v.id}`, name: `${v.label}: `, steps: forVariant(job, v.id)?.steps }))
+  return (versions ?? [{ key: job.id, name: '', steps: job.steps }]).flatMap(({ key, name, steps = [] }) => {
+    const saved = findProgress(key)?.done ?? []
+    const count = steps.filter((step) => saved.includes(step.text)).length
+    return count ? [element('span', `${name}${count} of ${steps.length} steps done`, 'job-progress')] : []
+  })
+}
+
 // Draws the first screen: one big link per job.
 export function renderJobList(root: HTMLElement, jobs: Job[]): void {
   const list = element('ul', undefined, 'job-list')
@@ -21,7 +33,7 @@ export function renderJobList(root: HTMLElement, jobs: Job[]): void {
     const link = element('a')
     link.href = `#/job/${job.id}`
     const text = element('span', undefined, 'job-text')
-    text.append(element('strong', job.title), element('span', job.summary))
+    text.append(element('strong', job.title), element('span', job.summary), ...progressLines(job))
     const badge = element('span', undefined, 'job-icon')
     badge.append(icon(JOB_ICONS[job.id] ?? 'wrench'))
     link.append(badge, text)
