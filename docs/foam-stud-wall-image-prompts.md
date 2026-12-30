@@ -85,3 +85,8 @@ Replace only these files. Every other picture is approved: don't change any of t
 3. `public/steps/foam-stud-wall/mark-frame.webp`: Keep the current picture, but give the level one side-to-side tube with its bubble in the middle, in place of the three up-and-down tubes.
 4. `public/steps/foam-stud-wall/studs.webp`: Keep the current picture, with the same one change to the level.
 5. `public/steps/foam-stud-wall/fireblocking.webp`: A close view of one stud, seen from slightly to one side so both its narrow front edge and its wide side show clearly. The stud is plain tan wood, standing on the greenish bottom plate and reaching the top plate. A white strip of drywall lies flat against the stud's wide side. It reaches from the blue foam behind to the stud's front edge, and runs from the bottom plate to the top plate, closing that space. The stud's tan front edge stays fully visible beside the strip. One yellow-gloved hand holds a drill driver level, driving a screw sideways through the strip into the wide side of the stud. No screw goes toward or into the foam.
+
+## Optional touch-ups (2 pictures)
+
+1. `public/compare/foam-stud-wall-stud-bad.webp`: Keep everything, but move the bubble to the left end of the tube. The stud's top leans right, so the left end of the tube is the higher one, and a bubble rises to the higher end.
+2. `public/steps/foam-stud-wall/studs.webp`: Keep everything, but draw the level as one smooth straight yellow bar. Remove the odd step in its edges around the glass tube.
