@@ -20,7 +20,7 @@ With Codex opened in this repo, ask for one batch at a time:
 **Draw these the same way every time:**
 - **Wall:** light gray concrete block with thin darker gray joints and a gray concrete floor. Clean, dry and unpainted.
 - **Foam board:** a flat, stiff, pale blue sheet, a little thinner than a hand is wide, with straight edges. Each board is tall and upright, running from floor to ceiling, about three blocks wide. It lies flat against the block with no space behind it.
-- **Strips:** flat, narrow strips of tan wood, much thinner than a wall stud, running straight up and down on the room side of the foam. Never between the foam and the block. Each strip stops a finger's width above the floor. The one exception is `cut-and-mark-strips.webp`, where a strip stands against bare block before any foam is up.
+- **Strips:** flat, narrow strips of tan wood, much thinner than a wall stud, running straight up and down on the room side of the foam. Never between the foam and the block. Each strip stops a finger's width above the floor, and blue foam shows in that gap. A strip over a joint is centered on it and hides it completely, unless the prompt says otherwise. The one exception is `cut-and-mark-strips.webp`, where a strip stands against bare block before any foam is up.
 - **Sealant:** a thin, smooth white line.
 - **Screw:** a blue masonry screw with a flat head that ends level with the wood, never a raised six-sided head.
 - **Order from the wall to the room, always:** block, then foam, then strip.
@@ -37,6 +37,13 @@ Save into `public/steps/foam-board-wall/`.
 5. `put-up-strips.webp`: Two people seen from behind at a wall covered in blue foam boards. One holds a long tan strip upright, centered over a sealed joint. The other drives a screw through it with a drill. Two finished strips stand to the left.
 6. `check-strips.webp`: Front view of a blue foam wall with four upright tan strips, evenly spaced. Two gloved hands hold a long straight yellow board sideways across the front of all the strips.
 
+## Batch 1 redo (2 pictures)
+
+Replace these two files in `public/steps/foam-board-wall/`. The other four from batch 1 are approved: don't change them, and match their colors and line weight.
+
+1. `words.webp`: Keep the current layout, with three changes. The third strip sits exactly over the joint between the two foam boards, with its middle on the joint, so the strip hides the joint and its white sealant completely. No white line shows beside any strip. The first strip stands a little way out from the left corner, with a narrow band of blue foam showing between it and the corner. Below each strip, the small gap above the floor shows blue foam, not a white block.
+2. `put-up-strips.webp`: Two people seen from behind at a wall covered in blue foam boards. The person on the left holds a long tan strip upright, with one hand near its top and one hand low down, both far from the drill. The person on the right stands directly in front of the strip and holds the drill with both hands, pointing straight ahead into the wall, so the drill is seen from behind and its bit is hidden. The drill never points sideways along the wall. Both people have bare hands with no gloves, ear muffs, and the straps of a mask and safety glasses showing around the back of the head. Two finished strips with blue screws stand to the left. Every strip hides the joint behind it, so no white line shows beside a strip. Below each strip, the small gap above the floor shows blue foam.
+
 ## Batch 2: the other steps (10 pictures)
 
 Save into `public/steps/foam-board-wall/`.
@@ -51,6 +58,14 @@ Save into `public/steps/foam-board-wall/`.
 8. `cover-foam.webp`: Two people seen from behind lift a white drywall sheet, long side level, onto the upper part of a wall of upright tan strips over blue foam.
 9. `cut-and-mark-strips.webp`: A bare block wall with no foam. One tan strip stands upright against the block, on a small white spacer on the floor. A yellow-gloved hand holds a pencil and draws a short line across the strip, level with the middle of a block. Two more pencil lines are already on the strip higher up, and a plain arrow pointing up is drawn near its top. Another cut strip lies flat on the floor.
 10. `cut-foam.webp`: A blue foam board lies flat on a table. One yellow-gloved hand holds a long straightedge on it, and the other runs a utility knife with a yellow handle along the edge, leaving a cut line. Behind the table is bare block wall: no strips and no foam on it.
+
+## Batch 2 redo (3 pictures)
+
+Replace these three files in `public/steps/foam-board-wall/`. Every other picture is approved: don't change any of them.
+
+1. `cut-and-mark-strips.webp`: Keep the current picture, with these changes. Every pencil line on the strip is level with the exact middle of a block's height, halfway between the joint above that row and the joint below it. No line is ever level with a joint. The lines are on every other row: count the rows from the top, and put one line on row 2, one on row 4 and one on row 6. The hand and pencil are drawing the line on row 6. The top of the strip is level with the top of the wall and doesn't stick up past it.
+2. `cut-foam.webp`: Keep the current view, with these changes. There is one cut line only, and it runs tight along the far edge of the straightedge for its whole length, in the same direction. The knife blade touches that edge. The hand holding the straightedge lies completely on the near side: its fingertips stop in the middle of the straightedge and never reach over the edge where the knife runs.
+3. `cover-foam.webp`: Keep the current picture, with one change. The white drywall sheet is wider, so each end stops exactly on the middle of the outer strip: half of that strip's width is behind the sheet, and the other half shows beside it. The sheet lies on the front of the strips, never between them.
 
 ## Batch 3: good/bad pairs (6 pictures)
 
