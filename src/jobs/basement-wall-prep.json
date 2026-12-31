@@ -84,7 +84,8 @@
     }
   ],
   "notApplicable": [],
-  "next": { "job": "foam-board-wall", "label": "Next: Put up continuous foam board" },
+  "next": { "job": "foam-board-wall", "label": "No outlets needed: Put up continuous foam board" },
+  "orNext": { "job": "foam-stud-wall", "label": "Outlets needed: Foam board and a 2x3 wall" },
   "rules": [
     {
       "questionId": "pry-bar-before",

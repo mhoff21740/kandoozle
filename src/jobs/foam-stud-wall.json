@@ -82,6 +82,7 @@
     }
   ],
   "notApplicable": [],
+  "next": { "job": "hang-drywall/wood", "label": "Next: Hang drywall" },
   "rules": [
     {
       "questionId": "built-before",

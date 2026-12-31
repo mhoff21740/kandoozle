@@ -190,6 +190,17 @@ test('another wall type, or nothing saved, asks everything', () => {
   expect(open('#/job/hang-drywall/metal').textContent).toContain('Question 1 of 7')
 })
 
+test.each([
+  ['foam-board-wall', 'hang-drywall/furring'],
+  ['foam-stud-wall', 'hang-drywall/wood'],
+])('after %s, its next link opens %s and asks everything', (foam, target) => {
+  answer(open(`#/job/${foam}`))
+  const root = open(`#/job/${jobs.find((j) => j.id === foam)!.next!.job}`)
+  expect(root.textContent).toContain('Question 1 of 7')
+  expect(answer(root)).toBe(7)
+  expect(window.location.hash).toBe(`#/job/${target}/result`)
+})
+
 test('the tape guide is asked in full after hanging', () => {
   answer(open(HANG))
   expect(open('#/job/tape-drywall').textContent).toContain('Question 1 of 5')

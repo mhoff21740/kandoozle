@@ -61,14 +61,23 @@ describe('job files', () => {
       for (const tool of job.tools) expect(pictures, tool.name).toContain(tool.image)
     })
 
-    test('its next job exists and has the same versions', () => {
-      if (!job.next) return
-      const next = jobFiles.map(([, j]) => j).find((j) => j.id === job.next!.job)
-      expect(next, job.next.job).toBeDefined()
-      // A next job with no versions suits every version of this one.
-      if (!next!.variants) return
-      expect((next!.variants ?? []).map((v) => v.id)).toEqual(expect.arrayContaining((job.variants ?? []).map((v) => v.id)))
-      expect(Boolean(job.variants)).toBe(true)
+    test('its next jobs exist and have the same versions', () => {
+      for (const link of [job.next, job.orNext]) {
+        if (!link) continue
+        // A link may name one version of the next job, like "hang-drywall/wood".
+        const [id, version] = link.job.split('/')
+        const next = jobFiles.map(([, j]) => j).find((j) => j.id === id)
+        expect(next, link.job).toBeDefined()
+        if (version) {
+          expect(next!.variants?.map((v) => v.id), link.job).toContain(version)
+          expect(job.variants).toBeUndefined()
+          continue
+        }
+        // A next job with no versions suits every version of this one.
+        if (!next!.variants) continue
+        expect(next!.variants.map((v) => v.id)).toEqual(expect.arrayContaining((job.variants ?? []).map((v) => v.id)))
+        expect(Boolean(job.variants)).toBe(true)
+      }
     })
 
     test('every coveredBy names a safety question about the same hazard in the one guide before it', () => {
@@ -273,6 +282,9 @@ describe('foam-board-wall', () => {
 
   test('the prep guide leads here, and hang drywall allows for foam behind the strips', () => {
     expect(find('basement-wall-prep').next?.job).toBe('foam-board-wall')
+    expect(find('basement-wall-prep').orNext?.job).toBe('foam-stud-wall')
+    expect(find('foam-board-wall').next?.job).toBe('hang-drywall/furring')
+    expect(find('foam-stud-wall').next?.job).toBe('hang-drywall/wood')
     const furring = forVariant(find('hang-drywall'), 'furring')!.steps!.map((s) => s.text).join(' ')
     expect(furring).toContain('If foam board sits behind the strips')
     expect(furring).toContain('1/2-inch gap')

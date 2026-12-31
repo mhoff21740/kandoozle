@@ -83,6 +83,7 @@
     }
   ],
   "notApplicable": [],
+  "next": { "job": "hang-drywall/furring", "label": "Next: Hang drywall" },
   "rules": [
     {
       "questionId": "drilled-before",

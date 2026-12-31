@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, test } from 'vitest'
 import { jobs } from '../jobs'
 import { saveProgress } from '../progress'
 import { forVariant } from '../variants'
-import { renderJobList } from './jobList'
+import { renderJobList, WALL_STAGES } from './jobList'
 
 test('shows one link per job with its title and summary', () => {
   const root = document.createElement('div')
@@ -31,6 +31,52 @@ test('each job card has one decorative icon that adds no text', () => {
     expect(link.querySelectorAll('svg')).toHaveLength(1)
     expect(link.querySelector('svg')?.textContent).toBe('')
   }
+})
+
+describe('front page groups', () => {
+  const draw = (list = jobs) => {
+    const root = document.createElement('div')
+    renderJobList(root, list)
+    return root
+  }
+  const ids = (root: HTMLElement) =>
+    [...root.querySelectorAll('a')].map((a) => a.getAttribute('href')!.replace('#/job/', ''))
+
+  it('puts the small jobs first, then the wall guides in working order, each once', () => {
+    expect(ids(draw())).toEqual([
+      'drywall-cut-fit',
+      'drywall-patch-hole',
+      'light-switch-replace',
+      'basement-wall-prep',
+      'foam-board-wall',
+      'foam-stud-wall',
+      'insulate-wall',
+      'hang-drywall',
+      'tape-drywall',
+      'paint-drywall',
+    ])
+  })
+
+  it('names the two groups and every stage', () => {
+    const root = draw()
+    expect([...root.querySelectorAll('h2')].map((h) => h.textContent)).toEqual(['Small jobs', 'Finish a basement wall'])
+    expect([...root.querySelectorAll('h3')].map((h) => h.textContent)).toEqual([
+      '1. Get the wall ready',
+      '2. Insulate it: pick one',
+      '3. Cover it',
+      '4. Smooth the joints',
+      '5. Paint it',
+    ])
+  })
+
+  it('lists only guides that exist', () => {
+    for (const id of WALL_STAGES.flatMap((stage) => stage.jobs)) expect(jobs.map((j) => j.id)).toContain(id)
+  })
+
+  it('shows a guide nobody has placed yet with the small jobs', () => {
+    const root = draw([...jobs, { ...jobs[0], id: 'brand-new' }])
+    expect(ids(root).indexOf('brand-new')).toBe(3)
+  })
 })
 
 describe('progress on the job list', () => {

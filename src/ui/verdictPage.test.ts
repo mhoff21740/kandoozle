@@ -197,6 +197,14 @@ describe('next job link', () => {
     expect(links(verdict)).toEqual([])
   })
 
+  test.each([['try-it', 2], ['practice-first', 2], ['stop', 0]] as const)('a second choice on %s: %i links', (verdict, count) => {
+    const prep = jobs.find((j) => j.id === 'basement-wall-prep')!
+    const root = document.createElement('div')
+    renderVerdict(root, prep, verdict === 'stop' ? stopDecision : { verdict, reasons: ['Why.'], stopNotes: [] })
+    const hrefs = [...root.querySelectorAll('a')].map((a) => a.getAttribute('href')).filter((href) => href !== '#/')
+    expect(hrefs).toEqual(['#/job/foam-board-wall', '#/job/foam-stud-wall'].slice(0, count))
+  })
+
   test('does not show for a job without one', () => {
     expect(links('try-it', false)).toEqual([])
   })

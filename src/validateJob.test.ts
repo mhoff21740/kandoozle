@@ -249,6 +249,7 @@ describe('next job', () => {
 
   test.each([['later'], [null], [{ label: 'Next: Later' }], [{ job: 'later' }]])('reports %j', (next) => {
     expect(problemsFor((job) => (job.next = next))).toBe("sample: 'next' needs a 'job' and a 'label'.")
+    expect(problemsFor((job) => (job.orNext = next))).toBe("sample: 'orNext' needs a 'job' and a 'label'.")
   })
 })
 

@@ -138,7 +138,7 @@ function howToSections(job: Job, ticks?: Ticks): HTMLElement[] {
     section('A practice step', element('p', job.practiceStep)),
     section('Common mistakes', bulletList(job.commonMistakes), ...(job.comparisons ?? []).map(comparisonBox)),
     section('How to tell it’s good enough', element('p', job.goodEnough)),
-    ...(job.next ? [nextLink(job.next)] : []),
+    ...[job.next, job.orNext].flatMap((next) => (next ? [nextLink(next)] : [])),
   ]
 }
 

@@ -28,7 +28,8 @@ Copy an existing job file, rename it (for example `toilet-flapper.json`), and ch
 | `comparisons` | Optional. A good picture next to a bad one: `caption`, `good`, `goodAlt`, `bad`, `badAlt`, and `only` to limit it to some variants |
 | `variants` | Optional. Versions of the job, picked before the check-in: `id`, `label`, and optional extra `commonMistakes` |
 | `only` | Optional, on a step or tool. The variant ids it's for, like `["wood"]`. Leave it out to show it for every version |
-| `next` | Optional. The job that follows this one: `job` (its `id`) and `label` (the link text). If the next job has variants, they need the same ids as this job's; if it has none, the link goes straight to it |
+| `next` | Optional. The job that follows this one: `job` (its `id`) and `label` (the link text). If the next job has variants, they need the same ids as this job's; if it has none, the link goes straight to it. A job without variants can lead to one version of the next job by naming it, like `hang-drywall/wood`; safety answers never carry over a link like that |
+| `orNext` | Optional. A second choice of next job, in the same shape as `next`. Only for a job without variants |
 | `coveredBy` | Optional, on a safety question. The `id` of the safety question in the guide before (the one whose `next` is this job). A reader who passed it on the same wall confirms these on one screen. Only use it if the earlier question asks everything this one does, or nearly so: the reader answers this wording again, on today's wall |
 
 ### Questions
@@ -52,3 +53,7 @@ An error mentioning `JSON` or `Unexpected token` usually means a missing comma o
 ## Step wording and saved ticks
 
 A reader's ticks are saved by each step's wording. Rewording a step unticks just that step. Two steps in the same version of a guide must not read the same.
+
+## Where it shows on the front page
+
+A new job is listed under "Small jobs" by itself. If it belongs to finishing a wall, add its `id` to the right step in `WALL_STAGES` in `src/ui/jobList.ts`.
