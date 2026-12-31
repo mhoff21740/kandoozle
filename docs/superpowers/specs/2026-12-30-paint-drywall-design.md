@@ -82,3 +82,12 @@ No program code changes apart from the icon line.
 
 ## Not included
 Old painted walls, ceilings, trim, baseboards, oil-based paint, sprayers and wallpaper.
+
+## Changes after the safety review
+The built guide wins where it differs from the text above. A fresh reviewer read the finished text, and these changed:
+- **Order:** fresh air, the warm room and the breakers now come before checking and repairing the wall.
+- **Electricity:** prove the tester on something live, test inside each open box, and stop for an electrician if the circuit also runs a sump pump, freezer or medical equipment. Never turn on a breaker for a box with loose wires. The taping guide's last step says this too.
+- **Air and heat:** at least two openings to the outside, or don't paint. No heater that burns fuel.
+- **Old surfaces:** no tape on old paint in homes built before 1978 or of unknown age.
+- **Basements:** also no primer labeled "vapor barrier".
+- **Torn paper:** a water-based sealer, to avoid flammable fumes.

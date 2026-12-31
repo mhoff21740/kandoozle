@@ -2,6 +2,7 @@
   "id": "tape-drywall",
   "title": "Tape and mud drywall",
   "summary": "Turn hung drywall into a smooth wall that is ready for primer, using paper tape and ready-mixed joint compound. Walls only, and it takes several days.",
+  "next": { "job": "paint-drywall", "label": "Next: Prime and paint new drywall" },
   "sources": [
     "USG, Sheetrock Brand Installation and Finishing Guide (taping order, coats, knife widths, corners, screws, sanding): https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-gypsum-panels-installation-guide-en-J371.pdf",
     "USG, Sheetrock All Purpose Joint Compound data sheet (storage, thinning, drying, dust safety): https://www.usg.com/content/dam/USG/pdpmovedocuments/sheetrock-all-purpose-joint-compound-submittal-J1969.pdf",
@@ -108,7 +109,7 @@
     { "text": "To make less dust, you can use a damp sponge instead. Wet it, wring it out well, use only a few strokes on each spot and rinse it often. Too much water washes away the mud and can damage the paper.", "image": "steps/tape-drywall/damp-sponge.webp", "alt": "Two hands wring out a sponge over a bucket of water." },
     { "text": "Check with a light held close to the wall, shining along it. Shadows show humps and hollows. Run your fingertips across every joint: you should not feel an edge. Mark spots to fix with a pencil, add a thin coat, let it dry and sand again.", "image": "steps/tape-drywall/light-check.webp", "alt": "A light held close to the wall shows a shadow from a hump, and a pencil circles it." },
     { "text": "Wipe off the dust with a barely damp sponge and let the wall dry.", "image": "steps/tape-drywall/wipe-dust.webp", "alt": "A hand wipes sanding dust off a smooth seam with a sponge." },
-    { "text": "It is ready for primer when no tape, screw or ridge shows. Priming and painting are a separate job. Remove the tape from the boxes and fit the cover plates before you turn the breakers back on.", "image": "steps/tape-drywall/ready-for-primer.webp", "alt": "A smooth finished wall with only faint bands where the seams were." }
+    { "text": "It is ready for primer when no tape, screw or ridge shows. Priming and painting come next, in the Prime and paint new drywall guide. Remove the tape from the boxes and fit the cover plates before you turn the breakers back on. If a box has loose wires and no outlet or switch, leave its breaker off and taped, and call an electrician.", "image": "steps/tape-drywall/ready-for-primer.webp", "alt": "A smooth finished wall with only faint bands where the seams were." }
   ],
   "tools": [
     { "name": "Ready-mixed all-purpose joint compound", "cost": "$15-$25 a bucket", "image": "tools/joint-compound.webp" },

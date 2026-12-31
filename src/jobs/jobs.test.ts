@@ -358,6 +358,71 @@ describe('foam-stud-wall', () => {
   })
 })
 
+describe('paint-drywall', () => {
+  const job = () => jobFiles.map(([, j]) => j).find((j) => j.id === 'paint-drywall')!
+  const stepAt = (phrase: string) => job().steps!.findIndex((s) => s.text.includes(phrase))
+  const stepText = (phrase: string) => job().steps![stepAt(phrase)].text
+
+  test('cleans before primer, primes before paint, and puts the plates on before the power', () => {
+    const order = ['Choose the paint', 'Work out how much', 'Get fresh air moving', 'Turn off the breakers', 'Check the wall', 'Wipe off all the sanding dust', 'Prime the edges', 'Roll the primer', 'Check the primed wall', 'First coat of paint', 'Roll that wall', 'Second coat', 'Clean up', 'Finish'].map(stepAt)
+    expect(order).not.toContain(-1)
+    expect(order).toEqual([...order].sort((a, b) => a - b))
+    expect(job().steps).toHaveLength(18)
+    const last = stepText('Finish')
+    expect(last.indexOf('cover plates')).toBeLessThan(last.indexOf('breakers back on'))
+  })
+
+  test('states the sourced figures, and lets the can win', () => {
+    expect(stepText('Work out how much')).toContain('350 to 450 square feet')
+    expect(stepText('Warm the room')).toContain('50°F')
+    expect(stepText('Prime the edges')).toContain('2-1/2 inch')
+    expect(stepText('Roll the primer')).toContain('3/8-inch')
+    expect(stepText('Finish')).toContain('2 to 3 days')
+    for (const phrase of ['Know the words', 'Warm the room', 'Check the primed wall', 'Second coat']) expect(stepText(phrase)).toContain('can')
+  })
+
+  test('never seals a basement wall, and uses water-based paint only', () => {
+    const paint = stepText('Choose the paint')
+    expect(paint).toContain('latex')
+    expect(paint).toMatch(/basement.*vinyl wallpaper.*waterproofing paint.*vapor barrier/)
+  })
+
+  test('protects people from fumes, live boxes and dust', () => {
+    for (const who of ['children', 'pregnant', 'breathing problems']) expect(stepText('Get fresh air moving')).toContain(who)
+    expect(stepText('Turn off the breakers')).toContain('tester')
+    expect(stepText('Turn off the breakers')).toContain('circuit that is still on')
+    expect(stepText('Check the primed wall')).toContain('N95')
+  })
+
+  // Each of these came from the safety review of the finished text.
+  test('proves the tester works, checks open boxes, and never powers loose wires', () => {
+    const off = stepText('Turn off the breakers')
+    for (const phrase of ['sump pump', 'know is live', 'inside each box', 'without touching']) expect(off).toContain(phrase)
+    expect(off.indexOf('know is live')).toBeLessThan(off.indexOf('cover plates'))
+    expect(stepText('Finish')).toContain('loose wires')
+    expect(jobFiles.map(([, j]) => j).find((j) => j.id === 'tape-drywall')!.steps!.at(-1)!.text).toContain('loose wires')
+  })
+
+  test('needs a way in for air, safe heat, and care with old edges and tape', () => {
+    expect(stepText('Get fresh air moving')).toContain('two openings')
+    expect(stepText('Warm the room')).toContain('burns fuel')
+    expect(stepText('Check the wall')).toContain('N95')
+    expect(stepText('Check the wall')).toContain('water-based sealer')
+    expect(stepText('along any edge you')).toContain('1978')
+    expect(stepText('Check the primed wall')).toContain('Wash the brush')
+    expect(stepText('Clean up')).toContain('Leave the tape on the boxes')
+  })
+
+  test('carries every safety answer over from taping, and experience decides try or practice', () => {
+    for (const q of job().questions) if (q.kind === 'safety') expect(q.coveredBy, q.id).toBeDefined()
+    const tape = jobFiles.map(([, j]) => j).find((j) => j.id === 'tape-drywall')!
+    expect(tape.next?.job).toBe('paint-drywall')
+    expect(tape.steps!.at(-1)!.text).toContain('Prime and paint new drywall')
+    expect(decide(job(), { ...calmAnswers(job()), 'painted-before': 'yes' }).verdict).toBe('try-it')
+    expect(decide(job(), calmAnswers(job())).verdict).toBe('practice-first')
+  })
+})
+
 test('neighbouring guides point to the 2x3 wall', () => {
   const find = (id: string) => jobFiles.map(([, j]) => j).find((j) => j.id === id)!
   expect(find('hang-drywall').variants![0].label).toBe('Wood studs (2x3, 2x4 or 2x6)')

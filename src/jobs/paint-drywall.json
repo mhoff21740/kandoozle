@@ -1,0 +1,159 @@
+{
+  "id": "paint-drywall",
+  "title": "Prime and paint new drywall",
+  "summary": "Turn a taped, sanded drywall wall into a finished one with one coat of primer and two coats of paint. New drywall walls only, and it takes about two days.",
+  "sources": [
+    "U.S. EPA and Consumer Product Safety Commission, Healthy Indoor Painting Practices (fresh air, who should stay out, leftover paint): https://www.cpsc.gov/s3fs-public/painting.pdf",
+    "Benjamin Moore, How to Paint Interior Walls (roller, rows, two coats): https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/interiors/painting-walls",
+    "Benjamin Moore, How to Cut In Paint (brush, band width, edges first): https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/painting-101/cut-in-paint",
+    "Benjamin Moore, 11 Painting Mistakes to Avoid (loading tools, removing tape): https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/painting-101/avoid-11-painting-mistakes",
+    "Benjamin Moore, Drywall Primer (coverage, temperature; one maker's figures): https://www.benjaminmoore.com/en-us/product/benjamin-moore-drywall-primer/0380",
+    "Sherwin-Williams, How to Choose a Paint Finish: https://www.sherwin-williams.com/en-us/project-center/paint-sheen-guide.html",
+    "U.S. Department of Energy, Building America (latex paint and no vinyl wallpaper on basement walls): https://basc.pnnl.gov/resource-guides/no-vapor-retarders-interior-side-air-permeable-foundation-insulation",
+    "Baltimore County, Maryland, household waste (drying out leftover latex paint): https://www.baltimorecountymd.gov/departments/public-works/solid-waste/hhw",
+    "U.S. EPA, Lead-Safe Renovations for DIYers: https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers"
+  ],
+  "questions": [
+    {
+      "id": "damp",
+      "kind": "safety",
+      "hazard": "moisture-mold",
+      "coveredBy": "damp",
+      "text": "Do you see water stains, soft spots or mold on the drywall or around it, or does the room smell musty?",
+      "why": "Paint hides a damp wall while the damage keeps growing behind it.",
+      "stopGuidance": "Don't paint over it. Find and fix where the water is coming from first, and replace any board that got soft or moldy. If mold covers more than about a 3 by 3 foot patch, or the water was sewage or otherwise contaminated, call a professional.",
+      "image": "signs/moisture.webp",
+      "alt": "A wall with a brown water stain, dark mold spots and bubbled, crumbling paint."
+    },
+    {
+      "id": "moving",
+      "kind": "safety",
+      "hazard": "structural",
+      "coveredBy": "sagging",
+      "text": "Is any sheet sagging, bowing, loose or crumbling, or has a joint cracked since it was taped?",
+      "why": "Paint can't hold a wall together. A sheet or joint that moves will crack again, and may be a sign of a bigger problem.",
+      "stopGuidance": "Don't paint over it. Find out why it is moving first. If the framing is cracked, rotted or loose, have a carpenter or contractor repair it. Then fix the sheet or tape the joint again.",
+      "image": "signs/sagging-sheet.webp",
+      "alt": "A drywall sheet bulging out from the wall, pulled off its screws and cracked at the corner."
+    },
+    {
+      "id": "boxes",
+      "kind": "safety",
+      "hazard": "electrical",
+      "coveredBy": "boxes",
+      "text": "Is any outlet, switch or wire at this wall damaged or scorched, or is there one whose power you can't turn off?",
+      "why": "You'll take off the cover plates and work with wet paint and a metal roller frame right beside the electrical boxes.",
+      "stopGuidance": "Don't work around it. Keep away and have an electrician look first.",
+      "image": "signs/scorched-switch.webp",
+      "alt": "A switch plate with scorch marks, a melted corner and a wisp of smoke."
+    },
+    {
+      "id": "old-surface",
+      "kind": "safety",
+      "hazard": "asbestos-lead",
+      "coveredBy": "old-surface",
+      "text": "Will you sand, scrape or paint over any old paint, plaster, texture or joint compound, in a home built before 1980 or one whose age you don't know?",
+      "why": "Paint from before 1978 can contain lead, and older joint compound and texture can contain asbestos. Sanding or scraping them makes dust you can breathe in.",
+      "stopGuidance": "Don't sand, scrape or paint it. Have a sample tested by an accredited lab, or hire a certified professional. This guide is only for new drywall. Painting new drywall without touching anything old is a different situation."
+    },
+    {
+      "id": "painted-before",
+      "kind": "readiness",
+      "text": "Have you painted a wall with a brush and roller before?",
+      "why": "Keeping a neat edge and an even coat is the real skill in this job, and it's easy to rehearse first."
+    }
+  ],
+  "notApplicable": [
+    {
+      "hazard": "plumbing",
+      "reason": "Painting only touches the face of the wall. A leak would show up in the water and mold question above."
+    },
+    {
+      "hazard": "gas",
+      "reason": "Painting only touches the face of the wall and doesn't reach gas lines. The water-based paint this guide uses avoids the flammable cleaners that oil-based paint needs."
+    }
+  ],
+  "rules": [
+    {
+      "questionId": "painted-before",
+      "answer": "no",
+      "verdict": "practice-first",
+      "reason": "Your first edges and rows are the ones most likely to show. Practice on a scrap of drywall first."
+    }
+  ],
+  "defaultVerdict": "try-it",
+  "defaultReason": "Nothing dangerous is in the way and you've painted before. Most mistakes here can be fixed with another coat.",
+  "steps": [
+    { "text": "Know the words, and check this guide fits. Primer is the first coat: it seals bare drywall so the paint looks even. To cut in means to brush a band of paint along the edges where a roller can't reach. Nap is how fluffy a roller is. A wet edge is paint that hasn't started to dry. This guide is for new drywall walls that are taped and sanded. It is not for old painted walls, ceilings, trim, or tiled shower and tub walls. If a paint can says something different from this guide, follow the can.", "image": "steps/paint-drywall/words.webp", "alt": "A bare taped wall with a brush, a roller, a tray and two paint cans in front of it." },
+    { "text": "Plan for about two days: primer on the first, two coats of paint on the second. Each coat has to dry before the next. If you are painting the ceiling too, do that before the walls, so drips land on bare drywall.", "image": "steps/paint-drywall/plan.webp", "alt": "Three views of one wall: bare with pale seams, all white with primer, and evenly painted." },
+    { "text": "Choose the paint. Buy primer made for new drywall and paint labeled for indoor use, both latex (water-based). Never use outdoor paint inside. Flat or eggshell paint hides small bumps best. Satin or semi-gloss suits a busy room or a bathroom, but shows more flaws. On a basement wall use ordinary latex primer and flat or eggshell latex paint. Don't use vinyl wallpaper, waterproofing paint or primer labeled 'vapor barrier' there, because they can trap damp in the wall.", "image": "steps/paint-drywall/choose-paint.webp", "alt": "A hand picks a can from a shelf of plain paint cans, with color cards beside it." },
+    { "text": "Work out how much to buy. Measure each wall in feet and multiply its width by its height, then add the walls together. A gallon of drywall primer covers roughly 350 to 450 square feet. The paint can says how far the paint goes: buy enough for two coats, all at once, so the color matches.", "image": "steps/paint-drywall/measure.webp", "alt": "Two hands stretch a yellow tape measure across the bottom of a bare taped wall." },
+    { "text": "Get fresh air moving. Open the windows and any outside door wide. You need at least two openings to the outside: one for the fan, and one to let air in. An open outside door upstairs counts, if the doors in between stay open. If you don't have two, don't paint: ask a painting contractor how to air the room safely. Set a box fan in one window so it blows out, and fix it so it can't fall. If it rains or snows, turn the fan off and take it out of the window. Keep children, anyone who is pregnant and anyone with breathing problems out of the room. Take breaks outside. If your eyes water, your head hurts, you feel dizzy or it's hard to breathe, leave the room.", "image": "steps/paint-drywall/fresh-air.webp", "alt": "Air comes in through one open window and a box fan in the other window blows it out." },
+    { "text": "Warm the room and protect it. Keep it at 50°F or warmer, or what the can says, while you paint and while every coat dries. If you can't keep it that warm with the windows open, wait for milder weather. Never use a heater that burns fuel, and never leave any heater running near drop cloths or while you're out. Cover the floor with drop cloths and move everything away from the walls. Stand on a sturdy step stool, never a chair or bucket, and move it instead of leaning out.", "image": "steps/paint-drywall/room-ready.webp", "alt": "A drop cloth covers the floor along a bare wall, with a step stool standing flat on it." },
+    { "text": "Turn off the breakers for every outlet and switch on these walls, and tape them off. If one also runs a sump pump, freezer or medical equipment, stop until an electrician has set up safe power for it. Try your voltage tester on something you know is live, check every outlet and switch, then try it on the live thing again. Take off the cover plates and test inside each box without touching anything. If the tester lights or beeps, stop and call an electrician. Stick painter's tape over the openings. Leave the breakers off until the last step. Light the room with a battery work light. If you use a fan or heater, plug it into a circuit that is still on, and keep its cord dry and out of your way.", "image": "steps/tape-drywall/power-off.webp", "alt": "A hand holds a voltage tester beside an electrical box covered with blue tape, with a work light on the floor." },
+    { "text": "Check the wall. Every seam and screw spot is dry, one even pale color, with no darker patches. Hold a light close to the wall and shine it along the surface: shadows show bumps. Fill hollows with a thin layer of joint compound and let it dry. Sand bumps lightly, wearing an N95 dust mask and safety glasses. If you find torn brown paper, brush it with a water-based sealer labeled for torn drywall paper and let it dry.", "image": "steps/tape-drywall/light-check.webp", "alt": "A light held close to the wall shows a shadow from a hump, and a pencil circles it." },
+    { "text": "Wipe off all the sanding dust with a barely damp sponge, then let the wall dry. Paint sticks to dust instead of the wall, and peels.", "image": "steps/tape-drywall/wipe-dust.webp", "alt": "A hand wipes sanding dust off a smooth seam with a sponge." },
+    { "text": "Stick painter's tape along any edge you don't want painted, such as a finished ceiling or a door frame. Press its edge down firmly. If the home was built before 1978, or you don't know its age, don't stick tape to old paint: pulling it off can lift lead paint. Brush slowly along that edge instead. Rinse the new roller cover and let it dry, so it doesn't leave fluff on the wall.", "image": "steps/paint-drywall/tape-edges.webp", "alt": "A thumb presses blue tape down along a door frame beside a bare wall." },
+    { "text": "Prime the edges. Stir the primer. Dip the 2-1/2 inch angled brush about 1 inch deep and tap off the extra. Brush a band about 3 inches wide along the ceiling, the corners, the floor and around each box. Keep paint out of the boxes.", "image": "steps/paint-drywall/cut-in-primer.webp", "alt": "A hand with an angled brush paints a white band along the top of a bare wall." },
+    { "text": "Roll the primer. Use a roller with a 3/8-inch nap. Pour about 1/2 inch of primer into the tray, roll until the cover is evenly wet, and roll the extra off on the slope. Roll from the top down with light pressure, overlapping each row by about 3 inches. Cover all of the wall. Bare paper and joint compound soak up paint differently, and primer evens that out.", "image": "steps/paint-drywall/roll-primer.webp", "alt": "A roller rolls white primer down a bare wall, overlapping the row beside it." },
+    { "text": "Check the primed wall. Wash the brush, roller and tray with soap and water first, and let them dry. Let the wall dry for as long as the can says, then shine a light along it. Primer shows bumps you missed. Fill them with a thin layer of joint compound and let it dry. Sand it lightly, wearing an N95 dust mask and safety glasses. Wipe off the dust and prime those spots again.", "image": "steps/paint-drywall/check-primer.webp", "alt": "A light held close to a white primed wall shows one small bump, and a finger points to it." },
+    { "text": "First coat of paint. Stir the paint to the bottom of the can. If you have two cans of the same color, mix them together in a clean bucket. Cut in the edges of one wall only, in a band about 3 inches wide.", "image": "steps/paint-drywall/cut-in-paint.webp", "alt": "A hand with an angled brush paints a colored band down the corner of a white primed wall." },
+    { "text": "Roll that wall right away, while the edges are still wet, so they blend in. Roll from the top down with light pressure, overlapping each row by about 3 inches. Don't go back over paint that has started to dry, because it leaves marks. Smooth out drips as you see them. Then cut in and roll the next wall.", "image": "steps/paint-drywall/roll-paint.webp", "alt": "A roller spreads paint down a wall, reaching into the wet painted band at the edge." },
+    { "text": "Second coat. Wrap the brush and roller tightly in plastic wrap so they don't dry out, and wait as long as the can says. Then cut in and roll each wall again the same way.", "image": "steps/paint-drywall/second-coat.webp", "alt": "A roller spreads a second, even coat over a wall that is already the same color but patchy." },
+    { "text": "Clean up. Pull the tape off the edges slowly, before the last coat is completely dry, so it doesn't peel paint away. Leave the tape on the boxes. Wash the brush, roller and tray with soap and water. Close the cans tightly. To throw away leftover latex paint, ask your county first. Some Maryland counties want it dried hard in the open can, with cat litter mixed in, before it goes in the trash.", "image": "steps/paint-drywall/clean-up.webp", "alt": "A hand slowly peels blue tape away from the edge of a painted wall." },
+    { "text": "Finish. When the paint is dry, take the tape off the boxes and put the cover plates on. If a box has loose wires and no outlet or switch, leave its breaker off and taped, and call an electrician. Turn the other breakers back on. Keep the windows open for 2 to 3 days, and stay out of the room as much as you can. Keep children, anyone who is pregnant and anyone with breathing problems out until then.", "image": "steps/paint-drywall/finish.webp", "alt": "A hand screws a white cover plate onto an outlet in an evenly painted wall." }
+  ],
+  "tools": [
+    { "name": "Drywall primer and indoor latex paint", "cost": "$50-$120", "note": "For one room. See the step on how much to buy.", "image": "tools/primer-and-paint.webp" },
+    { "name": "2-1/2 inch angled brush", "cost": "$8-$18", "note": "Made for latex paint.", "image": "tools/angled-brush.webp" },
+    { "name": "Roller frame, 3/8-inch nap covers and a pole", "cost": "$20-$40", "note": "The pole saves climbing.", "image": "tools/paint-roller.webp" },
+    { "name": "Paint tray and stir stick", "cost": "$5-$12", "image": "tools/paint-tray.webp" },
+    { "name": "Drop cloths", "cost": "$10-$25", "image": "tools/drop-cloth.webp" },
+    { "name": "Painter's tape", "cost": "$4-$8", "image": "tools/painters-tape.webp" },
+    { "name": "Box fan", "cost": "$20-$40", "image": "tools/box-fan.webp" },
+    { "name": "Non-contact voltage tester", "cost": "$15-$30", "image": "tools/voltage-tester.webp" },
+    { "name": "Battery work light", "cost": "$15-$30", "image": "tools/work-light.webp" },
+    { "name": "Sturdy step stool", "cost": "$20-$40", "image": "tools/step-stool.webp" },
+    { "name": "Fine sanding sponge", "cost": "$4-$8", "note": "Only for bumps you find.", "image": "tools/sanding-sponge.webp" },
+    { "name": "Joint compound", "cost": "$8-$15", "note": "Only for bumps you find.", "image": "tools/joint-compound.webp" },
+    { "name": "Water-based sealer for torn drywall paper", "cost": "$10-$20", "note": "Only for torn paper.", "image": "tools/torn-paper-sealer.webp" },
+    { "name": "6-inch taping knife", "cost": "$5-$10", "note": "Only for bumps you find.", "image": "tools/wide-knife.webp" },
+    { "name": "Tape measure", "cost": "$8-$15", "image": "tools/tape-measure.webp" },
+    { "name": "Screwdriver", "cost": "$5-$12", "note": "For the cover plates.", "image": "tools/screwdrivers.webp" },
+    { "name": "Bucket, sponge and plastic wrap", "cost": "$8-$15", "image": "tools/bucket-and-sponge.webp" },
+    { "name": "N95 dust mask and safety glasses", "cost": "$10-$25", "note": "For sanding. A dust mask does not stop paint fumes: fresh air does.", "image": "tools/dust-mask.webp" }
+  ],
+  "practiceStep": "Prime a scrap of drywall and let it dry. Brush a band of paint along one edge, then roll the rest while the band is still wet. When it's dry, look at it from the side. If you can see where the band ends, the band dried before you rolled, or you pressed too hard.",
+  "commonMistakes": [
+    "Skipping the primer, so the joints show through as dull or shiny bands.",
+    "Cutting in the whole room first, so the edges dry before you roll and show as a frame.",
+    "Going back over paint that has started to dry.",
+    "Pressing hard to stretch the last of the paint, which leaves lines. Load the roller again instead.",
+    "Painting over dust, so the paint peels.",
+    "Leaving the tape on until the paint is hard, so paint peels off with it."
+  ],
+  "goodEnough": "In normal room light the color is even, with no joints, roller lines or bare spots showing. The edges look straight from a few steps away. Small flaws you can only see with your nose to the wall don't matter.",
+  "comparisons": [
+    {
+      "caption": "Primer first",
+      "good": "compare/paint-drywall-primer-good.webp",
+      "goodAlt": "An evenly painted wall with no seams showing.",
+      "bad": "compare/paint-drywall-primer-bad.webp",
+      "badAlt": "A painted wall with dull bands showing over every seam."
+    },
+    {
+      "caption": "Rolling while the edge is wet",
+      "good": "compare/paint-drywall-edge-good.webp",
+      "goodAlt": "A painted corner where the edge blends into the wall.",
+      "bad": "compare/paint-drywall-edge-bad.webp",
+      "badAlt": "A painted corner with a darker band along the edge, like a frame."
+    },
+    {
+      "caption": "How much paint",
+      "good": "compare/paint-drywall-coat-good.webp",
+      "goodAlt": "A smooth, even coat of paint.",
+      "bad": "compare/paint-drywall-coat-bad.webp",
+      "badAlt": "Thick paint with long drips running down the wall."
+    }
+  ]
+}
