@@ -38,7 +38,7 @@ Save into `public/steps/paint-drywall/`.
 5. `roll-paint.webp`: The same white wall with a fresh, shiny sage green band along the corner and the top. A roller rolls sage green right into the wet band, so the two join with no line between them.
 6. `fresh-air.webp`: A room with a bare wall and two open windows. A square box fan is fixed firmly in one window opening, blowing outdoors. A few curved lines show air coming in through the empty window, crossing the room and going out through the fan.
 
-## Redo (6 pictures)
+## Redo (8 pictures)
 
 Keep everything not mentioned the same as in the picture already there, and save over it.
 
@@ -53,6 +53,11 @@ In `public/compare/`:
 
 5. `paint-drywall-primer-bad.webp`: Not an even grid. Show only drywall seams: one level band all the way across the middle, one upright band above it left of center, and one upright band below it right of center. The bands are slightly darker and duller than the wall, with soft edges.
 6. `paint-drywall-edge-bad.webp`: No black outlines around the dark band. The band along the corner and the ceiling is the same green, only a little darker, with a slightly uneven edge, so it looks like paint and not like wood trim.
+
+In `public/tools/` (600x600 WebP under 40 KB):
+
+7. `angled-brush.webp`: The bristles must look like bristles, not a solid blade: tan, with many thin dark lines running down to the slanted tips. No green.
+8. `bucket-and-sponge.webp`: Two buckets side by side, not one. Keep the sponge and the roll of clear wrap in front.
 
 ## Batch 2: the other steps (9 pictures)
 
