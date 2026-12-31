@@ -24,6 +24,6 @@
 
 ### Task 3: The other guides, one commit each
 - [x] `foam-stud-wall.json` (mirror the foam board wording where a sentence is shared), `basement-wall-prep.json`, `paint-drywall.json`: trim, parts, stop rules
-- [ ] `insulate-wall.json`, `drywall-hang.json`, `drywall-tape.json`: parts and stop rules only
-- [ ] `drywall-cut-fit.json`, `drywall-patch-hole.json`, `light-switch-replace.json`: stop rules only
-- [ ] Give the owner the before and after of every changed sentence
+- [x] `insulate-wall.json`, `drywall-hang.json`, `drywall-tape.json`: parts and stop rules only
+- [x] `light-switch-replace.json`: stop rules only. `drywall-cut-fit.json` and `drywall-patch-hole.json` have no stop rules, so they stay as they were
+- [x] Give the owner the before and after of every changed sentence
