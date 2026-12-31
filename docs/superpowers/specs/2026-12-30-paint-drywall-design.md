@@ -91,3 +91,12 @@ The built guide wins where it differs from the text above. A fresh reviewer read
 - **Old surfaces:** no tape on old paint in homes built before 1978 or of unknown age.
 - **Basements:** also no primer labeled "vapor barrier".
 - **Torn paper:** a water-based sealer, to avoid flammable fumes.
+
+## Changes after the four-round review
+- **Fan:** only in homes where nothing burns fuel, to match the foam guides. Elsewhere, open windows and doors alone, with a carbon monoxide alarm. The EPA and CPSC booklet allows this: "If fans cannot be used, make sure that rooms being painted have adequate cross-ventilation."
+- **Tester:** silence on the live item means don't trust it. Test again each day.
+- **20 steps:** fresh air and power are each split in two. Both new steps reuse a picture.
+- **Before buying:** step 2 gives the real time and sends readers to the air and power steps first.
+- **Repairs:** seal torn paper, fill hollows, sand bumps, in that order.
+- **Tape:** comes off as each wall is finished. Wait for the can's "recoat" time.
+- **Old-surface question:** new drywall and new joint compound don't count.

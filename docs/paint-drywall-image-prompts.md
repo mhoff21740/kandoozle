@@ -38,6 +38,22 @@ Save into `public/steps/paint-drywall/`.
 5. `roll-paint.webp`: The same white wall with a fresh, shiny sage green band along the corner and the top. A roller rolls sage green right into the wet band, so the two join with no line between them.
 6. `fresh-air.webp`: A room with a bare wall and two open windows. A square box fan is fixed firmly in one window opening, blowing outdoors. A few curved lines show air coming in through the empty window, crossing the room and going out through the fan.
 
+## Redo (6 pictures)
+
+Keep everything not mentioned the same as in the picture already there, and save over it.
+
+In `public/steps/paint-drywall/`:
+
+1. `cut-in-primer.webp`: The dots down the wall are small, pale, off-white filled spots, never gray or dark. The fresh white band is solid white, with no dots showing through it.
+2. `roll-primer.webp`: Take out the black line under the white band at the top. The band and the rolled white primer run together as one solid white area.
+3. `choose-paint.webp`: Every can is closed with a flat lid, including the one in the hand. No paint shows.
+4. `check-primer.webp`: Make the bump on the white wall much bigger: a smooth raised lump about as wide as two fingertips, with a clear soft gray shadow on the side away from the light. It must be easy to see on a phone.
+
+In `public/compare/`:
+
+5. `paint-drywall-primer-bad.webp`: Not an even grid. Show only drywall seams: one level band all the way across the middle, one upright band above it left of center, and one upright band below it right of center. The bands are slightly darker and duller than the wall, with soft edges.
+6. `paint-drywall-edge-bad.webp`: No black outlines around the dark band. The band along the corner and the ceiling is the same green, only a little darker, with a slightly uneven edge, so it looks like paint and not like wood trim.
+
 ## Batch 2: the other steps (9 pictures)
 
 Save into `public/steps/paint-drywall/`.
@@ -72,4 +88,4 @@ Save into `public/tools/`. Match `public/tools/wide-knife.webp`: one object, or 
 3. `paint-tray.webp`: a sloped paint tray with a little white paint in its deep end, and a wooden stir stick
 4. `drop-cloth.webp`: a neatly folded tan canvas cloth with one corner turned back
 5. `box-fan.webp`: a square box fan seen from the front, slightly from one side
-6. `bucket-and-sponge.webp`: a small plain bucket, a yellow sponge and a roll of clear plastic wrap
+6. `bucket-and-sponge.webp`: two small plain buckets, a yellow sponge and a roll of clear plastic wrap
