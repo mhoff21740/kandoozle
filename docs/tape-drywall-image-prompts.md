@@ -113,3 +113,13 @@ Overwrite these files. "Rules for every batch" still apply.
 3. `public/compare/tape-drywall-bubble-bad.webp`: Match `public/compare/tape-drywall-bubble-good.webp` exactly (same warm-gray mud band, same tan tape, same position), but the tape has two large raised blisters, drawn as rounded bumps with a shaded side and a small shadow, and one long edge peeled up off the mud.
 4. `public/compare/tape-drywall-ridge-good.webp`: Close view of off-white drywall filling the picture, with one wide pale gray band of dry mud running top to bottom. The band's edges fade softly into the drywall. A work light at the left edge shines across it. No lines or shadows.
 5. `public/compare/tape-drywall-ridge-bad.webp`: The same view, light and band, but the band has hard raised edges and several uneven knife ridges, each drawn as a thick wavy lump of mud casting a dark shadow to the right.
+
+## Redo 3: one picture
+
+Draw it new; don't start from the picture already there. Save over `public/steps/tape-drywall/fill-gap.webp` (1200x900 WebP under 150 KB).
+
+1. `fill-gap.webp`: Very close view, straight on, of one upright gap between two off-white drywall sheets, running from the top edge of the picture to the bottom edge at the center. The gap is drawn wide, about 60 pixels, and stays the same width all the way down.
+   - **Above the knife:** the gap is empty and dark.
+   - **Below the knife:** the gap is packed full with warm-gray paste (`#a89e90`), edge to edge, flat and smooth, exactly as wide as the dark part above. No lumps, and nothing smeared on the sheets.
+   - **The knife:** a 6-inch knife with its flat steel blade lying across the gap, at the exact place where dark changes to gray. Its yellow and black handle points to the right, held by one gloved hand. A small, low ridge of the same paste sits along the top edge of the blade, only over the gap. Nothing hangs off the blade.
+   - **Leave out:** the bag, the bucket, the floor and the ceiling. One upright row of screw heads far to each side is enough.
