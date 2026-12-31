@@ -1,5 +1,6 @@
 import { element } from './ui/dom'
 
+// The app's old name: changing it would forget readers' choice.
 const KEY = 'nofeardiy-app:theme' // also read by the script in index.html, which sets the mode before the page appears
 
 // Switches between light and dark. The label says what a tap does.

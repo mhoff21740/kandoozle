@@ -1,8 +1,8 @@
-# nofeardiy
+# Kandoozle
 
-**Should you try that home repair yourself?** nofeardiy is for people who believe they break more than they fix, but want to learn to fix.
+**Should you try that home repair yourself?** Kandoozle is for people who believe they break more than they fix, but want to learn to fix.
 
-**Try it: https://mhoff21740.github.io/nofeardiy-app/**
+**Try it: https://mhoff21740.github.io/kandoozle/**
 
 > **Status: version 1 is live,** with three jobs: cut and fit drywall, patch a small hole, and replace a light switch. It hasn't been tested on real jobs yet.
 
@@ -34,7 +34,7 @@ For jobs you can try or practice, you'll also see numbered steps with pictures, 
 
 ## Safety first
 
-**Stopping is a good outcome.** If a job may involve live or unknown wiring, gas, plumbing, structural changes, mold, or hazardous materials such as asbestos or lead paint, nofeardiy will tell you to stop and explain what to find out first. Answering "not sure" to a safety question counts the same as "yes", and nothing overrides it.
+**Stopping is a good outcome.** If a job may involve live or unknown wiring, gas, plumbing, structural changes, mold, or hazardous materials such as asbestos or lead paint, Kandoozle will tell you to stop and explain what to find out first. Answering "not sure" to a safety question counts the same as "yes", and nothing overrides it.
 
 ## Roadmap
 
@@ -64,4 +64,4 @@ The author isn't a developer. This project is also how they're learning to build
 
 ## Disclaimer
 
-nofeardiy offers general guidance, not professional advice. Rules vary by location, so follow your local codes and manufacturer instructions, and when in doubt, ask a qualified professional. Guidance is written with the United States in mind.
+Kandoozle offers general guidance, not professional advice. Rules vary by location, so follow your local codes and manufacturer instructions, and when in doubt, ask a qualified professional. Guidance is written with the United States in mind.

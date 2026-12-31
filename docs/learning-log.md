@@ -104,7 +104,7 @@ Plain-English notes on each new idea, added as the project grows. Newest tasks g
 
 **GitHub Pages and Actions.** Pages hosts the site for free. An Action is a script GitHub runs for you: on every push to `main` it installs, tests, builds and publishes. A failing test stops the publish.
 
-**Base path.** The live site sits in a subfolder (`/nofeardiy-app/`), not at the top of a domain. Links to files have to include it, or they work on your computer and break online.
+**Base path.** The live site sits in a subfolder (`/kandoozle/`), not at the top of a domain. Links to files have to include it, or they work on your computer and break online.
 
 ## Later: looks and pictures
 

@@ -68,7 +68,18 @@ header,
 }
 
 header {
-  text-align: right;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-name {
+  display: flex;
+  align-items: center;
+  min-height: var(--tap);
+  color: inherit;
+  font: 700 1.25rem var(--display);
+  text-decoration: none;
 }
 
 @media print {

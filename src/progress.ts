@@ -2,7 +2,7 @@ import type { Answer } from './types'
 
 // Remembers, on this device only, which steps of a guide are ticked and how its check-in was answered.
 // Ticks are kept by step wording, so editing a guide can't move them to a different step.
-const KEY = 'nofeardiy-app:progress'
+const KEY = 'nofeardiy-app:progress' // the app's old name: changing it would lose readers' ticks
 
 export interface Progress {
   done: string[] // the wording of each ticked step

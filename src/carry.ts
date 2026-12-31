@@ -1,5 +1,5 @@
 // Remembers, on this device only, which guide's safety questions were all answered "No".
-const KEY = 'nofeardiy-app:passed'
+const KEY = 'nofeardiy-app:passed' // the app's old name: changing it would lose what readers saved
 
 export interface Passed {
   variant?: string
