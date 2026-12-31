@@ -1,3 +1,4 @@
+import { splitSentences } from '../sentences'
 import type { Comparison, Decision, Job, Step } from '../types'
 import { verdictLabel } from '../verdict'
 import { element, picture } from './dom'
@@ -78,6 +79,24 @@ function tickBox(item: HTMLElement, checked: boolean, onToggle: () => void): HTM
   return box
 }
 
+// One sentence per line, so a long step never reads as a block. Stop rules in a row share one box.
+function stepText(step: Step): HTMLElement {
+  const box = element('div', undefined, 'step-text')
+  let rules: HTMLElement | undefined
+  for (const sentence of splitSentences(step.text)) {
+    const part = step.parts?.find((p) => p.from === sentence)
+    if (part) box.append(element('h3', part.title))
+    const isStop = step.stop?.includes(sentence)
+    if (!isStop || part) rules = undefined
+    if (isStop && !rules) {
+      rules = element('div', undefined, 'stop-rules')
+      box.append(rules)
+    }
+    ;(rules ?? box).append(element('p', sentence))
+  }
+  return box
+}
+
 // The Steps section. With ticks it adds a box to every step, a count and a way to start again.
 function stepContent(steps: Step[], ticks?: Ticks): HTMLElement[] {
   const list = element('ol', undefined, 'steps')
@@ -91,7 +110,8 @@ function stepContent(steps: Step[], ticks?: Ticks): HTMLElement[] {
     ticks!.onChange(boxes.filter(([, box]) => box.checked).map(([text]) => text))
   }
   for (const step of steps) {
-    const item = element('li', step.text)
+    const item = element('li')
+    item.append(stepText(step))
     if (step.image) item.append(picture(step.image, step.alt ?? ''))
     if (step.caption) item.append(element('p', step.caption, 'caption'))
     if (ticks) boxes.push([step.text, tickBox(item, ticks.done.includes(step.text), changed)])

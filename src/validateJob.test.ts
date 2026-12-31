@@ -160,6 +160,24 @@ describe('validateJob steps', () => {
   })
 })
 
+describe('validateJob step parts and stop rules', () => {
+  const withStep = (extra: object) => problemsFor((job) => (job.steps = [{ text: 'Cut it. If wet, stop.', ...extra }]))
+
+  test('sentences copied from the step are fine', () => {
+    expect(withStep({ parts: [{ title: 'Check', from: 'If wet, stop.' }], stop: ['If wet, stop.'] })).toBe('')
+  })
+
+  test('names a sentence that is not in the step', () => {
+    expect(withStep({ stop: ['Not here.'] })).toContain("step 1 'stop' has a sentence that isn't in its text: 'Not here.'")
+    expect(withStep({ parts: [{ title: 'Check', from: 'Cut' }] })).toContain("step 1 'parts' has a sentence that isn't in its text: 'Cut'")
+  })
+
+  test('names a part with no title, and a list that is not a list', () => {
+    expect(withStep({ parts: [{ from: 'Cut it.' }] })).toContain("step 1 has a part with no 'title'")
+    expect(withStep({ stop: 'Cut it.' })).toContain("step 1 'stop' must be a list")
+  })
+})
+
 describe('validateJob question pictures', () => {
   test('names a question picture with no description', () => {
     expect(problemsFor((job) => (job.questions[0].image = 'signs/a.webp'))).toContain("question 'wires' has a picture but no 'alt'")

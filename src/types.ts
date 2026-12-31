@@ -62,6 +62,8 @@ export interface Step {
   alt?: string
   only?: string[] // variant ids; leave out to show for all
   caption?: string // only for a detail the picture alone makes easy to miss
+  parts?: { title: string; from: string }[] // titles inside a long step, each with the exact sentence it goes above
+  stop?: string[] // exact sentences of the text that say when to stop, shown in a red-edged box
 }
 
 // A right way next to a wrong way.

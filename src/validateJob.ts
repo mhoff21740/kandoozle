@@ -1,3 +1,4 @@
+import { splitSentences } from './sentences'
 import { HAZARDS } from './types'
 
 type Obj = Record<string, unknown>
@@ -8,7 +9,7 @@ const REQUIRED_TEXT_FIELDS = ['id', 'title', 'summary', 'defaultReason', 'practi
 const DEFAULT_VERDICTS = ['try-it', 'practice-first', 'call-a-pro']
 const VARIANT_KEYS = ['id', 'label', 'commonMistakes']
 const ITEM_KEYS = {
-  steps: ['text', 'image', 'alt', 'caption', 'only'],
+  steps: ['text', 'image', 'alt', 'caption', 'only', 'parts', 'stop'],
   tools: ['name', 'cost', 'note', 'image', 'only'],
   comparisons: ['caption', 'good', 'goodAlt', 'bad', 'badAlt', 'only'],
 }
@@ -101,6 +102,22 @@ function checkHazards(questions: Obj[], notApplicable: Obj[], name: string): str
   return problems
 }
 
+// Catches a title or stop rule that would silently vanish because its sentence was reworded.
+function checkSentences(step: Obj, where: string): string[] {
+  const sentences: unknown[] = splitSentences(step.text as string)
+  const missing = (field: string, list: unknown[]) =>
+    list.filter((s) => !sentences.includes(s)).map((s) => `${where} '${field}' has a sentence that isn't in its text: '${s}'.`)
+  const parts = asList(step.parts).map((part) => (isObject(part) ? part : {}))
+  return [
+    ...['parts', 'stop']
+      .filter((field) => step[field] !== undefined && !Array.isArray(step[field]))
+      .map((field) => `${where} '${field}' must be a list.`),
+    ...parts.filter((part) => !hasText(part.title)).map(() => `${where} has a part with no 'title'.`),
+    ...missing('parts', parts.map((part) => part.from)),
+    ...missing('stop', asList(step.stop)),
+  ]
+}
+
 function checkSteps(steps: unknown, name: string): string[] {
   if (steps === undefined) return []
   if (!Array.isArray(steps)) return [`${name}: 'steps' must be a list.`]
@@ -109,7 +126,7 @@ function checkSteps(steps: unknown, name: string): string[] {
     if (step.image !== undefined && !hasText(step.alt)) {
       return [`${name}: step ${i + 1} has a picture but no 'alt' description of it.`]
     }
-    return []
+    return checkSentences(step, `${name}: step ${i + 1}`)
   })
 }
 

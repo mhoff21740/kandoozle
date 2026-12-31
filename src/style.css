@@ -379,6 +379,31 @@ a.back + a.back {
   border-radius: var(--radius);
 }
 
+.step-text p {
+  margin: 0 0 0.6rem;
+}
+
+/* The first line says what the step is. */
+.step-text > p:first-child {
+  font-weight: 700;
+}
+
+.step-text h3 {
+  margin: 1.25rem 0 0.4rem;
+  font-family: var(--display);
+  font-size: 1.15rem;
+}
+
+/* The words say stop; the red edge only makes them easier to find. */
+.stop-rules {
+  margin: 0.75rem 0;
+  padding: 0.6rem 0.75rem 0.05rem;
+  border: 1px solid var(--line);
+  border-left: 0.35rem solid var(--danger);
+  border-radius: 0.25rem;
+  font-weight: 600;
+}
+
 .steps li::before {
   content: counter(step);
   display: grid;

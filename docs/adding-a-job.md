@@ -22,7 +22,7 @@ Copy an existing job file, rename it (for example `toilet-flapper.json`), and ch
 | `notApplicable` | Dangers this job doesn't involve, each with a reason |
 | `rules` | What a readiness answer does to the verdict |
 | `defaultVerdict`, `defaultReason` | The result when no rule applies: `try-it`, `practice-first` or `call-a-pro` |
-| `steps` | Numbered how-to. Each has `text`, `image`, `alt`, and an optional `caption` |
+| `steps` | Numbered how-to. Each has `text`, `image`, `alt`, and an optional `caption`, `parts` and `stop` (see Long steps) |
 | `tools` | Each has `name`, `cost`, `image`, and an optional `note` |
 | `practiceStep`, `commonMistakes`, `goodEnough` | The practice advice, the mistakes to avoid, and how to tell the result is fine |
 | `comparisons` | Optional. A good picture next to a bad one: `caption`, `good`, `goodAlt`, `bad`, `badAlt`, and `only` to limit it to some variants |
@@ -37,6 +37,15 @@ Copy an existing job file, rename it (for example `toilet-flapper.json`), and ch
 - A **safety** question has `"kind": "safety"`, a `hazard` and `stopGuidance`. Answering yes or "not sure" means **Stop**, so word it so that "yes" means danger.
 - A **readiness** question has `"kind": "readiness"` and is answered yes or no.
 - The six hazards are `electrical`, `plumbing`, `gas`, `structural`, `asbestos-lead` and `moisture-mold`. Every job must cover all six, with either a safety question or a `notApplicable` entry.
+
+### Long steps
+
+Every sentence is shown on its own line, and the first one is bold, so start a step with a short sentence that says what to do.
+
+- `parts` puts titles inside a long step. Each has a `title` and `from`: the exact sentence it goes above. Don't let a title promise more than the text, such as "Turn the power on" when the text says "unless".
+- `stop` lists the exact sentences that say when to stop, leave or call a pro. They get a red edge. Use it only for those: if everything is red, nothing stands out.
+
+If you reword one of those sentences in `text`, change it here too. The tests tell you if you forget.
 
 ### Pictures
 

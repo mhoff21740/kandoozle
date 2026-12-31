@@ -142,6 +142,18 @@ test('a step caption shows under its step', () => {
   expect(root.querySelector('ol.steps li .caption')?.textContent).toBe('Stay clear.')
 })
 
+test('a step shows one sentence per line, with part titles and its stop rules boxed together', () => {
+  const text = 'Drill a hole. Keep it level. Look inside. If wet, stop. Call a pro. Wipe it.'
+  const step = { text, parts: [{ title: 'Look first', from: 'Look inside.' }], stop: ['If wet, stop.', 'Call a pro.'] }
+  const root = document.createElement('div')
+  renderVerdict(root, { ...job, steps: [step] }, practiceDecision)
+  const box = root.querySelector('.step-text')!
+  expect([...box.children].map((el) => el.tagName + (el.className && `.${el.className}`))).toEqual(['P', 'P', 'H3', 'P', 'DIV.stop-rules', 'P'])
+  expect(box.querySelector('h3')?.textContent).toBe('Look first')
+  expect([...box.querySelectorAll('.stop-rules p')].map((p) => p.textContent)).toEqual(['If wet, stop.', 'Call a pro.'])
+  expect([...box.querySelectorAll('p')].map((p) => p.textContent).join(' ')).toBe(text)
+})
+
 describe('comparisons', () => {
   const comparisons = [{ caption: 'Gap', good: 'compare/a.webp', goodAlt: 'Small gap.', bad: 'compare/b.webp', badAlt: 'Forced in.' }]
 
