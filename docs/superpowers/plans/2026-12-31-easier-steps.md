@@ -20,10 +20,10 @@
 - [x] Trim, title the parts, box the stop rules in `src/jobs/foam-board-wall.json`
 - [x] Move the three building department questions into the phone call; send readers on only after the last warnings; point the test hole at "Cut the foam"
 - [x] `src/jobs/foam-stud-wall.json`: 3-1/2 inch screws in the tools list
-- [ ] **STOP:** the owner reads the foam board guide on a phone and the list of wording changes
+- [x] **STOP:** the owner reads the foam board guide on a phone and the list of wording changes
 
 ### Task 3: The other guides, one commit each
-- [ ] `foam-stud-wall.json` (mirror the foam board wording where a sentence is shared), `basement-wall-prep.json`, `paint-drywall.json`: trim, parts, stop rules
+- [x] `foam-stud-wall.json` (mirror the foam board wording where a sentence is shared), `basement-wall-prep.json`, `paint-drywall.json`: trim, parts, stop rules
 - [ ] `insulate-wall.json`, `drywall-hang.json`, `drywall-tape.json`: parts and stop rules only
 - [ ] `drywall-cut-fit.json`, `drywall-patch-hole.json`, `light-switch-replace.json`: stop rules only
 - [ ] Give the owner the before and after of every changed sentence
