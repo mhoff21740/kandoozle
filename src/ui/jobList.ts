@@ -5,29 +5,22 @@ import { element } from './dom'
 import { icon, type IconName } from './icons'
 
 const JOB_ICONS: Record<string, IconName> = {
-  'basement-wall-prep': 'wall',
   'drywall-cut-fit': 'wall',
   'drywall-patch-hole': 'patch',
-  'foam-board-wall': 'wall',
-  'foam-stud-wall': 'wall',
-  'hang-drywall': 'wall',
-  'insulate-wall': 'wall',
   'light-switch-replace': 'switch',
-  'paint-drywall': 'wall',
-  'tape-drywall': 'wall',
 }
 
-// The order for finishing a wall. Guides not named here are listed as small jobs.
-export const WALL_STAGES: { title: string; hint?: string; jobs: string[] }[] = [
-  { title: 'Get the wall ready', jobs: ['basement-wall-prep'] },
+// The order for finishing a wall; a stage with a choice has a title and a hint. Guides not named here are listed as small jobs.
+export const WALL_STAGES: { title?: string; hint?: string; jobs: string[] }[] = [
+  { jobs: ['basement-wall-prep'] },
   {
     title: 'Insulate it: pick one',
     hint: 'Bare block or concrete: foam board, or foam board and a 2x3 wall if it needs outlets. Studs or strips already up: Insulate a wall.',
     jobs: ['foam-board-wall', 'foam-stud-wall', 'insulate-wall'],
   },
-  { title: 'Cover it', jobs: ['hang-drywall'] },
-  { title: 'Smooth the joints', jobs: ['tape-drywall'] },
-  { title: 'Paint it', jobs: ['paint-drywall'] },
+  { jobs: ['hang-drywall'] },
+  { jobs: ['tape-drywall'] },
+  { jobs: ['paint-drywall'] },
 ]
 
 // One line per started version of a guide, so a returning reader can see their ticks were kept.
@@ -40,16 +33,16 @@ function progressLines(job: Job): HTMLElement[] {
   })
 }
 
-// One big link per job.
-function jobCards(jobs: Job[]): HTMLElement {
+// One link per job, marked with its icon or, for a wall guide, its place in the order.
+function jobCards(jobs: Job[], stage?: number): HTMLElement {
   const list = element('ul', undefined, 'job-list')
   for (const job of jobs) {
     const link = element('a')
     link.href = `#/job/${job.id}`
     const text = element('span', undefined, 'job-text')
-    text.append(element('strong', job.title), element('span', job.summary), ...progressLines(job))
+    text.append(element('strong', job.title), ...progressLines(job))
     const badge = element('span', undefined, 'job-icon')
-    badge.append(icon(JOB_ICONS[job.id] ?? 'wrench'))
+    badge.append(stage ? String(stage) : icon(JOB_ICONS[job.id] ?? 'wrench'))
     link.append(badge, text)
     const item = element('li')
     item.append(link)
@@ -62,9 +55,9 @@ function jobCards(jobs: Job[]): HTMLElement {
 export function renderJobList(root: HTMLElement, jobs: Job[]): void {
   const inWall = WALL_STAGES.flatMap((stage) => stage.jobs)
   const stages = WALL_STAGES.flatMap(({ title, hint, jobs: ids }, i) => [
-    element('h3', `${i + 1}. ${title}`, 'stage'),
+    ...(title ? [element('h3', `${i + 1}. ${title}`, 'stage')] : []),
     ...(hint ? [element('p', hint, 'why')] : []),
-    jobCards(ids.flatMap((id) => jobs.find((job) => job.id === id) ?? [])),
+    jobCards(ids.flatMap((id) => jobs.find((job) => job.id === id) ?? []), i + 1),
   ])
   root.replaceChildren(
     element('h1', 'Should you try it yourself?'),

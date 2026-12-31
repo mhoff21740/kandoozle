@@ -5,7 +5,7 @@ import { saveProgress } from '../progress'
 import { forVariant } from '../variants'
 import { renderJobList, WALL_STAGES } from './jobList'
 
-test('shows one link per job with its title and summary', () => {
+test('shows one short link per job, with its title but not its description', () => {
   const root = document.createElement('div')
   renderJobList(root, jobs)
 
@@ -15,7 +15,7 @@ test('shows one link per job with its title and summary', () => {
     const link = links.find((a) => a.getAttribute('href') === `#/job/${job.id}`)
     expect(link, job.id).toBeDefined()
     expect(link?.textContent).toContain(job.title)
-    expect(link?.textContent).toContain(job.summary)
+    expect(link?.textContent).not.toContain(job.summary)
   }
 })
 
@@ -24,10 +24,10 @@ test('lists the jobs in alphabetical order by title', () => {
   expect(titles).toEqual([...titles].sort((a, b) => a.localeCompare(b)))
 })
 
-test('each job card has one decorative icon that adds no text', () => {
+test('each small job has one decorative icon that adds no text', () => {
   const root = document.createElement('div')
   renderJobList(root, jobs)
-  for (const link of Array.from(root.querySelectorAll('a'))) {
+  for (const link of Array.from(root.querySelector('ul')!.querySelectorAll('a'))) {
     expect(link.querySelectorAll('svg')).toHaveLength(1)
     expect(link.querySelector('svg')?.textContent).toBe('')
   }
@@ -57,16 +57,15 @@ describe('front page groups', () => {
     ])
   })
 
-  it('names the two groups and every stage', () => {
+  it('names the two groups and the choice', () => {
     const root = draw()
     expect([...root.querySelectorAll('h2')].map((h) => h.textContent)).toEqual(['Small jobs', 'Finish a basement wall'])
-    expect([...root.querySelectorAll('h3')].map((h) => h.textContent)).toEqual([
-      '1. Get the wall ready',
-      '2. Insulate it: pick one',
-      '3. Cover it',
-      '4. Smooth the joints',
-      '5. Paint it',
-    ])
+    expect([...root.querySelectorAll('h3')].map((h) => h.textContent)).toEqual(['2. Insulate it: pick one'])
+  })
+
+  it('numbers the wall guides, with the same number for the ones to pick from', () => {
+    const badges = [...draw().querySelectorAll('.job-icon')].map((badge) => badge.textContent)
+    expect(badges).toEqual(['', '', '', '1', '2', '2', '2', '3', '4', '5'])
   })
 
   it('lists only guides that exist', () => {

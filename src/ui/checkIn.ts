@@ -61,6 +61,8 @@ export function renderCheckIn(
       buttons.append(button)
     }
     root.replaceChildren(
+      // What the job is, since the job list shows only titles.
+      ...(index === 0 ? [element('p', job.title, 'progress'), element('p', job.summary)] : []),
       ruler(index, job.questions.length),
       element('p', `Question ${index + 1} of ${job.questions.length}`, 'progress'),
       element('h1', question.text),

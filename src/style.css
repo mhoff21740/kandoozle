@@ -119,12 +119,12 @@ li {
 }
 
 .job-list li {
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.5rem;
 }
 
 .job-list a {
   display: block;
-  padding: 1rem;
+  padding: 0.5rem 0.75rem;
   min-height: var(--tap);
   background: var(--card);
   border: 1px solid var(--line);
@@ -146,18 +146,19 @@ li {
 
 .job-list a {
   display: flex;
-  gap: 1rem;
-  align-items: flex-start;
+  gap: 0.75rem;
+  align-items: center;
 }
 
 .job-icon {
   flex: none;
   display: grid;
   place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
+  width: 2.25rem;
+  height: 2.25rem;
   background: var(--tape);
-  border-radius: 0.75rem;
+  border-radius: 0.6rem;
+  font-weight: 700;
 }
 
 .job-icon svg {
@@ -171,38 +172,35 @@ li {
 
 .job-list strong {
   display: block;
-  font-size: 1.2rem;
+  font-size: 1.1rem;
 }
 
-.job-text span {
+.job-progress {
+  display: block;
   color: var(--muted);
   font-size: 1rem;
 }
 
-.job-text .job-progress {
-  display: block;
-  margin-top: 0.5rem;
-  color: var(--text);
-  font-weight: 700;
-}
-
-/* The two groups on the front page, and the steps to a finished wall */
+/* The two groups on the front page, and the wall step with a choice */
 .group {
-  margin-top: 2rem;
+  margin: 1.25rem 0 0.25rem;
   font-size: 1.35rem;
 }
 
 .stage {
-  margin: 1.5rem 0 0;
+  margin: 1rem 0 0;
   font: 700 1.1rem/1.3 var(--display);
 }
 
 .stage + .why {
   margin: 0.25rem 0 0;
+  font-size: 1rem;
 }
 
-.stage ~ .job-list {
-  margin-top: 0.75rem;
+.job-list + .job-list,
+.stage ~ .job-list,
+.group + .job-list {
+  margin-top: 0.5rem;
 }
 
 /* Check-in */

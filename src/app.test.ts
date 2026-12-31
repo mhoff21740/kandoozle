@@ -78,6 +78,16 @@ test('the choice screen asks what kind of wall it is', () => {
   expect(draw('#/job/fixture').querySelector('h1')?.textContent).toBe('What kind of wall is it?')
 })
 
+test('the first screen of a guide says what the job is, and later questions do not', () => {
+  expect(draw('#/job/fixture').textContent).toContain(withVariants.summary)
+  const root = draw('#/job/fixture/a')
+  expect(root.textContent).toContain('Fixture: Wood')
+  expect(root.textContent).toContain(withVariants.summary)
+  press(root, 'No')
+  expect(root.textContent).toContain('Question 2 of')
+  expect(root.textContent).not.toContain(withVariants.summary)
+})
+
 test('choosing a variant starts the check-in', () => {
   expect(draw('#/job/fixture/a').textContent).toContain('Question 1 of')
 })

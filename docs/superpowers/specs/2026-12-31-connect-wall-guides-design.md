@@ -54,3 +54,9 @@ Cards look the same as now, with their icons and saved progress.
 
 ## Not included
 New guides, new pictures, a separate page for the wall path, search or filters, and links from the small jobs.
+
+## Changes after: a shorter front page
+Asked for on 2026-12-31, because the grouped page was about 3.3 phone screens tall.
+- Cards show only the title and saved progress. Each wall guide shows its step number in place of an icon, and only step 2 keeps a heading, because it is a choice. The page is now about 1.4 screens.
+- The description moved to the first screen after a tap: question 1, and the "What kind of wall is it?" screen. Some hold warnings that appear nowhere else.
+- Considered: one line of description per card (about 1.8 screens), and folding the wall guides behind a tap (hides their order and progress).

@@ -16,7 +16,7 @@ Copy an existing job file, rename it (for example `toilet-flapper.json`), and ch
 | Field | What it is |
 |---|---|
 | `id` | Short name used in the web address. Lowercase with dashes, different from every other job |
-| `title`, `summary` | What the job list shows |
+| `title`, `summary` | The job list shows the title. The first screen after a tap shows both |
 | `sources` | Real pages or manuals the advice comes from. At least one |
 | `questions` | 3 to 7 questions, including at least one safety question |
 | `notApplicable` | Dangers this job doesn't involve, each with a reason |

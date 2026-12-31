@@ -16,6 +16,7 @@ export function renderVariantPicker(root: HTMLElement, job: Job): void {
   back.href = '#/'
   root.replaceChildren(
     element('p', job.title, 'progress'),
+    element('p', job.summary),
     element('h1', 'What kind of wall is it?'),
     list,
     back,
