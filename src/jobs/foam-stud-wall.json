@@ -235,41 +235,107 @@
   "steps": [
     {
       "text": "Know the words, and check this guide fits. Foam board is a stiff sheet of insulation. A stud wall is a frame of boards: the plates lie flat at the top and bottom, and the studs stand between them. On center means measured from the middle of one stud to the middle of the next. Joists are the beams that hold up the floor above. Plumb means straight up and down. Fireblocking is solid material that stops fire spreading through a hidden space. This guide is for one straight basement wall of block or poured concrete that has passed the Prep a basement wall guide, with a concrete floor, open joists overhead and a height of 10 feet or less. It isn't for a wall with a window or door, a finished ceiling, a shower or garage wall, foam thicker than 2 inches or more than one layer. The new frame holds only drywall: do not cut, move or remove any post, beam, joist or wall. Plan on a helper and several days.",
+      "parts": [
+        { "title": "Check this guide fits", "from": "This guide is for one straight basement wall of block or poured concrete that has passed the Prep a basement wall guide, with a concrete floor, open joists overhead and a height of 10 feet or less." }
+      ],
       "image": "steps/foam-stud-wall/words.webp",
       "alt": "A finished 2x3 stud frame standing in front of blue foam board on a basement wall."
     },
     {
-      "text": "Call your building department and an electrician before you buy anything. Ask the department: do I need a permit, and at which stages will you inspect the framing, wiring and insulation? How many days ahead do I book? May the foam wait bare behind the studs while the frame is built and wired? Which foam, and how thick? May I use 2x3 studs 16 inches apart, and how must the plates be fastened? What fireblocking do you want? Should I leave a termite gap (a band of bare wall where an inspector can spot them)? How should I insulate the rim joist (the wood that sits on top of the wall)? Does my floor move, for example on clay soil, so that the wall must float? If they say foam may not wait bare, they want it thicker than 2 inches, the floor needs a floating wall, or the room will be a bedroom, this guide doesn't fit. Otherwise follow their answers over this guide. Also ask how to close off the gap at the top of the foam, under the joists, because houses differ. Then book the electrician for the day after the frame is finished, and tell them the studs are only 2-1/2 inches deep with foam right behind, so they bring boxes that fit without cutting the foam.",
+      "text": "Call your building department and an electrician before you buy anything. Ask the department: do I need a permit, when will you inspect the framing, wiring and insulation, and how many days ahead do I book? May the foam wait bare behind the studs while the frame is built and wired? Which foam, and how thick? If the wall is taller than one board, how do I join the boards? May I use 2x3 studs 16 inches apart, and how must the plates be fastened? What fireblocking do you want, and how should I close the gap at the top of the foam, under the joists? Should I leave a termite gap (a band of bare wall where an inspector can spot them)? How should I insulate the rim joist (the wood that sits on top of the wall)? Does my floor move, for example on clay soil, so that the wall must float? If they say foam may not wait bare, they want it thicker than 2 inches, the floor needs a floating wall, or the room will be a bedroom, this guide doesn't fit. Otherwise follow their answers over this guide. Then book the electrician for the day after the frame is finished, and tell them the studs are only 2-1/2 inches deep with foam right behind, so they bring boxes that fit without cutting the foam.",
+      "parts": [
+        { "title": "What to ask the department", "from": "Ask the department: do I need a permit, when will you inspect the framing, wiring and insulation, and how many days ahead do I book?" },
+        { "title": "When this guide doesn't fit", "from": "If they say foam may not wait bare, they want it thicker than 2 inches, the floor needs a floating wall, or the room will be a bedroom, this guide doesn't fit." },
+        { "title": "Book the electrician", "from": "Then book the electrician for the day after the frame is finished, and tell them the studs are only 2-1/2 inches deep with foam right behind, so they bring boxes that fit without cutting the foam." }
+      ],
+      "stop": [
+        "If they say foam may not wait bare, they want it thicker than 2 inches, the floor needs a floating wall, or the room will be a bedroom, this guide doesn't fit."
+      ],
       "image": "steps/foam-board-wall/call-office.webp",
       "alt": "Two hands with a phone and a notepad in front of a bare block wall."
     },
     {
-      "text": "Measure the wall and draw the frame on paper. Measure the width at the top, middle and bottom, and the height in several places. Draw the top plate, the bottom plate and the studs, 16 inches on center. Measure from the end of the wall where your first drywall sheet will start: the first stud's center is at 3/4 inch, then 16, 32, 48 and so on, always from that same end, and the last center is 3/4 inch in from the far end. Mark where you want outlets, so the electrician can see. Draw the foam boards too: the foam runs from the floor to the top of the concrete or block, less any termite gap. If the wall is taller than one board, ask the foam maker and your building department how to join the boards. Then check it fits: foam, frame and drywall take about 5 inches from the room. Look at the breaker panel, appliances, stairs, and any duct or pipe under the joists. If the new wall would crowd one, ask your building department before going on.",
+      "text": "Measure the wall and draw the frame on paper. Measure the width at the top, middle and bottom, and the height in several places. Draw the top plate, the bottom plate and the studs, 16 inches on center. Measure from the end of the wall where your first drywall sheet will start: the first stud's center is at 3/4 inch, then 16, 32, 48 and so on, always from that same end, and the last center is 3/4 inch in from the far end. Mark where you want outlets, so the electrician can see. Draw the foam boards too: the foam runs from the floor to the top of the concrete or block, less any termite gap. Then check it fits: foam, frame and drywall take about 5 inches from the room. If that would crowd the breaker panel, an appliance, the stairs, or a duct or pipe under the joists, ask your building department before going on.",
+      "parts": [
+        { "title": "Draw the frame", "from": "Draw the top plate, the bottom plate and the studs, 16 inches on center." },
+        { "title": "Draw the foam and check the room", "from": "Draw the foam boards too: the foam runs from the floor to the top of the concrete or block, less any termite gap." }
+      ],
       "image": "steps/foam-stud-wall/measure.webp",
       "alt": "A hand drawing of a stud frame with evenly spaced studs and two outlet marks, beside a tape measure."
     },
     {
       "text": "Buy everything, and check that it matches your plan. Read the foam maker's own instructions for basement walls. If they differ from this guide, follow them, and if they don't allow foam held by glue with a stud wall against it, choose a foam that does. Get glue and sealant that say they're safe for your kind of foam. Get straight, dry 2x3 studs and top plate, and treated 2x3 for the bottom plate. If you can't get treated 2x3, stop and ask your building department. Count one stud for every 16 inches of wall, rounded up, plus one, plus two spares. A 20-foot wall takes 18 studs. Buy studs longer than your tallest measurement. Where the frame meets a concrete or block side wall, that end stud must be treated 2x3 too. Count foam boards and drywall sheets from your drawing, plus one spare of each. Get two small metal angle brackets for each stud, plus two for each wood block if your joists run along the wall, plus spares, with the screws the bracket maker lists. Get 2x lumber for any blocks. Screws going into treated wood must say they're made for it. Never build the frame with drywall screws. For the floor, get 1/4 by 2-3/4 inch concrete screws that the package says are safe in treated wood, and the 3/16 inch bit made for them: one for every 2 feet of wall, plus ten spares. Get the driver bit that fits the concrete screws. Get 3-1/2 inch construction screws for the top plate, 1/2 inch drywall for fireblocking with 1-1/4 inch coarse drywall screws, and 2-1/2 inch construction screws for any 2x fireblocking. To hang the wall drywall you also need 1-1/4 inch Type W drywall screws, a 4-foot T-square, a jab saw, a panel lifter if you'll have no helper, and steel protector plates for the electrician. Foam burns, so don't put any up until everything is in the house.",
+      "parts": [
+        { "title": "Get the foam and glue", "from": "Read the foam maker's own instructions for basement walls." },
+        { "title": "Get the lumber", "from": "Get straight, dry 2x3 studs and top plate, and treated 2x3 for the bottom plate." },
+        { "title": "Count the boards and brackets", "from": "Count foam boards and drywall sheets from your drawing, plus one spare of each." },
+        { "title": "Get the right screws", "from": "Screws going into treated wood must say they're made for it." },
+        { "title": "Have the cover ready before the foam", "from": "To hang the wall drywall you also need 1-1/4 inch Type W drywall screws, a 4-foot T-square, a jab saw, a panel lifter if you'll have no helper, and steel protector plates for the electrician." }
+      ],
+      "stop": [
+        "If you can't get treated 2x3, stop and ask your building department."
+      ],
       "image": "steps/foam-stud-wall/buy-everything.webp",
       "alt": "A stack of wood boards, sheets of blue foam and drywall, boxes of screws and a few metal brackets on a garage floor."
     },
     {
-      "text": "Look at the bare wall again with a work light, on the day you start. Stop if you see water, stains, white crust, mold, or any box, cable or pipe on the wall, or one through it that a pro hasn't cleared. Stop for any crumbling, bowing, leaning or crack like those in the safety questions that an engineer hasn't cleared, and for any crack that has grown. Stop if you notice a musty smell too. Then look where the wall meets the floor, and at the floor where the frame will go, about a foot out from the wall. A patched strip of concrete there may cover a drain: ask a basement waterproofing contractor before you drill. If there's a gap, a channel or a plastic strip along it, or a sump pit that collects water from along the wall, stop: it may be a drain, and sealing it could trap water. Ask a basement waterproofing contractor how to keep it open. The wall must be clean, dry and flat, with nothing sticking out except a pipe or cable a pro has cleared. If anything here stops you, get it fixed. Then tap \"Start over\" at the bottom of this page, pick this guide again and answer the questions. If you smell gas, leave and call your gas company from outside.",
+      "text": "Look at the bare wall again with a work light, on the day you start. Stop if you see water, stains, white crust or mold, smell anything musty, or find any box, cable or pipe on the wall, or one through it that a pro hasn't cleared. Stop for any crumbling, bowing, leaning or crack like those in the safety questions that an engineer hasn't cleared, and for any crack that has grown. Then look where the wall meets the floor, and at the floor where the frame will go, about a foot out from the wall. A patched strip of concrete there may cover a drain: ask a basement waterproofing contractor before you drill. If there's a gap, a channel or a plastic strip along it, or a sump pit that collects water from along the wall, stop: it may be a drain, and sealing it could trap water. Ask a basement waterproofing contractor how to keep it open. The wall must be clean, dry and flat, with nothing sticking out except a cleared pipe or cable. If anything here stops you, get it fixed. Then tap \"Start over\" at the bottom of this page, pick this guide again and answer the questions. If you smell gas, leave and call your gas company from outside.",
+      "parts": [
+        { "title": "Check where the wall meets the floor", "from": "Then look where the wall meets the floor, and at the floor where the frame will go, about a foot out from the wall." },
+        { "title": "If anything stops you", "from": "If anything here stops you, get it fixed." }
+      ],
+      "stop": [
+        "Stop if you see water, stains, white crust or mold, smell anything musty, or find any box, cable or pipe on the wall, or one through it that a pro hasn't cleared.",
+        "Stop for any crumbling, bowing, leaning or crack like those in the safety questions that an engineer hasn't cleared, and for any crack that has grown.",
+        "A patched strip of concrete there may cover a drain: ask a basement waterproofing contractor before you drill.",
+        "If there's a gap, a channel or a plastic strip along it, or a sump pit that collects water from along the wall, stop: it may be a drain, and sealing it could trap water.",
+        "Ask a basement waterproofing contractor how to keep it open.",
+        "If you smell gas, leave and call your gas company from outside."
+      ],
       "image": "steps/basement-wall-prep/last-look.webp",
       "alt": "A clean, bare, patched block wall with a work light shining along it and a hand holding a phone photo beside it."
     },
     {
-      "text": "Get yourself and the room ready. Wear safety glasses, gloves, long sleeves and sturdy closed shoes. Your helper needs the same gear. Clear the floor along the wall. Set a sturdy step stool where you need it, never a chair or bucket. Open the windows. Don't use a fan that blows air out of the house: if a furnace, water heater, boiler or fireplace burns fuel, the fan can pull its deadly exhaust gas into the room. Keep a working carbon monoxide alarm in the basement. If you can't get fresh air without a fan, stop and ask a heating contractor. Glue, sealant and spray foam can give off fumes that burn, so read each label, keep flames, cigarettes and heaters away, and ask your gas company or a heating contractor how to deal with a pilot light nearby. Never use spray foam without gloves, eye protection and fresh air.",
+      "text": "Get yourself and the room ready. You and your helper both wear safety glasses, gloves, long sleeves and sturdy closed shoes. Clear the floor along the wall. Set a sturdy step stool where you need it, never a chair or bucket. Open the windows. Don't use a fan that blows air out of the house: if a furnace, water heater, boiler or fireplace burns fuel, the fan can pull its deadly exhaust gas into the room. Keep a working carbon monoxide alarm in the basement. If you can't get fresh air without a fan, stop and ask a heating contractor. Glue, sealant and spray foam can give off fumes that burn, so read each label, keep flames, cigarettes and heaters away, and ask your gas company or a heating contractor how to deal with a pilot light nearby. Never use spray foam without gloves, eye protection and fresh air.",
+      "parts": [
+        { "title": "Get fresh air safely", "from": "Open the windows." },
+        { "title": "Keep flames away from fumes", "from": "Glue, sealant and spray foam can give off fumes that burn, so read each label, keep flames, cigarettes and heaters away, and ask your gas company or a heating contractor how to deal with a pilot light nearby." }
+      ],
+      "stop": [
+        "If you can't get fresh air without a fan, stop and ask a heating contractor."
+      ],
       "image": "steps/foam-board-wall/get-ready.webp",
       "alt": "A person seen from behind in safety glasses and gloves, in a cleared basement with an open window."
     },
     {
       "text": "Turn off the breakers for this part of the basement and tape them off before you drill. If one of them also runs a sump pump, a freezer or medical equipment, stop until an electrician has set up safe power for it. Test your non-contact voltage tester on something you know is live. Then hold it along any cable that comes through the wall, and slowly over the joists and wall near where you'll drill. It must stay silent and dark. Then test it on the live item again. If it signals on the wall, or you can't be sure it works, stop and call an electrician. The tester can't read through metal pipe or metal-covered cable, so if you have either, have an electrician confirm the power is off. Silence doesn't prove there are no hidden wires, and it can't read through concrete, so don't drill above, below or beside a cable or pipe. Plug the drill into a circuit that is still on, at an outlet with GFCI protection (the kind with a test button), in a dry spot. Do this whole check again every time you come back to drill.",
+      "parts": [
+        { "title": "Test for power", "from": "Test your non-contact voltage tester on something you know is live." },
+        { "title": "Plug in the drill", "from": "Plug the drill into a circuit that is still on, at an outlet with GFCI protection (the kind with a test button), in a dry spot." }
+      ],
+      "stop": [
+        "If one of them also runs a sump pump, a freezer or medical equipment, stop until an electrician has set up safe power for it.",
+        "If it signals on the wall, or you can't be sure it works, stop and call an electrician."
+      ],
       "image": "steps/insulate-wall/breakers-off.webp",
       "alt": "A gloved hand puts blue tape over switched-off breakers in an open breaker panel."
     },
     {
-      "text": "Drill one test hole in the floor, before you glue anything. This shows whether the floor is dry underneath and holds a screw. Pick a spot near where the bottom plate will go, about the foam's thickness plus 2 inches out from the wall, and at least 4 inches from where a real screw will go. You and your helper both put on N95 masks, safety glasses and ear protection, and take loose gloves off so the drill can't catch them. Lay a scrap of the treated 2x3 on the spot, with your helper holding it and keeping hands well away from the bit. Wrap tape around the bit 3 inches from the tip: 1-1/2 inches of wood and 1-1/2 inches of floor. Hammer mode makes the bit pound as it turns. Drill through the wood with it off, then turn it on and drill straight down until the tape touches the wood. Lift the wood and look before you vacuum. If water comes out, stop and call a basement waterproofing contractor. If loose pebbles come out, stop, don't touch or vacuum them because they may contain asbestos, keep everyone out and call a licensed asbestos contractor. If the bit hits metal or wire or drops into an empty space under the floor, or a screw spins or the concrete crumbles, stop and ask a contractor. If it may be a wire, leave the breakers off, don't touch the bit or the hole, and call an electrician. If all is well, vacuum the hole, put the wood back, turn hammer mode off and drive the screw until it is snug. Don't glue any foam until it holds. Then take the screw out and throw it away, fill the hole with sealant, and turn the breakers back on unless a wire is damaged or waiting for an electrician.",
+      "text": "Drill one test hole in the floor, before you glue anything. This shows whether the floor is dry underneath and holds a screw. Pick a spot near where the bottom plate will go, about the foam's thickness plus 2 inches out from the wall, and at least 4 inches from where a real screw will go. You and your helper both put on N95 masks, safety glasses and ear protection, and take loose gloves off so the drill can't catch them. Lay a scrap of the treated 2x3 on the spot, with your helper holding it and keeping hands well away from the bit. Wrap tape around the bit 3 inches from the tip: 1-1/2 inches of wood and 1-1/2 inches of floor. Drill through the wood with hammer mode (the pounding setting) off, then turn it on and drill straight down until the tape touches the wood. Lift the wood and look before you vacuum. If water comes out, stop and call a basement waterproofing contractor. If loose pebbles come out, stop, don't touch or vacuum them because they may contain asbestos, keep everyone out and call a licensed asbestos contractor. If the bit hits metal or wire or drops into an empty space under the floor, or a screw spins or the concrete crumbles, stop and ask a contractor. If it may be a wire, leave the breakers off, don't touch the bit or the hole, and call an electrician. If all is well, vacuum the hole, put the wood back, turn hammer mode off and drive the screw until it is snug. Don't glue any foam until it holds. Then take the screw out and throw it away, fill the hole with sealant, and turn the breakers back on unless a wire is damaged or waiting for an electrician.",
+      "parts": [
+        { "title": "Get ready to drill", "from": "You and your helper both put on N95 masks, safety glasses and ear protection, and take loose gloves off so the drill can't catch them." },
+        { "title": "Drill the hole", "from": "Drill through the wood with hammer mode (the pounding setting) off, then turn it on and drill straight down until the tape touches the wood." },
+        { "title": "Look before you vacuum", "from": "Lift the wood and look before you vacuum." },
+        { "title": "Drive a test screw", "from": "If all is well, vacuum the hole, put the wood back, turn hammer mode off and drive the screw until it is snug." },
+        { "title": "Finish the test hole", "from": "Then take the screw out and throw it away, fill the hole with sealant, and turn the breakers back on unless a wire is damaged or waiting for an electrician." }
+      ],
+      "stop": [
+        "If water comes out, stop and call a basement waterproofing contractor.",
+        "If loose pebbles come out, stop, don't touch or vacuum them because they may contain asbestos, keep everyone out and call a licensed asbestos contractor.",
+        "If the bit hits metal or wire or drops into an empty space under the floor, or a screw spins or the concrete crumbles, stop and ask a contractor.",
+        "If it may be a wire, leave the breakers off, don't touch the bit or the hole, and call an electrician.",
+        "Don't glue any foam until it holds."
+      ],
       "image": "steps/foam-stud-wall/test-hole-floor.webp",
       "alt": "A person in a mask, glasses and ear muffs drills straight down through a short board into a concrete floor."
     },
@@ -280,11 +346,18 @@
     },
     {
       "text": "Glue the first sheet of foam in a corner. Before you open the glue, check that the floor test screw held, your helper is free, all the lumber and drywall are in the house, and the electrician and any inspections are booked, so the foam isn't bare for long. Put the glue on the back in the pattern the foam maker and the glue label say. If one side is shiny, it usually faces the room, but check the instructions. Set the board in place and press all over with flat hands, so it touches the wall everywhere. Check that it's plumb with a level. Air behind the foam can turn to water, so if the board rocks or bows away from the wall, take it down and find out why. If the glue won't hold it, prop it with a length of wood until it does. From now until the drywall is up, bare foam is a fire risk: keep flames, heaters and hot tools away, don't store anything against it, and keep other people out of the room.",
+      "parts": [
+        { "title": "Glue it and press it on", "from": "Put the glue on the back in the pattern the foam maker and the glue label say." },
+        { "title": "Keep fire away from bare foam", "from": "From now until the drywall is up, bare foam is a fire risk: keep flames, heaters and hot tools away, don't store anything against it, and keep other people out of the room." }
+      ],
       "image": "steps/foam-board-wall/glue-first-board.webp",
       "alt": "Two gloved hands press a blue foam board flat against a block wall in a corner."
     },
     {
-      "text": "Put up the rest of the foam, one board at a time, each pushed tight against the last. Where a cleared pipe or cable comes straight out of the wall and ends, hold the dry board up, mark the spot, take the board down and cut the hole with the small saw. If it carries on into the room, a board can't slide over it. Cut a slot from the hole to the nearest edge of the board, slide the board on, then glue the cut piece back in and seal around it. Never disconnect a pipe or cable to get a board on. Never cut foam on the wall near one, and never press foam hard on a cable. If you're working next to a cable, turn the breakers off and do the tester check first.",
+      "text": "Put up the rest of the foam, one board at a time, each pushed tight against the last. Where a cleared pipe or cable comes straight out of the wall and ends, hold the dry board up, mark the spot, take the board down and cut the hole with the small saw. If it carries on into the room, cut a slot from the hole to the nearest edge of the board and slide the board on. Then glue the cut piece back in and seal around it. Never disconnect a pipe or cable to get a board on. Never cut foam on the wall near one, and never press foam hard on a cable. If you're working next to a cable, turn the breakers off and do the tester check first.",
+      "parts": [
+        { "title": "If a pipe or cable is in the way", "from": "Where a cleared pipe or cable comes straight out of the wall and ends, hold the dry board up, mark the spot, take the board down and cut the hole with the small saw." }
+      ],
       "image": "steps/foam-board-wall/rest-of-boards.webp",
       "alt": "Gloved hands push a second foam board tight against the first one on a block wall."
     },
@@ -295,26 +368,58 @@
     },
     {
       "text": "Let the glue and sealant set for as long as their labels say. Keep the fresh air going. Then push gently on each board and tap it with your knuckles. If one moves or sounds hollow, it isn't stuck: ask the glue maker how to fix it before you go on. Don't put the job off now, because the foam is bare. If something stops you with the foam up, keep flames and heaters away, keep everyone out of the room, and call your building department the same day to ask how to make it safe. When the problem is fixed, tap \"Start over\" at the bottom of this page, pick this guide again and answer the questions.",
+      "parts": [
+        { "title": "If you have to stop here", "from": "Don't put the job off now, because the foam is bare." }
+      ],
       "image": "steps/foam-board-wall/let-set.webp",
       "alt": "A flat gloved hand presses on a finished wall of sealed foam boards."
     },
     {
       "text": "Mark where the frame goes. Hold a level upright against the foam in several places to find where the foam sticks out farthest into the room. Measure from the wall to that point, mark that distance on the floor at both ends, and snap a chalk line. It must clear the foam all the way along. The line marks the BACK edge of both plates: the whole board sits on the room side of it. Use a level on a long straight board, or a plumb line (a weight on a string), to carry that line straight up to the joists. Before anything is screwed overhead, do the whole breaker and tester check again. Look at the bottom and both sides of every joist you will screw into. If a cable, pipe or duct runs under a joist on your line, or within 2 inches of where a screw will go, stop and have an electrician or plumber move it. Never clamp the plate over a cable. If the joists run the same way as the wall and none sits over the line, screw 2x wood blocks between the two nearest joists every 24 inches, with the bottom of each block level with the bottom of the joists and a metal bracket at each end, so the top plate has something to fasten to.",
+      "parts": [
+        { "title": "Carry the line up to the joists", "from": "Use a level on a long straight board, or a plumb line (a weight on a string), to carry that line straight up to the joists." },
+        { "title": "Check before you screw overhead", "from": "Before anything is screwed overhead, do the whole breaker and tester check again." },
+        { "title": "If the joists run along the wall", "from": "If the joists run the same way as the wall and none sits over the line, screw 2x wood blocks between the two nearest joists every 24 inches, with the bottom of each block level with the bottom of the joists and a metal bracket at each end, so the top plate has something to fasten to." }
+      ],
+      "stop": [
+        "If a cable, pipe or duct runs under a joist on your line, or within 2 inches of where a screw will go, stop and have an electrician or plumber move it."
+      ],
       "image": "steps/foam-stud-wall/mark-frame.webp",
       "alt": "A chalk line on a concrete floor in front of a foam-covered wall, with a level held upright on a long board."
     },
     {
-      "text": "Fasten the top plate. Keep the power off as in your breaker and tester check, and wear safety glasses. First screw a strip of 1/2 inch drywall to the underside of the joists or blocks, wide enough to reach from the wall, over the foam's top edge, to the front of the top plate. This is the fireblock at the top. Cut the 2x3 to the wall's length, 1/4 inch short at any end that meets a concrete or block side wall. If you need more than one piece, cut each so its end lands on the middle of a joist or block. Mark the stud centers from your drawing, measuring from the same end. With your helper holding the plate up under the strip, its back edge on your line, drive a 3-1/2 inch construction screw up through the plate and strip into every joist or block it crosses, with a screw at each end of each piece. Drive the heads flush.",
+      "text": "Fasten the top plate. Keep the power off as in your breaker and tester check, and wear safety glasses. First screw a strip of 1/2 inch drywall to the underside of the joists or blocks, wide enough to reach from the wall, over the foam's top edge, to the front of the top plate. This is the fireblock at the top. To saw, wear glasses, ear protection and a mask, and keep your hands well clear of the blade. Cut the 2x3 to the wall's length, 1/4 inch short at any end that meets a concrete or block side wall. If you need more than one piece, cut each so its end lands on the middle of a joist or block. Mark the stud centers from your drawing, measuring from the same end. With your helper holding the plate up under the strip, its back edge on your line, drive a 3-1/2 inch construction screw up through the plate and strip into every joist or block it crosses, with a screw at each end of each piece. Drive the heads flush.",
+      "parts": [
+        { "title": "Put up the top fireblock", "from": "First screw a strip of 1/2 inch drywall to the underside of the joists or blocks, wide enough to reach from the wall, over the foam's top edge, to the front of the top plate." },
+        { "title": "Cut and mark the plate", "from": "To saw, wear glasses, ear protection and a mask, and keep your hands well clear of the blade." },
+        { "title": "Screw the plate up", "from": "With your helper holding the plate up under the strip, its back edge on your line, drive a 3-1/2 inch construction screw up through the plate and strip into every joist or block it crosses, with a screw at each end of each piece." }
+      ],
       "image": "steps/foam-stud-wall/top-plate.webp",
       "alt": "Two people hold a board flat under the floor joists while one drives a screw up through it."
     },
     {
       "text": "Fasten the bottom plate, using the treated 2x3. Do the whole breaker and tester check again first. Use a level on a long straight board, or a plumb line, to put the bottom plate exactly under the top plate, back edge on your line, and copy the stud marks straight down. Mark the screw spots along the middle of the board: no more than 24 inches apart, within 12 inches of each end of each piece but at least 2 inches in from it, at least 2 inches from any stud mark and at least 4 inches from the test hole. You and your helper both put on N95 masks, safety glasses and ear protection, and take loose gloves off so the drill can't catch them. Drill all the holes in one piece before you drive any screws, with the tape on the bit, the same way as the test hole. After the first hole, stand a loose screw in it so the board can't shift. Then lift the board, look in every hole before you vacuum, and lay it back with the holes lined up. If water comes out, stop and call a basement waterproofing contractor. If loose pebbles come out, stop, don't touch or vacuum them because they may contain asbestos, keep everyone out and call a licensed asbestos contractor. If the bit hits metal or wire or drops into an empty space under the floor, or a screw spins or the concrete crumbles, stop and ask a contractor. If it may be a wire, leave the breakers off, don't touch the bit or the hole, and call an electrician. Turn hammer mode off and drive the screws until the heads are flush. When the drilling is done, turn the breakers back on unless the electrician needs them off.",
+      "parts": [
+        { "title": "Place the plate", "from": "Use a level on a long straight board, or a plumb line, to put the bottom plate exactly under the top plate, back edge on your line, and copy the stud marks straight down." },
+        { "title": "Drill the holes", "from": "You and your helper both put on N95 masks, safety glasses and ear protection, and take loose gloves off so the drill can't catch them." },
+        { "title": "Look before you vacuum", "from": "Then lift the board, look in every hole before you vacuum, and lay it back with the holes lined up." },
+        { "title": "Drive the screws", "from": "Turn hammer mode off and drive the screws until the heads are flush." }
+      ],
+      "stop": [
+        "If water comes out, stop and call a basement waterproofing contractor.",
+        "If loose pebbles come out, stop, don't touch or vacuum them because they may contain asbestos, keep everyone out and call a licensed asbestos contractor.",
+        "If the bit hits metal or wire or drops into an empty space under the floor, or a screw spins or the concrete crumbles, stop and ask a contractor.",
+        "If it may be a wire, leave the breakers off, don't touch the bit or the hole, and call an electrician."
+      ],
       "image": "steps/foam-stud-wall/bottom-plate.webp",
       "alt": "A person in a mask, glasses and ear muffs drives a concrete screw through a green-tinted board into the floor."
     },
     {
-      "text": "Put in the studs, one at a time. At each mark, measure from the top of the bottom plate to the underside of the top plate, because floors and joists are rarely level. Cut that stud to fit, with your glasses on. Stand it on the mark, narrow edge facing the room, with its front edge lined up with the front of both plates. Check it with a level both ways, and fasten a bracket at the bottom and one at the top, on the wide side of the stud, never on the front edge, using the bracket maker's screws. Use the screws made for treated wood at the bottom. Where an end stud touches a concrete or block side wall, use treated 2x3 for it. Never press a stud into the foam. Wear glasses, ear protection and a mask to saw, keep your hands well clear of the blade, and never burn treated scraps.",
+      "text": "Put in the studs, one at a time. Wear glasses, ear protection and a mask to saw, keep your hands well clear of the blade, and never burn treated scraps. At each mark, measure from the top of the bottom plate to the underside of the top plate, because floors and joists are rarely level. Cut that stud to fit. Stand it on the mark, narrow edge facing the room, with its front edge lined up with the front of both plates. Check it with a level both ways, and fasten a bracket at the bottom and one at the top, on the wide side of the stud, never on the front edge, using the bracket maker's screws. Use the screws made for treated wood at the bottom. Where an end stud touches a concrete or block side wall, use treated 2x3 for it. Never press a stud into the foam.",
+      "parts": [
+        { "title": "Cut the stud", "from": "Wear glasses, ear protection and a mask to saw, keep your hands well clear of the blade, and never burn treated scraps." },
+        { "title": "Fasten the stud", "from": "Stand it on the mark, narrow edge facing the room, with its front edge lined up with the front of both plates." }
+      ],
       "image": "steps/foam-stud-wall/studs.webp",
       "alt": "A person checks an upright stud with a level while a metal bracket holds its foot to the bottom board."
     },
@@ -324,17 +429,28 @@
       "alt": "A long straight board held across several upright studs, touching each one."
     },
     {
-      "text": "Add fireblocking, so a fire can't run through the hidden space behind the studs. Use 1/2 inch drywall with 1-1/4 inch coarse drywall screws, or 2x lumber with 2-1/2 inch construction screws, cut tight and screwed firmly in place. Those drywall screws are for fireblocking only, never for the frame. The strip you put above the top plate covers the top: check that no gap is left. At both open ends of the wall, cover the foam edge and close the space behind the end stud. At least every 10 feet along the wall, cut a strip of 1/2 inch drywall as tall as the stud and wide enough to reach from the foam to the stud's front edge, and screw it to the wide side of the stud. Do what your building department told you if it differs.",
+      "text": "Add fireblocking, so a fire can't run through the hidden space behind the studs. Use 1/2 inch drywall with 1-1/4 inch coarse drywall screws, or 2x lumber with 2-1/2 inch construction screws, cut tight and screwed firmly in place. The strip you put above the top plate covers the top: check that no gap is left. At both open ends of the wall, cover the foam edge and close the space behind the end stud. At least every 10 feet along the wall, cut a strip of 1/2 inch drywall as tall as the stud and wide enough to reach from the foam to the stud's front edge, and screw it to the wide side of the stud. Do what your building department told you if it differs.",
+      "parts": [
+        { "title": "Where it goes", "from": "The strip you put above the top plate covers the top: check that no gap is left." }
+      ],
       "image": "steps/foam-stud-wall/fireblocking.webp",
       "alt": "An upright strip of drywall screwed to the side of a stud, closing the space back to the foam."
     },
     {
       "text": "Stop for the electrician. They run the cable through the frame and fit the boxes, and they decide about power. Ask them to fit protector plates, thin steel covers that keep drywall screws out of the cable, and not to cut the frame more than they must. Ask who will seal the holes where cables pass through the plates and fireblocking, and with what. It must be done before the inspection. Then get your inspection. Don't cover anything until it passes. While you wait, the foam is bare: keep flames, heaters, welding, soldering, grinding and torches away, store nothing against it and keep other people out. If an inspection fails or is late, call your building department the same day to ask how to keep it safe.",
+      "parts": [
+        { "title": "Ask the electrician", "from": "Ask them to fit protector plates, thin steel covers that keep drywall screws out of the cable, and not to cut the frame more than they must." },
+        { "title": "Get the inspection", "from": "Then get your inspection." }
+      ],
       "image": "steps/foam-stud-wall/electrician.webp",
       "alt": "An electrician runs yellow cable through the holes in a stud frame."
     },
     {
-      "text": "Cover the frame with drywall at least 1/2 inch thick, as soon as the inspection passes. Open the Hang drywall guide and pick \"Wood studs\". It will ask you its own safety questions. Foam is behind the studs, so leave the spaces between them empty, don't add plastic or a vapor retarder, and leave a 1/2 inch gap at the floor. With no ceiling yet, line the top row up with the top of the top plate, and use a level. If you have to stop partway, don't leave it for days: bare foam burns fast and gives off thick smoke.",
+      "text": "Cover the frame with drywall at least 1/2 inch thick, as soon as the inspection passes. Foam is behind the studs, so leave the spaces between them empty, don't add plastic or a vapor retarder, and leave a 1/2 inch gap at the floor. With no ceiling yet, line the top row up with the top of the top plate, and use a level. If you have to stop partway, don't leave it for days: bare foam burns fast and gives off thick smoke. When you're ready to hang the drywall, tap \"Next: Hang drywall\" at the bottom of this page.",
+      "parts": [
+        { "title": "Hang it the right way for foam", "from": "Foam is behind the studs, so leave the spaces between them empty, don't add plastic or a vapor retarder, and leave a 1/2 inch gap at the floor." },
+        { "title": "Don't leave foam bare", "from": "If you have to stop partway, don't leave it for days: bare foam burns fast and gives off thick smoke." }
+      ],
       "image": "steps/foam-stud-wall/cover-frame.webp",
       "alt": "Two people lift a sheet of drywall onto a wooden stud frame."
     }
