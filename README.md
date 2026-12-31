@@ -4,7 +4,7 @@
 
 **Try it: https://mhoff21740.github.io/kandoozle/**
 
-> **Status: version 1 is live,** with three jobs: cut and fit drywall, patch a small hole, and replace a light switch. It hasn't been tested on real jobs yet.
+> **Status: live, with 10 picture guides.** The guides haven't been tested on real jobs yet.
 
 ## The problem
 
@@ -15,9 +15,28 @@ Most tutorials start after you've already decided to do it yourself. For a begin
 - Can I practice before I change something permanently?
 - Is hiring someone actually the smarter call?
 
+## The guides
+
+**Small jobs**
+
+- Cut and fit drywall
+- Patch a small drywall hole
+- Replace a light switch
+
+**Finish a basement wall**, in this order:
+
+1. Prep a basement wall
+2. Insulate it, one of three ways:
+   - Put up continuous foam board
+   - Foam board and a 2x3 wall
+   - Insulate a wall that already has studs or furring strips
+3. Hang drywall, on wood studs, furring strips or metal studs
+4. Tape and mud drywall
+5. Prime and paint new drywall
+
 ## How it works
 
-1. **Pick a small job**, such as cutting and fitting drywall.
+1. **Pick a job**, such as cutting and fitting drywall.
 2. **Answer a short check-in.** A few quick questions about your situation.
 3. **Get a plain-language verdict**, with the reasons for it:
 
@@ -30,6 +49,8 @@ Most tutorials start after you've already decided to do it yourself. For a begin
 
 For jobs you can try or practice, you'll also see numbered steps with pictures, the tools and rough cost, one practice step, common mistakes, and how to tell whether the result is good enough.
 
+You can tick off steps as you go and come back later. Your ticks are saved only in the browser you're using, not in an account. There's a dark mode too.
+
 **Example (drywall):** you have the tools but haven't made this cut before, so the verdict is *Practice first*. Make a cardboard template, test the fit, then try the cut on a scrap piece.
 
 ## Safety first
@@ -41,10 +62,12 @@ For jobs you can try or practice, you'll also see numbered steps with pictures, 
 - [x] Shape the idea and draft the design
 - [x] Approve the design and plan the build
 - [x] Version 1: a phone-friendly web app with three hand-written jobs (cut and fit drywall, patch a small hole, replace a light switch)
+- [x] Guides for finishing a basement wall, from prep to paint
+- [x] Step checkboxes that remember your place, and a dark mode
 - [ ] Test it on real jobs
 - [ ] Later: AI help for jobs that haven't been written yet
 
-Full details: [v1 design document](docs/superpowers/specs/2026-12-14-nofeardiy-v1-design.md)
+Full details: [version 1 design](docs/superpowers/specs/2026-12-14-nofeardiy-v1-design.md), written under the app's old working name, and the [later designs](docs/superpowers/specs/).
 
 ## Run it on your own computer
 
