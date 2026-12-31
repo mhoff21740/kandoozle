@@ -531,3 +531,6 @@ a.back + a.back {
   object-fit: contain;
   border-radius: 0.5rem;
 }
+
+/* Keeps 1-1/4 inch on one line. */
+.measure { white-space: nowrap; }
