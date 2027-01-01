@@ -255,12 +255,13 @@
       "alt": "Two hands with a phone and a notepad in front of a basement wall."
     },
     {
-      "text": "Call a licensed electrician and plan the visits. Most rooms need about four, and some can be joined. Visit one is before anything comes off a wall: they make the outlets and switches safe. Ask them to cap the wires in their boxes, free any box the paneling holds in place, list every cable in each wall with the breaker that turns it off, and plan how far the boxes should stick out from the new wall. Visit two is before foam goes up: they take old boxes and cables off the block walls. Visit three is after the new frame is built and before it's covered: they run new wiring, including any linked alarms. Visit four is after painting: they fit the outlets, test everything and turn the power back on. Ask how many outlets the room must have, and where. Never pull paneling off a wall with an outlet, switch or light on it until the electrician says it's safe.",
+      "text": "Call a licensed electrician and plan the visits. Most rooms need about four, and some can be joined. Visit one is before anything comes off a wall: they make the outlets and switches safe. Ask them to cap the wires in their boxes, free any box the paneling holds in place, list every cable in each wall with the breaker that turns it off, and plan how far the boxes should stick out from the new wall. Visit two is before any strips come off the block walls, and before foam goes up: they take old boxes and cables off the wall and its strips. Visit three is after the new frame is built and before it's covered: they run new wiring, including any linked alarms. Visit four is after painting: they fit the outlets, test everything and turn the power back on. Ask how many outlets the room must have, and where. Never pull paneling off a wall with an outlet, switch or light on it until the electrician says it's safe. Never pull off a strip that still has a box or cable on it.",
       "parts": [
         { "title": "The four visits", "from": "Visit one is before anything comes off a wall: they make the outlets and switches safe." }
       ],
       "stop": [
-        "Never pull paneling off a wall with an outlet, switch or light on it until the electrician says it's safe."
+        "Never pull paneling off a wall with an outlet, switch or light on it until the electrician says it's safe.",
+        "Never pull off a strip that still has a box or cable on it."
       ],
       "image": "steps/foam-stud-wall/electrician.webp",
       "alt": "An electrician runs yellow cable through the holes in a stud frame."

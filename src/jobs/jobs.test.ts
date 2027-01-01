@@ -477,6 +477,13 @@ describe('paneling-removal', () => {
     for (const phrase of ['behind the paneling', 'permit', 'capped', 'every cable in the wall']) expect(step('Have your answers').text).toContain(phrase)
   })
 
+  test('an outlet box on a strip comes off before the strip does', () => {
+    expect(step('Have your answers').text).toMatch(/box is fastened to a strip on a block or concrete wall.*must come off first/)
+    const visits = find('bedroom-check').steps!.find((s) => s.text.startsWith('Call a licensed electrician'))!
+    expect(visits.text).toContain('Visit two is before any strips come off the block walls')
+    expect(visits.stop?.join(' ')).toContain('Never pull off a strip that still has a box or cable on it.')
+  })
+
   test('the ceiling check is in the steps, where a reader who is not sure can still see it', () => {
     expect(stops('Clear the wall')).toMatch(/ceiling.*can't tell, stop/)
     expect(job().questions.find((q) => q.id === 'structure')!.text).not.toMatch(/rest/)
