@@ -4,7 +4,7 @@
 
 **Try it: https://mhoff21740.github.io/kandoozle/**
 
-> **Status: live, with 12 picture guides.** The guides haven't been tested on real jobs yet.
+> **Status: live, with 11 picture guides.** A 12th, "Take off old paneling", is written and waiting for its pictures. The guides haven't been tested on real jobs yet.
 
 ## The problem
 
