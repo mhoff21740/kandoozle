@@ -37,6 +37,14 @@ Save into `public/steps/foam-stud-wall/`. First look at `studs.webp` in that fol
 
 6. `batts.webp`: Front view of a 2x3 stud frame with blue foam board behind it. Two yellow-gloved hands press a fluffy pale pink batt with no paper on it into the space between two studs. The space to its left is already filled. The space to its right still shows blue foam.
 
+## Redo (1 picture). Do this before batch 2
+
+The other 5 pictures from batch 1 are approved: do not change any of them.
+
+**How the tape measures the open hole, every time:** the hole is the empty space where there is no glass and no frame. The metal hook at the tape's end presses against the **inside** left edge of the hole. The yellow tape case is **completely inside the hole**, with its back touching the inside right edge. No part of the hook or the case overlaps the white frame. The tape is level.
+
+1. `public/steps/bedroom-check/measure-window.webp`: Keep the current picture, with two changes. Draw the tape as described above, so it measures only the empty hole. Hands may overlap the frame. Draw the top half of the window as one plain pane, with no upright bar, like the window in `words.webp`.
+
 ## Batch 2: everything else (10 pictures)
 
 Save into `public/steps/bedroom-check/`.
@@ -50,7 +58,7 @@ Save into `public/steps/bedroom-check/`.
 
 Save into `public/compare/`, landscape 1200x900 WebP under 150 KB. Same view, size and position in both.
 
-7. `bedroom-check-window-good.webp`: The window with its lower half raised. A yellow tape measure stretches side to side across the empty hole, between the inside edges.
+7. `bedroom-check-window-good.webp`: The window with its lower half raised. A yellow tape measure stretches side to side across the empty hole, exactly as described under Redo. The top half is one plain pane.
 8. `bedroom-check-window-bad.webp`: The same window fully closed. The tape measure stretches across the outside of the whole white frame, over the glass.
 
 Save into `public/tools/`. Match `public/tools/wide-knife.webp`: one object, or the group named, centered on a plain `#f3ece0` background with a little empty margin. No hands. Recognizable at 56 px wide. Square 600x600 WebP under 40 KB.
