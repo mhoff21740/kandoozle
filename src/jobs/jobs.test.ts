@@ -406,9 +406,34 @@ describe('bedroom-check', () => {
     for (const phrase of ['window or door', 'finished ceiling', 'paneling']) expect(step('Read your result').text).toContain(phrase)
   })
 
-  test('leads to the wall prep, and both foam guides send bedrooms here', () => {
+  // Each of these came from the standalone review of the finished text.
+  test('keeps people out of the room wherever a check fails or an answer stops them', () => {
+    const stops = (phrase: string) => step(phrase).stop?.join(' ')
+    expect(step('Measure the window').text).toContain('fixed ladder or steps')
+    expect(stops('Measure the window')).toMatch(/dug-out space fails.*nobody sleeps here/)
+    for (const phrase of ['Make tonight safe', 'Check both kinds of alarm']) expect(stops(phrase)).toContain('carbon monoxide alarm outside it')
+    expect(stops('Call your building department')).toContain('nobody sleeps in it')
+    expect(stops('Before anyone sleeps here')).toContain('Nobody sleeps here')
+    for (const id of ['pipes', 'gas-heat', 'structure', 'damp']) {
+      const q = job().questions.find((q) => q.id === id)!
+      expect(q.kind === 'safety' && q.stopGuidance, id).toMatch(/[Nn]obody should sleep here/)
+    }
+  })
+
+  test('a professional all-clear lets the reader carry on', () => {
+    const text = (id: string) => job().questions.find((q) => q.id === id)!.text
+    expect(text('structure')).toContain("Don't count anything a structural engineer has checked")
+    expect(text('gas-heat')).toContain("Don't count one that your building department")
+  })
+
+  test('uses the average of two radon tests, and unplugs the air conditioner', () => {
+    expect(step('Test for radon').text).toContain('Add the two results and divide by 2')
+    expect(step('Make tonight safe').text).toContain('unplug it')
+  })
+
+  test('leads to the wall prep, and every guide that starts on a wall sends bedrooms here', () => {
     expect(job().next?.job).toBe('basement-wall-prep')
-    for (const id of ['foam-board-wall', 'foam-stud-wall']) expect(JSON.stringify(find(id))).toContain(job().title + ' guide')
+    for (const id of ['basement-wall-prep', 'foam-board-wall', 'foam-stud-wall', 'insulate-wall']) expect(JSON.stringify(find(id))).toContain(job().title + ' guide')
   })
 })
 
@@ -416,6 +441,12 @@ test('batts in a 2x3 wall are optional, unfaced and sized for its depth', () => 
   const find = (id: string) => jobFiles.map(([, j]) => j).find((j) => j.id === id)!
   const batts = find('foam-stud-wall').steps!.find((s) => s.text.startsWith('Add batts only if'))!.text
   for (const phrase of ['unfaced', '2-1/2 inch', 'Never add plastic', 'breaker and tester check again']) expect(batts).toContain(phrase)
+  // The batts and the foam are settled together, before any foam is up and bare.
+  const step = (phrase: string) => find('foam-stud-wall').steps!.find((s) => s.text.startsWith(phrase))!
+  expect(step('Call your building department').text).toContain('how thick must the foam be')
+  expect(step('Buy everything').stop?.join(' ')).toContain("can't find a batt they accept")
+  expect(step('Buy everything').text).toContain('foil or plastic face')
+  expect(batts).toContain('framing, fireblocking and wiring inspections')
   expect(find('foam-stud-wall').steps!.at(-1)!.text).toContain('empty unless your building department asked for batts')
   for (const id of ['wood', 'metal']) {
     expect(forVariant(find('hang-drywall'), id)!.steps!.map((s) => s.text).join(' ')).toContain('empty unless your building department asked for unfaced batts')
