@@ -22,3 +22,10 @@ test('the 2x3 wall guide stops where 2x3 studs are not allowed', () => {
   expect(wording('foam-stud-wall')).toContain("If they don't allow 2x3 studs, ")
   expect(wording('foam-stud-wall')).toContain('Rules differ by state and county')
 })
+
+test.each(['insulate-wall', 'hang-drywall', 'tape-drywall'])('%s warns about pumps, stoves and alarms before the breakers go off', (id) => {
+  const step = jobs.find((job) => job.id === id)?.steps?.find((s) => s.text.includes('Turn off the breakers'))
+  expect(step?.stop).toContain('If one of them also runs a sump pump, a freezer or medical equipment, stop until an electrician has set up safe power for it.')
+  expect(step?.text).toContain('If one runs a pellet stove, shut the stove down the way its manual says and let it cool first.')
+  expect(step?.text).toContain('If one powers a smoke or carbon monoxide alarm, put a working battery alarm nearby first.')
+})
