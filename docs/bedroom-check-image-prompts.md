@@ -37,13 +37,20 @@ Save into `public/steps/foam-stud-wall/`. First look at `studs.webp` in that fol
 
 6. `batts.webp`: Front view of a 2x3 stud frame with blue foam board behind it. Two yellow-gloved hands press a fluffy pale pink batt with no paper on it into the space between two studs. The space to its left is already filled. The space to its right still shows blue foam.
 
-## Redo (1 picture). Do this before batch 2
+## Redo (4 pictures)
 
-The other 5 pictures from batch 1 are approved: do not change any of them.
+Every other picture is approved: do not change any of them. Replace these 4 files at the same paths and sizes.
 
-**How the tape measures the open hole, every time:** the hole is the empty space where there is no glass and no frame. The metal hook at the tape's end presses against the **inside** left edge of the hole. The yellow tape case is **completely inside the hole**, with its back touching the inside right edge. No part of the hook or the case overlaps the white frame. The tape is level.
+**How the tape measures the open hole:** the hole is the empty space where there is no glass and no white frame, only sky and grass. Draw the tape level, across the middle of the hole's height, not resting on the sill. The metal hook presses against the **inside** left edge of the hole. The yellow case is **completely inside the hole**, its back touching the inside right edge, with sky or grass showing above and below it. The hook, the tape and the case never cover any white frame, side track or sill.
 
-1. `public/steps/bedroom-check/measure-window.webp`: Keep the current picture, with two changes. Draw the tape as described above, so it measures only the empty hole. Hands may overlap the frame. Draw the top half of the window as one plain pane, with no upright bar, like the window in `words.webp`.
+**The window in all three window pictures:** the top half is one plain pane with no upright bar, like the window in `public/steps/bedroom-check/words.webp`.
+
+1. `public/steps/bedroom-check/measure-window.webp`: Keep the current picture, but draw the tape as described above and the top half as one plain pane. Two bare hands hold the tape. Hands may overlap the frame.
+2. `public/compare/bedroom-check-window-good.webp`: Keep the current picture, but draw the tape as described above and the top half as one plain pane. No hands.
+3. `public/compare/bedroom-check-window-bad.webp`: Keep the current picture and its tape across the outside of the closed frame. Only remove the upright bar, so the top half is one plain pane. Same view, size and position as the good one.
+4. `public/steps/bedroom-check/ceiling-height.webp`: Keep the same room and duct, but show the whole tape. The yellow tape case **sits on the floor**, clearly touching the planks. The tape runs straight up from it and its end touches the underside of the duct. One hand steadies the case on the floor.
+
+Before saving, look at each picture and check it against its description. If the tape touches the white frame in picture 1 or 2, or doesn't reach the floor in picture 4, draw it again.
 
 ## Batch 2: everything else (10 pictures)
 
