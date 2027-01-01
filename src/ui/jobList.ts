@@ -12,6 +12,11 @@ const JOB_ICONS: Record<string, IconName> = {
 
 // The order for finishing a wall; a stage with a choice has a title and a hint. Guides not named here are listed as small jobs.
 export const WALL_STAGES: { title?: string; hint?: string; jobs: string[] }[] = [
+  {
+    title: 'Will someone sleep in the room?',
+    hint: 'Start here, before you buy or remove anything. If not, go to step 2.',
+    jobs: ['bedroom-check'],
+  },
   { jobs: ['basement-wall-prep'] },
   {
     title: 'Insulate it: pick one',

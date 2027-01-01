@@ -1,6 +1,6 @@
 # Design: "Check a basement bedroom" guide, and bedrooms in the 2x3 guide
 
-**Status:** waiting for the owner's approval. Nothing is built.
+**Status:** approved 2026-12-31, with one change: the window wall gets its own guide next, for a sound, dry window that stays where it is.
 
 ## Why
 Every wall guide assumes nobody sleeps in the room. The 2x3 guide turns bedrooms away, but only in step 2, and nothing tells the reader what a bedroom needs. A reader could strip a room, buy everything, and then learn that the window is too small.
@@ -74,7 +74,7 @@ Rewording a step unticks it for anyone partway through that guide.
 
 ## Facts and limits
 - A 2x3 is 2-1/2 inches deep. A common R-13 batt is 3-1/2 inches, so it would be squeezed and lose some of its R-value.
-- The Insulation Institute's chart has a row for 2-1/2 inches, with values of about 9 to 11. Which value belongs to which batt must be read from the chart before writing.
+- The Insulation Institute's chart gives these values for a 2-1/2 inch space: R-15 batt about 11, R-13 about 10, R-11 about 8.9. It is meant for inspectors, and says the maker's own number comes first.
 - Mineral wool was once sold 2-1/2 inches thick. I found only an old data sheet.
 - "Insulate a wall" says "never squash a thicker batt in". The new step must not contradict it: either a batt made 2-1/2 inches thick, or one whose maker publishes a value for that depth.
 - Foam against the concrete with unfaced batts in front and no plastic is a Building Science Corporation design. Some inspectors still ask for plastic, so the department is asked.
@@ -104,4 +104,4 @@ No new app features.
 - One fresh read of the finished text, looking only for safety mistakes.
 
 ## Not included
-Taking off paneling, window walls, corners, finished ceilings, ceiling drywall, wiring and baseboards. Paneling is the next guide.
+Taking off paneling, window walls, corners, finished ceilings, ceiling drywall, wiring and baseboards. The window wall is the next guide, then paneling.

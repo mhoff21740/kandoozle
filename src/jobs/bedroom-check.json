@@ -1,0 +1,285 @@
+{
+  "id": "bedroom-check",
+  "title": "Check a basement bedroom",
+  "summary": "Find out whether a basement room can be a bedroom, and who to call, before you buy or remove anything.",
+  "sources": [
+    "Boulder County, emergency escape and rescue openings, 2021 International Residential Code (5.7 square feet, 5 at ground level, 24 inches high, 20 inches wide, 44 inches above the floor): https://bouldercounty.gov/property-and-land/land-use/building/building-publications/b10-emergency-escape-and-rescue-openings/",
+    "City of Boise, International Residential Code ceiling height (7 feet): https://www.cityofboise.org/media/3924/434-irc-code-section-r305-ceiling-height.pdf",
+    "City of Boise, International Residential Code smoke alarms (adding a bedroom brings in the rules for new homes): https://www.cityofboise.org/media/14976/441_irc-handout-smoke-alarm_may-2022.pdf",
+    "U.S. EPA, carbon monoxide detectors (near every separate sleeping area): https://epa.gov/indoor-air-quality-iaq/what-about-carbon-monoxide-detectors",
+    "CDC, testing for radon (test before turning a basement into living space or a bedroom): https://www.cdc.gov/radon/testing/",
+    "U.S. EPA, A Citizen's Guide to Radon (4 pCi/L, second test, consider fixing between 2 and 4): https://www.epa.gov/system/files/documents/2024-11/2016-a-citizens-guide-to-radon.pdf",
+    "U.S. EPA, Protect Your Family from Exposures to Asbestos (you can't tell by looking, have it sampled before work disturbs it): https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+    "U.S. EPA, Lead-Safe Renovations for DIYers (homes built before 1978): https://www.epa.gov/lead/lead-safe-renovations-diyers"
+  ],
+  "questions": [
+    {
+      "id": "wiring",
+      "kind": "safety",
+      "hazard": "electrical",
+      "text": "Is any outlet, switch, light or cable in this room scorched, buzzing, wet or hanging loose, or does a breaker for this room keep tripping?",
+      "why": "Any of these can start a fire or shock you.",
+      "stopGuidance": "Keep away from it and keep people out of the room. If you can reach the breaker panel safely and it's dry, turn off the breaker for that part of the room. Call a licensed electrician. If you see smoke or flames, get everyone out and call 911. Once it's fixed, come back and answer again.",
+      "image": "signs/scorched-switch.webp",
+      "alt": "A switch plate with scorch marks, a melted corner and a wisp of smoke."
+    },
+    {
+      "id": "pipes",
+      "kind": "safety",
+      "hazard": "plumbing",
+      "text": "Is a pipe dripping or leaking in or above this room, or has a drain, toilet or sump pump backed up here without being fixed?",
+      "why": "A leak ruins new walls, and dirty water can make you sick.",
+      "stopGuidance": "Call a plumber. Keep out of water that came from a drain or toilet, and never step into water that may be touching an outlet or cord. Once it's fixed and the room is dry, come back and answer again.",
+      "image": "signs/leaking-pipe.webp",
+      "alt": "A copper pipe dripping from a stained joint, with a wet patch on the stud below."
+    },
+    {
+      "id": "gas-heat",
+      "kind": "safety",
+      "hazard": "gas",
+      "text": "Do you smell gas, or is a carbon monoxide alarm sounding? Or is there a stove, fireplace, heater, furnace or water heater that burns fuel inside this room, or in a closet or space that opens into it? Count wood, pellets, gas, oil and propane. One in another part of the basement doesn't count here; you'll ask about it later.",
+      "why": "Something that burns fuel can fill a bedroom with deadly gas while people sleep.",
+      "stopGuidance": "If you smell gas or an alarm is sounding, get everyone out now, then call your gas company or 911 from outside. If something in or opening into this room burns fuel, nobody should sleep here. Ask your building department and a heating contractor whether it can stay. If they say it has to go, have them remove it, then come back and answer again.",
+      "image": "signs/gas-pipe.webp",
+      "alt": "A rusty gas pipe with a valve, hanging loose from a broken strap."
+    },
+    {
+      "id": "structure",
+      "kind": "safety",
+      "hazard": "structural",
+      "text": "Is a wall in this room bowing, leaning or crumbling, is the ceiling sagging, or can you see a crack in the block or concrete wider than a hairline (1/16 inch)?",
+      "why": "The basement walls hold up the house.",
+      "stopGuidance": "Keep out from under a sagging ceiling. Call a structural engineer before anything is removed or covered. If they say it's safe, or once it's fixed, come back and answer again.",
+      "image": "signs/cracked-basement-wall.webp",
+      "alt": "A block basement wall bulging inward, with a stair-stepped crack and a wide sideways crack."
+    },
+    {
+      "id": "damp",
+      "kind": "safety",
+      "hazard": "moisture-mold",
+      "text": "Can you see any water, damp stains, white chalky crust or mold in this room, or does it smell musty?",
+      "why": "Mold can make people ill, and new walls would hide the water, not stop it.",
+      "stopGuidance": "Nobody should sleep here until the water is found and fixed. A basement waterproofing contractor can help. If mold covers more than about a 3 by 3 foot area, call a professional to clean it. Once it's dry and clean, come back and answer again.",
+      "image": "signs/damp-basement-wall.webp",
+      "alt": "A block basement wall with a dark damp patch, white chalky crust and black mold spots near the floor."
+    },
+    {
+      "id": "old-materials",
+      "kind": "safety",
+      "hazard": "asbestos-lead",
+      "text": "Is anything old in this room crumbling, flaking or broken, such as floor tiles, pipe wrap, ceiling or paint? Or can you see loose, pebble-like insulation? Don't count something a professional has tested and found free of both lead and asbestos.",
+      "why": "Broken old materials can put asbestos or lead dust in the air, and you can't tell by looking.",
+      "stopGuidance": "Don't touch, sweep or vacuum it, and keep people out of the room. Have a certified professional take samples. If either one is found, or if you see pebble-like insulation, hire a licensed contractor to deal with it. Once they say the room is safe, come back and answer again.",
+      "image": "signs/vermiculite.webp",
+      "alt": "Loose gray-brown and gold pebble-like insulation between two studs, spilling onto the floor."
+    },
+    {
+      "id": "way-out",
+      "kind": "readiness",
+      "text": "Does the room itself have a window, or a door straight to the outside, that looks big enough for an adult to climb out through? Something movable in front of it is fine for now.",
+      "why": "If fire blocks the stairs, this is the only other way out."
+    }
+  ],
+  "notApplicable": [],
+  "next": { "job": "basement-wall-prep", "label": "Next: Prep a basement wall" },
+  "rules": [
+    {
+      "questionId": "way-out",
+      "answer": "no",
+      "verdict": "call-a-pro",
+      "reason": "A bedroom needs a second way out, and nobody should sleep here without one. Making a new opening means cutting a wall that holds up the house. Ask your building department what it takes, then a contractor who puts in basement escape windows."
+    }
+  ],
+  "defaultVerdict": "try-it",
+  "defaultReason": "Nothing you can see rules the room out. These checks need only simple tools, and you won't remove anything.",
+  "practiceStep": "Measure the open part of an easy window upstairs first, the way the window step describes. Then the real one will go quickly.",
+  "commonMistakes": [
+    "Measuring the glass or the frame instead of the hole you could climb through.",
+    "Passing a window because one measurement is big enough. It has to pass every test.",
+    "Thinking a carbon monoxide alarm will warn you about a fire.",
+    "Pulling off a wall before the building department has answered."
+  ],
+  "goodEnough": "You have a drawing of the room with every measurement on it, written answers from your building department, and a list of who does which wall.",
+  "comparisons": [
+    {
+      "caption": "Measuring the window",
+      "good": "compare/bedroom-check-window-good.webp",
+      "goodAlt": "A tape measure stretches across the open hole of a raised window.",
+      "bad": "compare/bedroom-check-window-bad.webp",
+      "badAlt": "A tape measure stretches across the whole frame of a closed window."
+    }
+  ],
+  "tools": [
+    {
+      "name": "25-foot tape measure, pencil and paper",
+      "cost": "$10-$25",
+      "image": "tools/tape-measure.webp"
+    },
+    {
+      "name": "Phone",
+      "cost": "You likely have one",
+      "note": "For photos and calls.",
+      "image": "tools/phone.webp"
+    },
+    {
+      "name": "Work light",
+      "cost": "$15-$30",
+      "image": "tools/work-light.webp"
+    },
+    {
+      "name": "Sturdy step stool",
+      "cost": "$20-$40",
+      "image": "tools/step-stool.webp"
+    },
+    {
+      "name": "Smoke alarm and carbon monoxide alarm",
+      "cost": "$15-$50 each",
+      "note": "Only if one is missing, too old or doesn't work.",
+      "image": "tools/alarms.webp"
+    },
+    {
+      "name": "Radon test kit",
+      "cost": "$15-$40",
+      "note": "Check that the price includes the lab. Some states give kits away.",
+      "image": "tools/radon-kit.webp"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Know the words, and check this guide fits. The clear opening is the hole you could really climb through when the window is open as far as it goes. The sill is the bottom edge of the window. Radon is a gas from the ground that you can't see or smell. Paneling is thin sheets of wood or board on a wall. Joists are the beams that hold up the floor above. This guide is for a basement room that someone sleeps in now, or will later. Nothing gets bought for the walls or removed from them here. Your building department decides whether the room can be a bedroom; this guide helps you ask the right questions.",
+      "parts": [
+        { "title": "Check this guide fits", "from": "This guide is for a basement room that someone sleeps in now, or will later." }
+      ],
+      "image": "steps/bedroom-check/words.webp",
+      "alt": "A basement room with wood paneling, a window partway up one wall and a door."
+    },
+    {
+      "text": "Make tonight safe, before you check anything else. Nobody sleeps in this room until its window or outside door opens fully, has been measured and passes, and a working smoke alarm is in the room. Go to the window or outside door now. Move away furniture and boxes. If an air conditioner sits in the window, get a helper and take it out, so it can't fall on either of you or outside. Then open it from the inside, as far as it goes. It must open without a key, a tool or a hard push. Look outside too: nothing may block the way out. If there are bars, a grate or a cover, they must open from the inside without a key or a tool. If anything is stuck, locked or blocked and you can't clear it, nobody sleeps here until it's fixed.",
+      "parts": [
+        { "title": "Clear the way out", "from": "Go to the window or outside door now." },
+        { "title": "Try it from the inside", "from": "Then open it from the inside, as far as it goes." }
+      ],
+      "stop": [
+        "Nobody sleeps in this room until its window or outside door opens fully, has been measured and passes, and a working smoke alarm is in the room.",
+        "If anything is stuck, locked or blocked and you can't clear it, nobody sleeps here until it's fixed."
+      ],
+      "image": "steps/bedroom-check/clear-window.webp",
+      "alt": "A person seen from behind slides a dresser away from under a basement window that is wide open."
+    },
+    {
+      "text": "Measure the window's clear opening. If your way out is a door, write down its width and height, ask your building department about it, and tick this step. For a window, open it as far as it goes. Measure the width and the height of the open hole only, in inches. Don't count the glass, the frame or a part that stays shut. Then measure from the floor up to the bottom of the open hole. Multiply the width by the height. Many places ask for all of these: at least 821 square inches (5.7 square feet), at least 24 inches high, at least 20 inches wide, and no more than 44 inches from the floor. A window at ground level may need only 720 square inches (5 square feet). It must pass every one. For example, a hole 20 inches wide and 24 inches high is only 480 square inches, so it's too small. If it fails any test, nobody sleeps here until your building department says what to do. If the outside ground is higher than the bottom of the window, ask them how big the dug-out space outside has to be and whether it needs a ladder. Write everything down, because their numbers win over these.",
+      "parts": [
+        { "title": "Measure the hole", "from": "For a window, open it as far as it goes." },
+        { "title": "Check it against the usual numbers", "from": "Many places ask for all of these: at least 821 square inches (5.7 square feet), at least 24 inches high, at least 20 inches wide, and no more than 44 inches from the floor." },
+        { "title": "If the window is below the ground outside", "from": "If the outside ground is higher than the bottom of the window, ask them how big the dug-out space outside has to be and whether it needs a ladder." }
+      ],
+      "stop": [
+        "If it fails any test, nobody sleeps here until your building department says what to do."
+      ],
+      "image": "steps/bedroom-check/measure-window.webp",
+      "alt": "Two hands stretch a tape measure across the open hole of a raised window."
+    },
+    {
+      "text": "Check both kinds of alarm. They do different jobs: a carbon monoxide alarm doesn't notice smoke, and a smoke alarm doesn't notice carbon monoxide. Read the label on each one, because some do both. You want a working smoke alarm in this room, one outside it and one on every floor, and a carbon monoxide alarm outside the room and on every floor. Press the test button on each. Look on the back for the date it should be replaced. If one is missing, silent or past its date, put in a new battery alarm today. If you can't get a smoke alarm working today, nobody sleeps here tonight. Your building department may also want alarms that are wired and linked, so that when one sounds they all do. That wiring is a job for an electrician, before the walls and ceiling are closed.",
+      "parts": [
+        { "title": "Test each one", "from": "Press the test button on each." },
+        { "title": "Ask about linked alarms", "from": "Your building department may also want alarms that are wired and linked, so that when one sounds they all do." }
+      ],
+      "stop": [
+        "If you can't get a smoke alarm working today, nobody sleeps here tonight."
+      ],
+      "image": "steps/bedroom-check/test-alarms.webp",
+      "alt": "A finger presses the test button on a round alarm on the ceiling."
+    },
+    {
+      "text": "Measure the ceiling height. Measure from the finished floor to the finished ceiling in several places, and under every beam, duct and pipe. Many places ask for at least 7 feet, with a little less allowed under some beams and ducts. If the ceiling isn't finished yet, take off about an inch for the new drywall and the strips it may hang on. Write down the lowest number. If it's under 7 feet, don't spend money on the room until your building department has answered.",
+      "stop": [
+        "If it's under 7 feet, don't spend money on the room until your building department has answered."
+      ],
+      "image": "steps/bedroom-check/ceiling-height.webp",
+      "alt": "A tape measure runs straight up from the floor to the underside of a duct."
+    },
+    {
+      "text": "Check the heat. Many places want a bedroom to be able to stay at 68°F on a cold day without a portable heater. Write down what heats this room now. If the heat comes from a stove or heater somewhere else in the basement, don't assume it counts: put it on your list for the building department. Write down how far that stove and its pipe are from this room's walls too, because foam board and wood have to stay a safe distance from them. If the heat doesn't count, a heating contractor has to come before the walls are closed.",
+      "image": "steps/bedroom-check/heat.webp",
+      "alt": "A black stove in the main part of a basement, seen through the open door of a bedroom."
+    },
+    {
+      "text": "Test for radon before any work starts. Radon can cause lung cancer, and a new bedroom means many more hours down here. Get a short-term test kit and follow its directions: where to put it, how long to leave it, and keeping windows and outside doors shut before and during the test. Send it to the lab straight away. If the result is 4 pCi/L or higher, test again the way the kit says. If it's still 4 or higher, call a certified radon contractor before you cover the walls or the floor. Between 2 and 4, think about having it lowered too. Test once more after the work is done.",
+      "parts": [
+        { "title": "What the result means", "from": "If the result is 4 pCi/L or higher, test again the way the kit says." }
+      ],
+      "stop": [
+        "If it's still 4 or higher, call a certified radon contractor before you cover the walls or the floor."
+      ],
+      "image": "steps/bedroom-check/radon-test.webp",
+      "alt": "A small round radon test sits on a table in the middle of a basement room, away from the walls."
+    },
+    {
+      "text": "Look at what the walls may be holding up. Check every wall for shelves, cabinets, a television, pipes or a rail. Look along the top: does the edge of the ceiling rest on the paneling, or on the strips behind it? If you can't tell, write \"not sure\". Treat every inside wall as if it holds up the house: never cut, move or remove a post, beam or stud. Take a photo of each wall, straight on.",
+      "stop": [
+        "Treat every inside wall as if it holds up the house: never cut, move or remove a post, beam or stud."
+      ],
+      "image": "steps/bedroom-check/wall-loads.webp",
+      "alt": "A work light shines up at the line where a paneled wall meets the ceiling, with a shelf fixed to the wall."
+    },
+    {
+      "text": "Get old materials tested before anyone pulls them off. Glue, paint, paneling, ceiling board, floor tiles and the black glue under them can all hold asbestos or lead, and you can't tell by looking. New flooring may have older flooring under it. Don't scrape, sand, drill or break off a piece yourself. Tell a certified asbestos inspector which walls, ceiling and floor edges will be worked on, and have them take the samples. If the home was built before 1978, or you don't know its age, have the paint tested for lead as well. Nothing comes off until the results are back. If either one is found, hire a licensed contractor to remove it.",
+      "stop": [
+        "Don't scrape, sand, drill or break off a piece yourself.",
+        "Nothing comes off until the results are back."
+      ],
+      "image": "steps/bedroom-check/old-materials.webp",
+      "alt": "A person in a mask, suit and gloves, seen from behind, puts a small sample in a bag beside a paneled wall."
+    },
+    {
+      "text": "Draw the room on paper, looking down from above. Write the length on each wall, and give each wall a number. Beside each number write what it is: block or concrete with the ground or outdoors behind it, or an inside wall. Add every window, door, outlet, switch and light. Mark where the ceiling is finished and where you can see bare joists. For each block wall, write how high the ground comes up on the outside. Your building department needs all this to answer you, and it may ask for a copy.",
+      "image": "steps/bedroom-check/draw-room.webp",
+      "alt": "A hand draws a simple room plan with a window, a door and small outlet marks, beside a tape measure."
+    },
+    {
+      "text": "Call your building department once, with your drawing in front of you. Write down every answer, with the date and the person's name, and ask for the answers in an email. Start with the room: can it be a bedroom, do I need a permit, and what if earlier work here had no permit? Read them your window, ceiling and alarm notes. Does my heat count? Then ask about the walls: how much insulation does each block wall need, and does a wall partly above the ground need more? May I use 2x3 studs for a wall that holds up only drywall? May foam board wait bare behind the studs until it's inspected? How far must foam and wood stay from my stove and its pipe? Last, which inspections do I need, in what order, and how do I book them? If they say the room can't be a bedroom, stop here. Rules differ by state and county, so always follow their answers over this guide.",
+      "parts": [
+        { "title": "Ask about the room", "from": "Start with the room: can it be a bedroom, do I need a permit, and what if earlier work here had no permit?" },
+        { "title": "Ask about the walls", "from": "Then ask about the walls: how much insulation does each block wall need, and does a wall partly above the ground need more?" },
+        { "title": "Ask about inspections", "from": "Last, which inspections do I need, in what order, and how do I book them?" }
+      ],
+      "stop": [
+        "If they say the room can't be a bedroom, stop here."
+      ],
+      "image": "steps/basement-wall-prep/call-office.webp",
+      "alt": "Two hands with a phone and a notepad in front of a basement wall."
+    },
+    {
+      "text": "Call a licensed electrician and plan the visits. Most rooms need about four, and some can be joined. Visit one is before anything comes off a wall: they make the outlets and switches safe. Visit two is before foam goes up: they take old boxes and cables off the block walls. Visit three is after the new frame is built and before it's covered: they run new wiring, including any linked alarms. Visit four is after painting: they fit the outlets, test everything and turn the power back on. Ask how many outlets the room must have, and where. Never pull paneling off a wall with an outlet, switch or light on it until the electrician says it's safe.",
+      "parts": [
+        { "title": "The four visits", "from": "Visit one is before anything comes off a wall: they make the outlets and switches safe." }
+      ],
+      "stop": [
+        "Never pull paneling off a wall with an outlet, switch or light on it until the electrician says it's safe."
+      ],
+      "image": "steps/foam-stud-wall/electrician.webp",
+      "alt": "An electrician runs yellow cable through the holes in a stud frame."
+    },
+    {
+      "text": "Read your result. If your building department says the room can be a bedroom and nothing stopped you, it looks possible: go on, one wall at a time. If it can't be a bedroom, ask them what else the room may be used for. Anything that stopped you gets fixed by a professional first. Now look at your drawing and decide who does each wall. These guides can take you through a straight block or concrete wall with bare joists above it. They don't have steps yet for taking off paneling, for a wall with a window or door, for a wall under a finished ceiling, or for the ceiling itself. Get a contractor for those, and agree on it before you uncover any wall, so you aren't left with a room nobody can finish. From the day the first wall is opened until the final inspection passes, nobody sleeps in this room, so plan another place to sleep.",
+      "parts": [
+        { "title": "Decide who does each wall", "from": "Now look at your drawing and decide who does each wall." },
+        { "title": "Plan where to sleep", "from": "From the day the first wall is opened until the final inspection passes, nobody sleeps in this room, so plan another place to sleep." }
+      ],
+      "stop": [
+        "From the day the first wall is opened until the final inspection passes, nobody sleeps in this room, so plan another place to sleep."
+      ],
+      "image": "steps/basement-wall-prep/last-look.webp",
+      "alt": "A clean, bare block wall with a work light shining along it and a hand holding a phone photo beside it."
+    },
+    {
+      "text": "Before anyone sleeps here, come back to this list at the very end of the job. The final inspection has passed. The power is on and the electrician has tested the outlets. Every smoke and carbon monoxide alarm sounds when you press its button. The window or outside door opens fully from the inside, and you've measured it again, because new drywall or trim can make it smaller. Nothing stands in front of it, and no air conditioner goes in it. The room stays warm enough without a portable heater. The paint has aired out for as long as the painting guide says. Leave this step unticked until every line is true. When you're ready to start on a bare block wall, tap \"Next: Prep a basement wall\" at the bottom of this page.",
+      "parts": [
+        { "title": "To start the work now", "from": "When you're ready to start on a bare block wall, tap \"Next: Prep a basement wall\" at the bottom of this page." }
+      ],
+      "image": "steps/bedroom-check/ready-to-sleep.webp",
+      "alt": "A finished basement bedroom with a bed, a clear open window and an alarm on the ceiling."
+    }
+  ]
+}
