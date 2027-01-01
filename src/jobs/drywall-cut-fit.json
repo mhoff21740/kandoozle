@@ -35,7 +35,7 @@
       "id": "old-material",
       "kind": "safety",
       "hazard": "asbestos-lead",
-      "text": "Will you be cutting, sanding or scraping existing board, joint compound, texture or paint in a home built before 1980?",
+      "text": "Will you be cutting, sanding or scraping existing board, joint compound, texture or paint in a home built before 1980, or one whose age you don't know?",
       "why": "Older joint compound and texture can contain asbestos (consumer patching compounds with asbestos were banned in 1977), and paint from before 1978 can contain lead. Cutting or sanding them makes dust you can breathe in.",
       "stopGuidance": "Don't cut, sand or scrape it. Have a sample tested by an accredited lab, or hire a certified professional. The EPA advises homeowners not to remove lead-based paint themselves. Working only with new board on bare studs, with nothing old to disturb, is a different situation."
     },

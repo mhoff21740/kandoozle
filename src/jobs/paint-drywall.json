@@ -70,7 +70,7 @@
     },
     {
       "hazard": "gas",
-      "reason": "Painting only touches the face of the wall and doesn't reach gas lines. The fresh-air step covers furnaces and water heaters that burn fuel. The water-based paint this guide uses avoids the flammable cleaners that oil-based paint needs."
+      "reason": "Painting only touches the face of the wall and doesn't reach gas lines. The fresh-air step covers furnaces, stoves and water heaters that burn fuel. The water-based paint this guide uses avoids the flammable cleaners that oil-based paint needs."
     }
   ],
   "rules": [
@@ -98,9 +98,9 @@
       "parts": [
         { "title": "Work out the paint", "from": "The paint can says how far the paint goes: for two coats, double your total, divide by the number on the can, and round up." }
       ], "image": "steps/paint-drywall/measure.webp", "alt": "Two hands stretch a yellow tape measure across the bottom of a bare taped wall." },
-    { "text": "Get fresh air moving. You need at least two openings to the outside, wide open. One must be a window or outside door in this room. The other can be in another room or upstairs, if every door in between stays open. If you don't have two, don't paint: ask a painting contractor how to air the room safely. If anything in the home burns fuel, such as a gas or oil furnace, water heater, boiler or fireplace, don't use a fan that blows out: it can pull deadly exhaust gas indoors. Use the open windows and doors alone, and keep a working carbon monoxide alarm nearby. If you can't feel air moving, don't paint. If nothing in the home burns fuel, set a box fan in this room's window so it blows out, and fix it so it can't fall. The power step says where to plug it in.",
+    { "text": "Get fresh air moving. You need at least two openings to the outside, wide open. One must be a window or outside door in this room. The other can be in another room or upstairs, if every door in between stays open. If you don't have two, don't paint: ask a painting contractor how to air the room safely. If anything in the home burns fuel, such as a gas or oil furnace, water heater, boiler, fireplace, or wood or pellet stove, don't use a fan that blows out: it can pull deadly exhaust gas indoors. Use the open windows and doors alone, and keep a working carbon monoxide alarm nearby. If you can't feel air moving, don't paint. If nothing in the home burns fuel, set a box fan in this room's window so it blows out, and fix it so it can't fall. The power step says where to plug it in.",
       "parts": [
-        { "title": "If anything in the home burns fuel", "from": "If anything in the home burns fuel, such as a gas or oil furnace, water heater, boiler or fireplace, don't use a fan that blows out: it can pull deadly exhaust gas indoors." },
+        { "title": "If anything in the home burns fuel", "from": "If anything in the home burns fuel, such as a gas or oil furnace, water heater, boiler, fireplace, or wood or pellet stove, don't use a fan that blows out: it can pull deadly exhaust gas indoors." },
         { "title": "If nothing in the home burns fuel", "from": "If nothing in the home burns fuel, set a box fan in this room's window so it blows out, and fix it so it can't fall." }
       ],
       "stop": [
@@ -124,7 +124,7 @@
       "parts": [
         { "title": "Protect the room", "from": "Cover the floor with drop cloths and move everything away from the walls." }
       ], "image": "steps/paint-drywall/room-ready.webp", "alt": "A drop cloth covers the floor along a bare wall, with a step stool standing flat on it." },
-    { "text": "Turn off the power. First find out what each breaker runs. If one also runs a sump pump, fridge, freezer, furnace, boiler or medical equipment, stop until an electrician has set up safe power for it. Turn off the breakers for every outlet and switch on these walls, and put tape over each breaker so nobody turns it back on. Leave them off until the last step. Plug a fan into an outlet that still has power. If it won't reach, use one heavy-duty extension cord. Plug a heater straight into a wall outlet, never an extension cord or power strip. Keep cords dry, out of your way and never under a drop cloth.",
+    { "text": "Turn off the power. First find out what each breaker runs. If one also runs a sump pump, fridge, freezer, furnace, boiler or medical equipment, stop until an electrician has set up safe power for it. If one runs a pellet stove, shut the stove down the way its manual says and let it cool first. If one powers a smoke or carbon monoxide alarm, put a working battery alarm nearby first. Turn off the breakers for every outlet and switch on these walls, and put tape over each breaker so nobody turns it back on. Leave them off until the last step. Plug a fan into an outlet that still has power. If it won't reach, use one heavy-duty extension cord. Plug a heater straight into a wall outlet, never an extension cord or power strip. Keep cords dry, out of your way and never under a drop cloth.",
       "parts": [
         { "title": "Plug in a fan or heater", "from": "Plug a fan into an outlet that still has power." }
       ],

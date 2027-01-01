@@ -108,3 +108,9 @@ describe('progress on the job list', () => {
     expect(lines()).toEqual([])
   })
 })
+
+test('tells readers to check their local building rules', () => {
+  const root = document.createElement('div')
+  renderJobList(root, jobs)
+  expect(root.textContent).toContain('always check with your local building department first')
+})

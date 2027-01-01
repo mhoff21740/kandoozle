@@ -47,7 +47,7 @@
       "id": "old-surface",
       "kind": "safety",
       "hazard": "asbestos-lead",
-      "text": "Will you sand, scrape or cut into old paint, plaster, texture or joint compound in a home built before 1980?",
+      "text": "Will you sand, scrape or cut into old paint, plaster, texture or joint compound in a home built before 1980, or one whose age you don't know?",
       "why": "Older joint compound and texture can contain asbestos (consumer patching compounds with asbestos were banned in 1977), and paint from before 1978 can contain lead. Sanding them makes dust you can breathe in.",
       "stopGuidance": "Don't cut, sand or scrape it. Have a sample tested by an accredited lab, or hire a certified professional. The EPA advises homeowners not to remove lead-based paint themselves. Taping new drywall without touching anything old is a different situation."
     },

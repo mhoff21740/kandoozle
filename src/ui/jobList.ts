@@ -66,6 +66,7 @@ export function renderJobList(root: HTMLElement, jobs: Job[]): void {
     jobCards(jobs.filter((job) => !inWall.includes(job.id))),
     element('h2', 'Finish a basement wall', 'group'),
     element('p', 'Do these in order. Not a basement? Start at the step that fits your wall.'),
+    element('p', 'These guides were written with Maryland in mind. Building rules differ by state and county, so always check with your local building department first.'),
     ...stages,
   )
 }

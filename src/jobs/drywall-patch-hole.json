@@ -25,7 +25,7 @@
       "id": "old-surface",
       "kind": "safety",
       "hazard": "asbestos-lead",
-      "text": "Is the wall around the hole old texture, paint or joint compound in a home built before 1980, which you'd have to scrape or sand?",
+      "text": "In a home built before 1980, or one whose age you don't know, would you have to scrape or sand old texture, paint or joint compound around the hole?",
       "why": "Older texture and joint compound can contain asbestos (banned in consumer patching compounds in 1977), and paint from before 1978 can contain lead. Scraping and sanding them makes dust you can breathe in.",
       "stopGuidance": "Don't scrape or sand it. Have a sample tested by an accredited lab, or hire a certified professional. The EPA advises homeowners not to remove lead-based paint themselves."
     },
