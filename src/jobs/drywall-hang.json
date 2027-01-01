@@ -190,7 +190,7 @@
         "For a gas pipe, don't do this yourself: have a licensed gas fitter protect it."
       ],
       "image": "steps/hang-drywall/metal-plate.webp", "alt": "A hand holds a steel plate on the front of a metal stud, over the spot where a cable passes through.", "only": ["metal"] },
-    { "text": "Check the spacing. Measure from the left edge of one upright to the left edge of the next. It is usually 16 or 24 inches, and this decides how close your screws go. If any gap is more than 24 inches, stop and have a carpenter add support.",
+    { "text": "Check the spacing. Measure from the left edge of one upright to the left edge of the next. It is usually 16 or 24 inches, and this decides how close your screws go. If any gap is more than 24 inches, stop and have a carpenter add support. Don't count the doorway of a room door.",
       "stop": [
         "If any gap is more than 24 inches, stop and have a carpenter add support."
       ],

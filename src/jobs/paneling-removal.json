@@ -1,21 +1,25 @@
 {
   "id": "paneling-removal",
   "title": "Take off old paneling",
-  "summary": "Take old wood paneling and its trim off a basement wall, and find out what the wall needs next. Not for a wall with a window or an outside door.",
+  "summary": "Take old wood paneling and its trim off a basement wall, and find out what the wall needs next. Not for a wall with a window or an outside door, a shower or garage wall, or an outside wall that needs outlets under a finished ceiling.",
   "sources": [
     "U.S. EPA, Lead-Safe Renovations for DIYers (removing trim and opening walls can make lead dust; have homes built before 1978 tested): https://www.epa.gov/lead/lead-safe-renovations-diyers",
     "U.S. CPSC, Asbestos in the Home (old wall patching compounds; a professional should take the samples): https://www.cpsc.gov/safety-education/safety-guides/home/asbestos-home",
     "Real Homes, how to remove wood paneling (trim first, look behind, go slowly): https://www.realhomes.com/us/advice/how-to-remove-wood-paneling",
-    "Bob Vila, how to identify a load-bearing wall (the signs, and when to call a professional): https://www.bobvila.com/articles/how-to-identify-a-load-bearing-wall/"
+    "Bob Vila, how to identify a load-bearing wall (the signs, and when to call a professional): https://www.bobvila.com/articles/how-to-identify-a-load-bearing-wall/",
+    "U.S. EPA, Protect Your Family from Exposures to Asbestos (you can't tell by looking, don't sample it yourself, don't disturb it): https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+    "U.S. EPA, Protect Your Family from Asbestos-Contaminated Vermiculite Insulation: https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation",
+    "U.S. EPA, A Brief Guide to Mold, Moisture and Your Home (N-95, gloves and goggles, when to call a pro): https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+    "HBG Civil, concrete foundation cracks (an engineering firm; hairline is under 1/16 inch, sideways cracks are never normal): https://www.hbgcivil.com/concrete-foundation-cracks-normal-or-serious/"
   ],
   "questions": [
     {
       "id": "wiring",
       "kind": "safety",
       "hazard": "electrical",
-      "text": "Is there an outlet, switch, light or cable on this wall, or on the other side of it, that a licensed electrician hasn't made safe for this job?",
+      "text": "Is there an outlet, switch, light or cable on this wall, or on the other side of it? Don't count anything a licensed electrician has already made safe for this job.",
       "why": "Pulling paneling can tear a cable, or pull a box loose with live wires in it.",
-      "stopGuidance": "Call a licensed electrician first. Ask them to take off the outlets, switches and plates, cap the wires in their boxes, free any box the paneling holds in place, and list every cable in the wall. Then come back and answer again.",
+      "stopGuidance": "Call a licensed electrician first. Ask them to take off the outlets, switches and plates, cap the wires in their boxes, free any box the paneling holds in place, list every cable in the wall with the breaker that turns it off, and plan how far the boxes should stick out from the new wall. Then come back and answer again.",
       "image": "signs/old-wiring.webp",
       "alt": "Two open walls: one with a melted cable showing bare copper, one with an old single wire on a white china knob and through a china tube."
     },
@@ -23,7 +27,7 @@
       "id": "pipes",
       "kind": "safety",
       "hazard": "plumbing",
-      "text": "Is there a water or drain pipe on this wall, or going into it, that drips or sweats, or that a plumber hasn't said is safe to work around?",
+      "text": "Is there a water or drain pipe on this wall, or going into it? Don't count a pipe that a plumber has checked, found dry and said is safe to work around.",
       "why": "Prying next to a pipe can crack it or pull its joints apart.",
       "stopGuidance": "Call a plumber first. Have any drip fixed, and ask where the pipes run inside this wall. Then come back and answer again.",
       "image": "signs/leaking-pipe.webp",
@@ -33,7 +37,7 @@
       "id": "gas-heat",
       "kind": "safety",
       "hazard": "gas",
-      "text": "Is there a gas pipe, stove, heater or flue (a pipe that carries hot exhaust) on this wall, or going through it, that a gas fitter or heating contractor hasn't cleared for this job?",
+      "text": "Is there a gas pipe, stove, heater or flue (a pipe that carries hot exhaust) on this wall, or going through it? Don't count one that a gas fitter or heating contractor has already cleared for this job.",
       "why": "A knock can start a gas leak, or open a joint that lets out carbon monoxide.",
       "stopGuidance": "Call a licensed gas fitter for a gas pipe, or a heating contractor for a stove, heater or flue. If they clear it for this job, come back and answer again. If you smell gas at any time, leave and call your gas company from outside.",
       "image": "signs/gas-pipe.webp",
@@ -43,7 +47,7 @@
       "id": "damp",
       "kind": "safety",
       "hazard": "moisture-mold",
-      "text": "Is there any water, stain, mold, soft paneling or musty smell at this wall that a professional hasn't found the cause of and fixed?",
+      "text": "Is there any water, stain, mold, soft paneling or musty smell at this wall? Don't count a problem that a professional has already found the cause of and fixed.",
       "why": "It can mean water or mold behind the paneling, and pulling it off would spread the mold.",
       "stopGuidance": "Leave the paneling on. A basement waterproofing contractor can find where the water comes from. If mold covers more than about a 3 by 3 foot area, call a professional to clean it. Once the cause is fixed, come back and answer again.",
       "image": "signs/damp-basement-wall.webp",
@@ -53,7 +57,7 @@
       "id": "old-materials",
       "kind": "safety",
       "hazard": "asbestos-lead",
-      "text": "Is there any paneling, trim, paint, glue, or ceiling or floor edge you'd touch on this job that hasn't been tested and found free of both lead and asbestos? Count any loose, pebble-like insulation you can see.",
+      "text": "Does this job touch any paneling, trim, paint, glue, or ceiling or floor edge? Don't count anything a professional has tested and found free of both lead and asbestos. Do count any loose, pebble-like insulation you can see.",
       "why": "You can't tell either one by looking. Homes built before 1978 may have lead paint. No building year rules out asbestos.",
       "stopGuidance": "Don't pull, scrape, sweep or vacuum it. Have a certified professional take the samples; the EPA advises against doing it yourself. Ask them to sample what's behind the paneling too. If either one is found, or if you see pebble-like insulation, keep people out and hire a licensed contractor to deal with it. If everything is clear, come back and answer again.",
       "image": "signs/vermiculite.webp",
@@ -63,7 +67,7 @@
       "id": "structure",
       "kind": "safety",
       "hazard": "structural",
-      "text": "Can you see this wall bowing, leaning or cracked wider than a hairline (1/16 inch), or the ceiling sagging, that a structural engineer hasn't checked and said is safe to work on?",
+      "text": "Can you see this wall bowing, leaning or cracked wider than a hairline (1/16 inch), or the ceiling sagging? Don't count anything a structural engineer has checked and said is safe to work on.",
       "why": "The wall or ceiling may be moving, and taking things off it could make that worse.",
       "stopGuidance": "Keep out from under a sagging ceiling, and leave the paneling on. Call a structural engineer. If they say it's safe to work on, come back and answer again.",
       "image": "signs/cracked-basement-wall.webp",
@@ -175,7 +179,7 @@
   ],
   "steps": [
     {
-      "text": "Know the words, and check this guide fits. Paneling is thin wood, in big sheets or planks, that covers a wall. Trim is the thin wood along its edges. Furring strips are flat pieces of wood the paneling may be nailed to. Studs are the uprights inside a framed wall. Block is a wall built from big hollow concrete blocks. An outside wall has soil or the outdoors behind it, and an inside wall has another room behind it. This guide is for a plain basement wall covered in paneling. If someone will sleep in this room, do the Check a basement bedroom guide before this one. A sound, dry inside wall can keep its paneling, so open it only if you need to. An inside wall with an ordinary room door is fine, but new drywall may not line up with the old door frame, so ask a carpenter about that first. If the wall has a window or an outside door, this guide doesn't fit: leave the paneling and trim on. It doesn't fit a shower or garage wall, or paneling on a ceiling. If an outside wall needs outlets and has a finished ceiling above it, leave the paneling on and agree the work with a contractor first. Treat every inside wall as if it holds up the house. Never cut, move or remove a stud, post or beam.",
+      "text": "Know the words, and check this guide fits. Paneling is thin wood, in big sheets or planks, that covers a wall. Trim is the thin wood along its edges. Furring strips are flat pieces of wood the paneling may be nailed to. Studs are the uprights inside a framed wall. Block is a wall built from big hollow concrete blocks. An outside wall has soil or the outdoors behind it, and an inside wall has another room behind it. This guide is for a plain basement wall covered in paneling. If someone will sleep in this room, do the Check a basement bedroom guide before this one. A sound, dry inside wall can keep its paneling, so open it only if you need to. An inside wall with an ordinary room door is fine, but new drywall may not line up with the old door frame, so ask a carpenter about that first. If the wall has a window or an outside door, this guide doesn't fit: leave the paneling and trim on, and ask a contractor about that wall. It doesn't fit a shower or garage wall, a wall shared with another home, or paneling on a ceiling: leave those alone and ask your building department. If an outside wall needs outlets and has a finished ceiling above it, leave the paneling on and agree the work with a contractor first. Treat every inside wall as if it holds up the house. Never cut, move or remove a stud, post or beam.",
       "parts": [
         {
           "title": "Check this guide fits",
@@ -183,7 +187,7 @@
         },
         {
           "title": "Leave the paneling on",
-          "from": "If the wall has a window or an outside door, this guide doesn't fit: leave the paneling and trim on."
+          "from": "If the wall has a window or an outside door, this guide doesn't fit: leave the paneling and trim on, and ask a contractor about that wall."
         },
         {
           "title": "The rule for inside walls",
@@ -191,8 +195,8 @@
         }
       ],
       "stop": [
-        "If the wall has a window or an outside door, this guide doesn't fit: leave the paneling and trim on.",
-        "It doesn't fit a shower or garage wall, or paneling on a ceiling.",
+        "If the wall has a window or an outside door, this guide doesn't fit: leave the paneling and trim on, and ask a contractor about that wall.",
+        "It doesn't fit a shower or garage wall, a wall shared with another home, or paneling on a ceiling: leave those alone and ask your building department.",
         "If an outside wall needs outlets and has a finished ceiling above it, leave the paneling on and agree the work with a contractor first.",
         "Treat every inside wall as if it holds up the house.",
         "Never cut, move or remove a stud, post or beam."
@@ -201,7 +205,7 @@
       "alt": "A corner of a basement room with the layers showing: trim, paneling, flat wood strips and a block wall, and beside it paneling over upright studs."
     },
     {
-      "text": "Have your answers in hand. The Check a basement bedroom guide helps you get all three. If this is not a bedroom, make the same calls now. Test results: have a certified professional test everything you'll touch for lead and asbestos, and ask them to sample what's behind the paneling too. Your building department: ask whether you need a permit, and whether they want to see the open wall. Your electrician, if there is any wiring in or on the wall: ask for four things. Outlets, switches and plates off, with the wires capped in their boxes. No box held in place by the paneling. A list of every cable in the wall, including the ones that feed the next room. A plan for how far the boxes should stick out, so they end up level with the new wall. If any answer is missing, stop until you have it.",
+      "text": "Have your answers in hand. The Check a basement bedroom guide helps you get all three. If this is not a bedroom, make the same calls now. Test results: have a certified professional test everything you'll touch for lead and asbestos, and ask them to sample what's behind the paneling too. Ask them to tell you if there's old drywall behind it. If there is old drywall, leave the paneling on and call a drywall contractor. Your building department: ask whether you need a permit, and whether they want to see the open wall. Your electrician, if there is any wiring in or on the wall: ask for four things. Outlets, switches and plates off, with the wires capped in their boxes. No box held in place by the paneling. A list of every cable in the wall, where it runs and which breaker turns it off, including cables that only pass through. A plan for how far the boxes should stick out, so they end up level with the new wall. If any answer is missing, stop until you have it.",
       "parts": [
         {
           "title": "Three answers",
@@ -213,7 +217,8 @@
         }
       ],
       "stop": [
-        "If any answer is missing, stop until you have it."
+        "If any answer is missing, stop until you have it.",
+        "If there is old drywall, leave the paneling on and call a drywall contractor."
       ],
       "image": "steps/basement-wall-prep/call-office.webp",
       "alt": "Two hands with a phone and a notepad in front of a block wall with wood strips."
@@ -227,12 +232,12 @@
       "alt": "A person seen from behind slides a dresser away from under a basement window that is wide open."
     },
     {
-      "text": "Get yourself and the room ready. Wear safety glasses, heavy gloves, long sleeves, sturdy closed shoes with thick soles, and a NIOSH-approved N95 mask that fits tightly, with both straps on. Move the furniture out, or to the far side of the room. Close the door to the rest of the house. Lay plastic on the floor along the wall and tape it down so you don't trip. If warm air blows into the room from vents, turn that heating off and cover the vents, but only while you work. Use a sturdy step stool, never a chair or bucket.",
+      "text": "Get yourself and the room ready. Wear safety glasses, heavy gloves, long sleeves, sturdy closed shoes with thick soles, and a NIOSH-approved N95 mask that fits tightly, with both straps on. You need a helper for big sheets, and for any piece taller than you. They wear the same gear. Move the furniture out, or to the far side of the room. Close the door to the rest of the house. Lay plastic on the floor along the wall and tape it down so you don't trip. If warm air blows into the room from vents, turn that heating off and cover the vents, but only while you work. Use a sturdy step stool, never a chair or bucket.",
       "image": "steps/basement-wall-prep/get-ready.webp",
       "alt": "A person seen from behind in a two-strap mask and gloves, with plastic on the floor and trash bags ready."
     },
     {
-      "text": "Turn off the breakers for this part of the basement and tape them off. For an inside wall, turn off the breakers for the rooms on both sides. If one of them also runs a sump pump, a freezer or medical equipment, stop until an electrician has set up safe power for it. If one runs a pellet stove, shut the stove down the way its manual says and let it cool first. If one powers a smoke or carbon monoxide alarm, put a working battery alarm nearby first. Use a battery work light. Test your non-contact voltage tester on something you know is live, then hold it at every box and along every cable you can see on both sides of the wall. It must stay silent and dark. Then test it on the live item again. If it signals at the wall, or you can't be sure it works, stop and call an electrician. It can't read through metal pipe or metal-covered cable, and silence doesn't prove there are no hidden wires. Find out where the water to the house shuts off, in case you hit a pipe. Do this whole check again every time you come back to the job.",
+      "text": "Turn off the breakers for this part of the basement and tape them off. Turn off every breaker on your electrician's list for this wall too. For an inside wall, turn off the breakers for the rooms on both sides. If a breaker you turn off also runs a sump pump, a freezer or medical equipment, stop until an electrician has set up safe power for it. If one runs a pellet stove, shut the stove down the way its manual says and let it cool first. If one powers a smoke or carbon monoxide alarm, put a working battery alarm nearby first. Use a battery work light. Test your non-contact voltage tester on something you know is live, then hold it at every box and along every cable you can see on both sides of the wall. It must stay silent and dark. Then test it on the live item again. If it signals at the wall, or you can't be sure it works, stop and call an electrician. It can't read through metal pipe or metal-covered cable, and silence doesn't prove there are no hidden wires. Find out where the water to the house shuts off, in case you hit a pipe. Do this whole check again every time you come back to the job.",
       "parts": [
         {
           "title": "Test for power",
@@ -240,14 +245,14 @@
         }
       ],
       "stop": [
-        "If one of them also runs a sump pump, a freezer or medical equipment, stop until an electrician has set up safe power for it.",
+        "If a breaker you turn off also runs a sump pump, a freezer or medical equipment, stop until an electrician has set up safe power for it.",
         "If it signals at the wall, or you can't be sure it works, stop and call an electrician."
       ],
       "image": "steps/insulate-wall/breakers-off.webp",
       "alt": "A gloved hand puts blue tape over switched-off breakers in an open breaker panel."
     },
     {
-      "text": "Clear the wall, then check the ceiling. Take down shelves, pictures, a television or a rail. Then shine the light along the top of the wall. Does the edge of the ceiling sit on the paneling, the trim or the strips behind them? If the ceiling has hanging tiles, is the metal strip along its edge fastened through the paneling? If the ceiling rests on or is fastened to any of these, or you can't tell, stop. Ask a carpenter to check it, and to support the ceiling if it needs it.",
+      "text": "Clear the wall, then check the ceiling. Take down shelves, pictures, a television or a rail. Then shine the light along the top of the wall. Does the edge of the ceiling sit on the paneling, the trim or the strips behind them? If the ceiling has hanging tiles, is the metal strip along its edge fastened through the paneling? If the ceiling rests on or is fastened to the paneling, trim or strips, or you can't tell, stop and ask a carpenter. They can support the ceiling if it needs it.",
       "parts": [
         {
           "title": "Check the ceiling",
@@ -255,7 +260,7 @@
         }
       ],
       "stop": [
-        "If the ceiling rests on or is fastened to any of these, or you can't tell, stop."
+        "If the ceiling rests on or is fastened to the paneling, trim or strips, or you can't tell, stop and ask a carpenter."
       ],
       "image": "steps/bedroom-check/wall-loads.webp",
       "alt": "A work light shines up at the line where a paneled wall meets the ceiling, with a shelf fixed to the wall."
@@ -280,7 +285,7 @@
       "caption": "The scrap block protects the wall."
     },
     {
-      "text": "Take a first look behind the paneling. Pick a corner, or a seam where two pieces meet, away from any box. Loosen that one edge about an inch, then look and smell behind it with the work light. Learn the stop list. Anything that isn't on your test results, such as glue, paint, plaster or black paper. Loose, pebble-like insulation. Water, stains, white crust, a musty smell or mold. A cable that isn't on your electrician's list, or a pipe nobody told you about. If you see anything on the stop list, stop, leave it alone, keep people out and call a pro. Don't sweep up anything that spills. If you see old drywall, stop here, even if it tested clear: press the edge back, tape it, and ask a drywall contractor to take it from there. Now see what holds the paneling on. If it has nails, go on. If it has screws, back them out. If it's stuck with glue that tested clear, try gentle pressure. If the glue won't let go, stop and call a contractor. Never use a heat gun, solvent or power saw, and never cut into the paneling: you can't see what is behind it.",
+      "text": "Take a first look behind the paneling. For big sheets, pick a corner, or a seam where two sheets meet. For planks, pick the one at the end of the wall, because planks often lock together. Stay away from any box. Loosen that one edge about an inch, then look and smell behind it with the work light. Learn the stop list. Anything that isn't on your test results, such as glue, paint, plaster or black paper. Loose, pebble-like insulation. Water, stains, white crust, a musty smell or mold. A cable that isn't on your electrician's list, or a pipe nobody told you about. Any cable that is melted, bare or damaged, even if it's on the list. A wall that is bowed, leaning or crumbling, or has a crack wider than a hairline (1/16 inch). Bare wood, metal studs, bare block or concrete, clear plastic and dry, fluffy insulation are fine. If you see anything on the stop list, stop, leave it alone, keep people out and call a pro. Don't sweep up anything that spills. For a cable, call an electrician, and leave the breakers off until they say otherwise. For a pipe, call a plumber. For water or mold, call a basement waterproofing contractor. For a damaged wall, call a structural engineer. For pebble-like insulation or anything untested, call a certified asbestos and lead professional. If you smell gas, leave and call your gas company from outside. When the pro has finished, tap \"Start over\" at the bottom of this page and pick this guide again before you do any more. If you see old drywall, stop here, even if it tested clear: press the edge back, tape it, and ask a drywall contractor to take it from there. Now see what holds the paneling on. If it has nails, go on. If it has screws, back them out. If it's stuck with glue that tested clear, try gentle pressure. If the glue won't let go, stop and call a contractor. Never use a heat gun, solvent or power saw, and never cut into the paneling: you can't see what is behind it.",
       "parts": [
         {
           "title": "The stop list",
@@ -289,6 +294,14 @@
         {
           "title": "If you find something",
           "from": "If you see anything on the stop list, stop, leave it alone, keep people out and call a pro."
+        },
+        {
+          "title": "Who to call",
+          "from": "For a cable, call an electrician, and leave the breakers off until they say otherwise."
+        },
+        {
+          "title": "If you find old drywall",
+          "from": "If you see old drywall, stop here, even if it tested clear: press the edge back, tape it, and ask a drywall contractor to take it from there."
         },
         {
           "title": "See what holds it on",
@@ -300,21 +313,28 @@
         "Loose, pebble-like insulation.",
         "Water, stains, white crust, a musty smell or mold.",
         "A cable that isn't on your electrician's list, or a pipe nobody told you about.",
+        "Any cable that is melted, bare or damaged, even if it's on the list.",
+        "A wall that is bowed, leaning or crumbling, or has a crack wider than a hairline (1/16 inch).",
         "If you see anything on the stop list, stop, leave it alone, keep people out and call a pro.",
         "Don't sweep up anything that spills.",
         "If you see old drywall, stop here, even if it tested clear: press the edge back, tape it, and ask a drywall contractor to take it from there.",
-        "If the glue won't let go, stop and call a contractor."
+        "If the glue won't let go, stop and call a contractor.",
+        "If you smell gas, leave and call your gas company from outside."
       ],
       "image": "steps/paneling-removal/first-look.webp",
       "alt": "A gloved hand holds one edge of the paneling about an inch off the wall while a work light shines into the gap.",
       "caption": "One edge, about an inch."
     },
     {
-      "text": "Take the paneling off, one piece at a time. For planks, start at the end you loosened and work along the wall. For big sheets, have a helper hold the sheet before you loosen the last nails. Pry beside each nail with the scrap block behind the bar, and look behind the piece before you pull it free. If you see anything from the stop list, or old drywall, stop. Never reach behind a loose piece. Where there is a box, ease the piece straight off over it. If a box or cable moves with the paneling, stop and call an electrician. Carry each piece to your pile before you start the next one, nails pointing down, and keep the pile out of the way out.",
+      "text": "Take the paneling off, one piece at a time. For planks, start at the end you loosened and work along the wall. For big sheets, have a helper hold the sheet before you loosen the last nails. Pry beside each nail with the scrap block behind the bar, and look behind the piece before you pull it free. If you see anything from the stop list, or old drywall, stop. Press the piece back and tape it. If it won't stay up, lower it with your helper, close the room and keep people out. For old drywall, call a drywall contractor. For anything else, use the list of who to call in the first look step. If you uncover a cable, stop prying and do the whole tester check on it. If the tester signals, or the cable has a metal cover the tester can't read through, stop and call an electrician. If a piece won't move, or is trapped behind the next wall's paneling, don't force it or cut it: stop and ask a carpenter. Never reach behind a loose piece. Where there is a box, ease the piece straight off over it. If a box or cable moves with the paneling, stop and call an electrician. Carry each piece to your pile before you start the next one, nails pointing down, and keep the pile out of the way out.",
       "parts": [
         {
           "title": "Look behind every piece",
           "from": "Pry beside each nail with the scrap block behind the bar, and look behind the piece before you pull it free."
+        },
+        {
+          "title": "If you uncover a cable",
+          "from": "If you uncover a cable, stop prying and do the whole tester check on it."
         },
         {
           "title": "Around a box",
@@ -327,13 +347,17 @@
       ],
       "stop": [
         "If you see anything from the stop list, or old drywall, stop.",
-        "If a box or cable moves with the paneling, stop and call an electrician."
+        "If a box or cable moves with the paneling, stop and call an electrician.",
+        "For old drywall, call a drywall contractor.",
+        "If you uncover a cable, stop prying and do the whole tester check on it.",
+        "If the tester signals, or the cable has a metal cover the tester can't read through, stop and call an electrician.",
+        "If a piece won't move, or is trapped behind the next wall's paneling, don't force it or cut it: stop and ask a carpenter."
       ],
       "image": "steps/paneling-removal/take-off.webp",
       "alt": "Two people seen from behind ease a loose sheet of paneling off a wall, with upright studs showing behind it."
     },
     {
-      "text": "Take off strips nailed across studs, if there are any. This is only for an inside wall framed with wood studs. On block or concrete, leave the strips up and tick this step. Take off only flat strips nailed to the front face of the studs, the same way you took off the trim. Leave any wood that runs diagonally, or is set into or between the studs: it may be holding the wall straight. If you can't tell which kind it is, leave it and call a carpenter. Never cut, move or remove a stud, post or beam.",
+      "text": "Take off strips nailed across studs, if there are any. This is only for an inside wall framed with wood studs. On block or concrete, leave the strips up and tick this step. Take off only flat strips nailed to the front face of the studs, the same way you took off the trim. Look behind each strip before you pry it. If a cable or pipe touches a strip or runs behind it, or a box is fastened to it, stop and call an electrician or a plumber. Leave any wood that runs diagonally, or is set into or between the studs: it may be holding the wall straight. If you can't tell whether a piece of wood is a flat strip or a brace, leave it and call a carpenter. Never cut, move or remove a stud, post or beam.",
       "parts": [
         {
           "title": "Which strips",
@@ -342,8 +366,9 @@
       ],
       "stop": [
         "Leave any wood that runs diagonally, or is set into or between the studs: it may be holding the wall straight.",
-        "If you can't tell which kind it is, leave it and call a carpenter.",
-        "Never cut, move or remove a stud, post or beam."
+        "If you can't tell whether a piece of wood is a flat strip or a brace, leave it and call a carpenter.",
+        "Never cut, move or remove a stud, post or beam.",
+        "If a cable or pipe touches a strip or runs behind it, or a box is fastened to it, stop and call an electrician or a plumber."
       ],
       "image": "steps/paneling-removal/strips-on-studs.webp",
       "alt": "A gloved hand pries a flat strip off the front of upright studs, while a short block set between two studs stays in place.",
@@ -355,7 +380,7 @@
       "alt": "A hammer resting on a scrap block pulls a nail out of the front of a wood stud."
     },
     {
-      "text": "What did you find? Look over the whole wall slowly with the light, then find your wall below. Block or concrete on an outside wall: leave any strips, plastic and insulation up, and go on to Prep a basement wall. Sound wood studs in an inside wall: go on to Hang drywall. Sound metal studs in an inside wall: go to the home screen, pick Hang drywall and choose metal studs. Studs in an outside wall: if it's dry, go to the home screen and pick Insulate a wall. Dry, fluffy insulation in an inside wall can stay where it is. For an inside wall made of block, ask your building department what it needs. If a stud is cut, cracked, rotted or missing, or any gap between studs is more than 24 inches, stop and call a carpenter. If there's a post, a beam or anything you don't recognize, stop and call a carpenter. If you see anything from the stop list, stop. Never cut, move or remove a stud, post or beam.",
+      "text": "What did you find? Look over the whole wall slowly with the light, then find your wall below. Block or concrete on an outside wall: leave any strips, plastic and insulation up, and go on to Prep a basement wall. Sound wood studs in an inside wall: go on to Hang drywall. Sound metal studs in an inside wall: go to the home screen, pick Hang drywall and choose metal studs. Studs in an outside wall, with nothing between them: if the wall is dry, go to the home screen and pick Insulate a wall. If there's already insulation between them, leave it, and ask your building department whether it can stay and what goes over it. If strips are nailed across studs in an outside wall, leave them and call a carpenter. Dry, fluffy insulation in an inside wall can stay where it is. For an inside wall made of block, ask your building department what it needs. If a stud is cut, cracked, rotted or missing, or any gap between studs is more than 24 inches, stop and call a carpenter. Don't count the doorway of an ordinary room door, or the wood across the top of it. If there's any other post or beam, or anything you don't recognize, stop and call a carpenter. If you see anything from the stop list, stop. Never cut, move or remove a stud, post or beam.",
       "parts": [
         {
           "title": "Go on to the next guide",
@@ -372,7 +397,7 @@
       ],
       "stop": [
         "If a stud is cut, cracked, rotted or missing, or any gap between studs is more than 24 inches, stop and call a carpenter.",
-        "If there's a post, a beam or anything you don't recognize, stop and call a carpenter.",
+        "If there's any other post or beam, or anything you don't recognize, stop and call a carpenter.",
         "If you see anything from the stop list, stop.",
         "Never cut, move or remove a stud, post or beam."
       ],
@@ -380,7 +405,7 @@
       "alt": "Two open walls side by side: a block wall with flat wood strips on it, and a wall of bare upright studs."
     },
     {
-      "text": "Clean up, and leave the wall safe. Wipe up dust with a damp cloth, or use the HEPA vacuum plugged into a circuit that is still on. Don't sweep. Fold the floor plastic inward with the dust inside, and bag it. Photograph the whole wall with a tape measure in the picture. Ask your local dump how it takes old wood with nails. If any wire is bare, damaged or waiting for an electrician, leave the power off and call one. If every wire is capped in its box and your electrician said it may be live, turn the power back on. Turn the heating back on and uncover the vents. If your building department wants to see the open wall, call them now. Ready for the next guide? Use the button for your wall at the bottom of this page. Another paneled wall? Tap \"Start again\" first, so the ticks from this wall don't count for that one.",
+      "text": "Clean up, and leave the wall safe. Wipe up dust with a damp cloth, or use the HEPA vacuum plugged into a circuit that is still on. Don't sweep. Fold the floor plastic inward with the dust inside, and bag it. Photograph the whole wall with a tape measure in the picture. Ask your local dump how it takes old wood with nails. If any wire is bare, damaged or waiting for an electrician, leave the power off and call one. If there's no wiring in or on this wall, turn the power back on. If there is, turn it back on only when your electrician has said it's safe. Turn the heating back on and uncover the vents. If your building department wants to see the open wall, call them now. Ready for the next guide? Use the button for your wall at the bottom of this page. Another paneled wall? Tap \"Start again\" to clear these ticks. Then tap \"Start over\" and pick this guide again, so it asks the safety questions about that wall.",
       "parts": [
         {
           "title": "Before the power goes back on",

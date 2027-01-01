@@ -514,6 +514,37 @@ describe('paneling-removal', () => {
     expect(decide(job(), { ...calmAnswers(job()), 'pry-bar-before': 'yes' }).verdict).toBe('try-it')
   })
 
+  test('a cable that only passes through is switched off, and tested once it shows', () => {
+    expect(step('Have your answers').text).toContain('which breaker turns it off')
+    expect(step('Turn off the breakers').text).toContain("every breaker on your electrician's list")
+    expect(stops('Take the paneling off')).toMatch(/uncover a cable, stop prying/)
+    expect(stops('Take off strips nailed across studs')).toMatch(/cable or pipe.*stop and call/)
+  })
+
+  test('no safety question can be answered the wrong way round', () => {
+    for (const q of job().questions.filter((q) => q.kind === 'safety')) {
+      expect(q.text).toContain("Don't count")
+      expect(q.text).not.toContain("hasn't")
+    }
+  })
+
+  test('a second wall gets its own safety questions', () => {
+    expect(step('Clean up').text).toContain('"Start over"')
+  })
+
+  test('the stop list covers damage, allows what is normal, and names who to call', () => {
+    const text = step('Take a first look').text
+    for (const phrase of ['melted, bare or damaged', 'bowed, leaning or crumbling', 'Bare wood', 'call an electrician', 'call a plumber', 'waterproofing contractor', 'structural engineer', 'smell gas', '"Start over"']) expect(text).toContain(phrase)
+  })
+
+  test('doorways, filled outside walls, shared walls and walls without wiring each get an answer', () => {
+    expect(step('What did you find?').text).toContain("Don't count the doorway")
+    expect(step('What did you find?').text).toContain("already insulation between them, leave it")
+    expect(stops('Know the words')).toContain('shared with another home')
+    expect(step('Clean up').text).toContain("no wiring in or on this wall, turn the power back on")
+    expect(stops('Take the paneling off')).toContain('call a drywall contractor')
+  })
+
   test('the guides around it send paneled walls here', () => {
     const title = job().title
     expect(find('basement-wall-prep').steps![0].text).toContain(title)
