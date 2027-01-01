@@ -17,6 +17,11 @@ export const WALL_STAGES: { title?: string; hint?: string; jobs: string[] }[] = 
     hint: 'Start here, before you buy or remove anything. If not, go to step 2.',
     jobs: ['bedroom-check'],
   },
+  {
+    title: 'Is there paneling on the wall?',
+    hint: 'If not, go to step 3.',
+    jobs: ['paneling-removal'],
+  },
   { jobs: ['basement-wall-prep'] },
   {
     title: 'Insulate it: pick one',

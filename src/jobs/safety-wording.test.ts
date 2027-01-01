@@ -7,7 +7,7 @@ test.each(['foam-board-wall', 'foam-stud-wall', 'paint-drywall'])('%s names wood
   expect(wording(id)).toMatch(/such as a [^.]*fireplace, or wood or pellet stove, [^.]*fan/)
 })
 
-test.each(['basement-wall-prep', 'foam-board-wall', 'foam-stud-wall', 'paint-drywall'])('%s covers stoves and alarms before the breakers go off', (id) => {
+test.each(['paneling-removal', 'basement-wall-prep', 'foam-board-wall', 'foam-stud-wall', 'paint-drywall'])('%s covers stoves and alarms before the breakers go off', (id) => {
   expect(wording(id)).toContain('If one runs a pellet stove, shut the stove down the way its manual says and let it cool first.')
   expect(wording(id)).toContain('If one powers a smoke or carbon monoxide alarm, put a working battery alarm nearby first.')
 })

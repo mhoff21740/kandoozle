@@ -48,6 +48,7 @@ describe('front page groups', () => {
       'drywall-patch-hole',
       'light-switch-replace',
       'bedroom-check',
+      'paneling-removal',
       'basement-wall-prep',
       'foam-board-wall',
       'foam-stud-wall',
@@ -61,12 +62,12 @@ describe('front page groups', () => {
   it('names the two groups and the choice', () => {
     const root = draw()
     expect([...root.querySelectorAll('h2')].map((h) => h.textContent)).toEqual(['Small jobs', 'Finish a basement wall'])
-    expect([...root.querySelectorAll('h3')].map((h) => h.textContent)).toEqual(['1. Will someone sleep in the room?', '3. Insulate it: pick one'])
+    expect([...root.querySelectorAll('h3')].map((h) => h.textContent)).toEqual(['1. Will someone sleep in the room?', '2. Is there paneling on the wall?', '4. Insulate it: pick one'])
   })
 
   it('numbers the wall guides, with the same number for the ones to pick from', () => {
     const badges = [...draw().querySelectorAll('.job-icon')].map((badge) => badge.textContent)
-    expect(badges).toEqual(['', '', '', '1', '2', '3', '3', '3', '4', '5', '6'])
+    expect(badges).toEqual(['', '', '', '1', '2', '3', '4', '4', '4', '5', '6', '7'])
   })
 
   it('lists only guides that exist', () => {

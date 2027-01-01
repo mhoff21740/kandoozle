@@ -403,7 +403,7 @@ describe('bedroom-check', () => {
 
   test('never claims a place has approved 2x3, and says which walls have no steps yet', () => {
     expect(JSON.stringify(job())).not.toContain('Washington County')
-    for (const phrase of ['window or door', 'finished ceiling', 'paneling']) expect(step('Read your result').text).toContain(phrase)
+    for (const phrase of ['window or outside door', 'finished ceiling', 'old drywall']) expect(step('Read your result').text).toContain(phrase)
   })
 
   // Each of these came from the standalone review of the finished text.
@@ -431,9 +431,9 @@ describe('bedroom-check', () => {
     expect(step('Make tonight safe').text).toContain('unplug it')
   })
 
-  test('leads to the wall prep, and every guide that starts on a wall sends bedrooms here', () => {
-    expect(job().next?.job).toBe('basement-wall-prep')
-    for (const id of ['basement-wall-prep', 'foam-board-wall', 'foam-stud-wall', 'insulate-wall']) expect(JSON.stringify(find(id))).toContain(job().title + ' guide')
+  test('leads to the paneling or the wall prep, and every guide that starts on a wall sends bedrooms here', () => {
+    expect([job().next?.job, job().orNext?.job]).toEqual(['paneling-removal', 'basement-wall-prep'])
+    for (const id of ['paneling-removal', 'basement-wall-prep', 'foam-board-wall', 'foam-stud-wall', 'insulate-wall']) expect(JSON.stringify(find(id))).toContain(job().title + ' guide')
   })
 })
 
@@ -451,6 +451,75 @@ test('batts in a 2x3 wall are optional, unfaced and sized for its depth', () => 
   for (const id of ['wood', 'metal']) {
     expect(forVariant(find('hang-drywall'), id)!.steps!.map((s) => s.text).join(' ')).toContain('empty unless your building department asked for unfaced batts')
   }
+})
+
+describe('paneling-removal', () => {
+  const find = (id: string) => jobFiles.map(([, j]) => j).find((j) => j.id === id)!
+  const job = () => find('paneling-removal')
+  const stepAt = (phrase: string) => job().steps!.findIndex((s) => s.text.startsWith(phrase))
+  const step = (phrase: string) => job().steps![stepAt(phrase)]
+  const stops = (phrase: string) => step(phrase).stop?.join(' ')
+
+  test('settles tests, power and the ceiling before the trim, and looks before taking it off', () => {
+    const order = ['Know the words', 'Have your answers', 'Make the room safe', 'Get yourself', 'Turn off the breakers', 'Clear the wall', 'Take the trim off', 'Take a first look', 'Take the paneling off', 'Take off strips nailed across studs', 'Pull the leftover nails', 'What did you find?', 'Clean up'].map(stepAt)
+    expect(order).toEqual([...order.keys()])
+    expect(job().steps).toHaveLength(order.length)
+  })
+
+  test('turns away walls no guide can finish, before anything is opened', () => {
+    for (const phrase of ['window or an outside door', 'finished ceiling above it', 'shower', 'garage']) expect(step('Know the words').text).toContain(phrase)
+    expect(stops('Know the words')).toMatch(/window or an outside door.*leave the paneling and trim on/)
+    expect(stops('Know the words')).toMatch(/needs outlets.*finished ceiling.*contractor/)
+  })
+
+  test('needs the test results, the building department and the electrician first', () => {
+    expect(stops('Have your answers')).toContain('If any answer is missing, stop')
+    for (const phrase of ['behind the paneling', 'permit', 'capped', 'every cable in the wall']) expect(step('Have your answers').text).toContain(phrase)
+  })
+
+  test('the ceiling check is in the steps, where a reader who is not sure can still see it', () => {
+    expect(stops('Clear the wall')).toMatch(/ceiling.*can't tell, stop/)
+    expect(job().questions.find((q) => q.id === 'structure')!.text).not.toMatch(/rest/)
+  })
+
+  test('old drywall, untested finds and stubborn glue stop at the first look', () => {
+    const text = stops('Take a first look')
+    for (const phrase of ['old drywall', "isn't on your test results", 'glue']) expect(text).toContain(phrase)
+    expect(step('Take a first look').text).toMatch(/Never use a heat gun, solvent or power saw/)
+  })
+
+  test('never lets a reader weaken the house', () => {
+    const rule = 'Never cut, move or remove a stud, post or beam.'
+    for (const phrase of ['Know the words', 'Take off strips nailed across studs', 'What did you find?']) expect(stops(phrase)).toContain(rule)
+    expect(step('Take off strips nailed across studs').text).toMatch(/front face/)
+    expect(stops('Take off strips nailed across studs')).toMatch(/diagonal.*between the studs/)
+  })
+
+  test('every find has somewhere to go', () => {
+    const text = step('What did you find?').text
+    for (const phrase of ['Prep a basement wall', 'Hang drywall', 'Insulate a wall', 'metal studs', 'inside wall made of block', 'fluffy insulation', 'carpenter', 'more than 24 inches']) expect(text).toContain(phrase)
+    expect(job().next?.job).toBe('basement-wall-prep')
+    expect(job().orNext?.job).toBe('hang-drywall/wood')
+  })
+
+  test('keeps people safe during and after the work', () => {
+    expect(stops('Make the room safe')).toMatch(/Nobody sleeps in this room/)
+    expect(step('Turn off the breakers').text).toContain('both sides')
+    expect(stops('Clean up')).toMatch(/bare, damaged or waiting for an electrician, leave the power off/)
+    expect(step('Clean up').text).toContain('"Start again"')
+  })
+
+  test('a first-timer practices first, and someone who has used a pry bar can try it', () => {
+    expect(decide(job(), calmAnswers(job())).verdict).toBe('practice-first')
+    expect(decide(job(), { ...calmAnswers(job()), 'pry-bar-before': 'yes' }).verdict).toBe('try-it')
+  })
+
+  test('the guides around it send paneled walls here', () => {
+    const title = job().title
+    expect(find('basement-wall-prep').steps![0].text).toContain(title)
+    expect(find('bedroom-check').steps!.at(-1)!.text).toContain(title)
+    expect(find('hang-drywall').steps!.find((s) => s.text.startsWith('If foam is behind the studs'))!.text).toContain('If an inside wall has no insulation')
+  })
 })
 
 describe('paint-drywall', () => {

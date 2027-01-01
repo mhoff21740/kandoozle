@@ -140,7 +140,7 @@
         "If it signals anywhere in the wall, stop and call an electrician."
       ],
       "image": "steps/hang-drywall/test-power.webp", "alt": "A hand holds a voltage tester next to the cable in an open box. Its light is off." },
-    { "text": "If foam is behind the studs, leave the spaces empty unless your building department asked for unfaced batts (insulation with no paper, foil or plastic). Don't add a vapor retarder, and skip the vapor retarder step. Otherwise: Check the insulation before you cover it. It should fill each space from top to bottom, be snug around boxes and pipes, and not be squashed or torn. Fill any bare spots with the same kind of insulation. Ask your building department whether someone must inspect the wall before it's closed.",
+    { "text": "If foam is behind the studs, leave the spaces empty unless your building department asked for unfaced batts (insulation with no paper, foil or plastic). Don't add a vapor retarder, and skip the vapor retarder step. Otherwise: Check the insulation before you cover it. It should fill each space from top to bottom, be snug around boxes and pipes, and not be squashed or torn. Fill any bare spots with the same kind of insulation. If an inside wall has no insulation, ask your building department whether it needs any. Ask your building department whether someone must inspect the wall before it's closed.",
       "parts": [
         { "title": "If there's no foam behind the studs", "from": "Otherwise: Check the insulation before you cover it." },
         { "title": "Ask about an inspection", "from": "Ask your building department whether someone must inspect the wall before it's closed." }

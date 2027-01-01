@@ -82,7 +82,8 @@
     }
   ],
   "notApplicable": [],
-  "next": { "job": "basement-wall-prep", "label": "Next: Prep a basement wall" },
+  "next": { "job": "paneling-removal", "label": "Paneling on the wall: Take off old paneling" },
+  "orNext": { "job": "basement-wall-prep", "label": "No paneling: Prep a basement wall" },
   "rules": [
     {
       "questionId": "way-out",
@@ -254,7 +255,7 @@
       "alt": "Two hands with a phone and a notepad in front of a basement wall."
     },
     {
-      "text": "Call a licensed electrician and plan the visits. Most rooms need about four, and some can be joined. Visit one is before anything comes off a wall: they make the outlets and switches safe. Visit two is before foam goes up: they take old boxes and cables off the block walls. Visit three is after the new frame is built and before it's covered: they run new wiring, including any linked alarms. Visit four is after painting: they fit the outlets, test everything and turn the power back on. Ask how many outlets the room must have, and where. Never pull paneling off a wall with an outlet, switch or light on it until the electrician says it's safe.",
+      "text": "Call a licensed electrician and plan the visits. Most rooms need about four, and some can be joined. Visit one is before anything comes off a wall: they make the outlets and switches safe. Ask them to cap the wires in their boxes, free any box the paneling holds in place, and list every cable in each wall. Visit two is before foam goes up: they take old boxes and cables off the block walls. Visit three is after the new frame is built and before it's covered: they run new wiring, including any linked alarms. Visit four is after painting: they fit the outlets, test everything and turn the power back on. Ask how many outlets the room must have, and where. Never pull paneling off a wall with an outlet, switch or light on it until the electrician says it's safe.",
       "parts": [
         { "title": "The four visits", "from": "Visit one is before anything comes off a wall: they make the outlets and switches safe." }
       ],
@@ -265,7 +266,7 @@
       "alt": "An electrician runs yellow cable through the holes in a stud frame."
     },
     {
-      "text": "Read your result. If your building department says the room can be a bedroom and nothing stopped you, it looks possible: go on, one wall at a time. If it can't be a bedroom, ask them what else the room may be used for. Anything that stopped you gets fixed by a professional first. Now look at your drawing and decide who does each wall. These guides can take you through a straight block or concrete wall with bare joists above it. They don't have steps yet for taking off paneling or old drywall, for a wall with a window or door, for a wall under a finished ceiling, or for the ceiling itself. Get a contractor for those, and agree on it before you uncover any wall, so you aren't left with a room nobody can finish. From the day the first wall is opened until the final inspection passes, nobody sleeps in this room, so plan another place to sleep.",
+      "text": "Read your result. If your building department says the room can be a bedroom and nothing stopped you, it looks possible: go on, one wall at a time. If it can't be a bedroom, ask them what else the room may be used for. Anything that stopped you gets fixed by a professional first. Now look at your drawing and decide who does each wall. These guides can take you through a straight block or concrete wall with bare joists above it, or an inside wall with sound studs. They don't have steps yet for old drywall, for a wall with a window or outside door, for a block or concrete wall under a finished ceiling, or for the ceiling itself. Get a contractor for those, and agree on it before you uncover any wall, so you aren't left with a room nobody can finish. From the day the first wall is opened until the final inspection passes, nobody sleeps in this room, so plan another place to sleep.",
       "parts": [
         { "title": "Decide who does each wall", "from": "Now look at your drawing and decide who does each wall." },
         { "title": "Plan where to sleep", "from": "From the day the first wall is opened until the final inspection passes, nobody sleeps in this room, so plan another place to sleep." }
@@ -277,9 +278,9 @@
       "alt": "A clean, bare block wall with a work light shining along it and a hand holding a phone photo beside it."
     },
     {
-      "text": "Before anyone sleeps here, come back to this list at the very end of the job. Nobody sleeps here, and this step stays unticked, until every line is true. The final inspection has passed. The power is on and the electrician has tested the outlets. Every smoke and carbon monoxide alarm sounds when you press its button. The window or outside door opens fully from the inside, and you've measured it again, because new drywall or trim can make it smaller. Nothing stands in front of it, and no air conditioner goes in it. The room stays warm enough without a portable heater. The paint has aired out for as long as the painting guide says. You've tested for radon again and the result is low enough. When you're ready to start on a bare block wall, tap \"Next: Prep a basement wall\" at the bottom of this page.",
+      "text": "Before anyone sleeps here, come back to this list at the very end of the job. Nobody sleeps here, and this step stays unticked, until every line is true. The final inspection has passed. The power is on and the electrician has tested the outlets. Every smoke and carbon monoxide alarm sounds when you press its button. The window or outside door opens fully from the inside, and you've measured it again, because new drywall or trim can make it smaller. Nothing stands in front of it, and no air conditioner goes in it. The room stays warm enough without a portable heater. The paint has aired out for as long as the painting guide says. You've tested for radon again and the result is low enough. When you're ready to start, use the buttons at the bottom of this page: Take off old paneling if the wall still has it, or Prep a basement wall if the block or concrete is already in view.",
       "parts": [
-        { "title": "To start the work now", "from": "When you're ready to start on a bare block wall, tap \"Next: Prep a basement wall\" at the bottom of this page." }
+        { "title": "To start the work now", "from": "When you're ready to start, use the buttons at the bottom of this page: Take off old paneling if the wall still has it, or Prep a basement wall if the block or concrete is already in view." }
       ],
       "stop": [
         "Nobody sleeps here, and this step stays unticked, until every line is true."
