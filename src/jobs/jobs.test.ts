@@ -660,6 +660,46 @@ test('neighbouring guides point to the 2x3 wall', () => {
   expect(find('basement-wall-prep').steps![0].text).toContain('finish this guide first')
 })
 
+describe('a wall with a window', () => {
+  const steps = (id: string, version?: string) => {
+    const job = jobFiles.map(([, j]) => j).find((j) => j.id === id)!
+    return (version ? forVariant(job, version)! : job).steps!
+  }
+
+  test('no drywall step has the reader fill a window with a strip', () => {
+    const adding = steps('hang-drywall', 'furring').filter((s) => s.text.includes('add another strip'))
+    expect(adding).toHaveLength(2)
+    for (const s of adding) expect(s.stop?.join(' '), s.text).toContain('Never put a strip across a window or door.')
+  })
+
+  test('guides that strip or cover a basement wall stop at a window before any work', () => {
+    for (const id of ['basement-wall-prep', 'foam-board-wall', 'foam-stud-wall']) {
+      expect(steps(id)[0].stop?.join(' '), id).toMatch(/has a window.*stop here.*contractor.*in writing/)
+      expect(jobFiles.find(([, j]) => j.id === id)![1].summary, id).toMatch(/Not for a wall with a window/)
+    }
+    expect(steps('basement-wall-prep')[0].stop?.join(' ')).toContain('even if the wall is already bare')
+    expect(steps('foam-board-wall').map((s) => s.text).join(' ')).not.toContain('each side of a window')
+  })
+
+  test('someone with bare foam already up is told how to keep it safe, in every guide they may reopen', () => {
+    for (const [id, version] of [['foam-board-wall'], ['foam-stud-wall'], ['insulate-wall', 'furring'], ['hang-drywall', 'furring']]) {
+      expect(steps(id, version).flatMap((s) => s.stop ?? []).join(' '), id).toMatch(/bare foam is already up on a basement wall with a window, keep flames.*building department today/)
+    }
+  })
+
+  test('an ordinary framed window is not a gap to fill with a stud', () => {
+    for (const id of ['wood', 'metal']) {
+      const spacing = steps('hang-drywall', id).find((s) => s.text.startsWith('Check the spacing'))!.text
+      expect(spacing).toContain("Don't count a window or the doorway of a room door, and never put a stud across one.")
+    }
+  })
+
+  test('the strip insulation guide stops only for a basement wall with a window', () => {
+    expect(steps('insulate-wall', 'furring').flatMap((s) => s.stop ?? []).join(' ')).toMatch(/basement wall with a window, stop.*contractor/)
+    for (const id of ['wood', 'metal']) expect(steps('insulate-wall', id).flatMap((s) => s.stop ?? []).join(' ')).not.toContain('with a window')
+  })
+})
+
 // Ticks are matched to steps by their wording (progress.ts).
 test('no version of a guide repeats a step’s wording', () => {
   for (const job of jobs) {

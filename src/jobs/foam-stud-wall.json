@@ -1,7 +1,7 @@
 {
   "id": "foam-stud-wall",
   "title": "Foam board and a 2x3 wall",
-  "summary": "Glue foam board to a bare, dry basement wall, then build a thin 2x3 wood frame in front of it, with room for new outlets and no screws through the foam.",
+  "summary": "Glue foam board to a bare, dry basement wall, then build a thin 2x3 wood frame in front of it, with room for new outlets and no screws through the foam. Not for a wall with a window.",
   "sources": [
     "Building Science Corporation, Info-511 Basement Insulation (foam on the wall, unfaced batts allowed in the frame, no interior vapor barrier): https://www.buildingscience.com/documents/information-sheets/basement-insulation",
     "Insulation Institute, estimated R-values for compressed batts (R-13 in a 2-1/2 inch space: about R-10; the maker's own number comes first): https://insulationinstitute.org/wp-content/uploads/2016/08/Compressed_R_values.pdf",
@@ -242,9 +242,17 @@
   ],
   "steps": [
     {
-      "text": "Know the words, and check this guide fits. Foam board is a stiff sheet of insulation. A stud wall is a frame of boards: the plates lie flat at the top and bottom, and the studs stand between them. On center means measured from the middle of one stud to the middle of the next. Joists are the beams that hold up the floor above. Plumb means straight up and down. Fireblocking is solid material that stops fire spreading through a hidden space. This guide is for one straight basement wall of block or poured concrete that has passed the Prep a basement wall guide, with a concrete floor, open joists overhead and a height of 10 feet or less. It isn't for a wall with a window or door, a finished ceiling, a shower or garage wall, foam thicker than 2 inches or more than one layer. The new frame holds only drywall: do not cut, move or remove any post, beam, joist or wall. Plan on a helper and several days.",
+      "text": "Know the words, and check this guide fits. Foam board is a stiff sheet of insulation. A stud wall is a frame of boards: the plates lie flat at the top and bottom, and the studs stand between them. On center means measured from the middle of one stud to the middle of the next. Joists are the beams that hold up the floor above. Plumb means straight up and down. Fireblocking is solid material that stops fire spreading through a hidden space. This guide is for one straight basement wall of block or poured concrete that has passed the Prep a basement wall guide, with a concrete floor, open joists overhead and a height of 10 feet or less. It isn't for a wall with a window or door, a finished ceiling, a shower or garage wall, foam thicker than 2 inches or more than one layer. If the wall has a window or an outside door, stop here. Ask a contractor to look at it before you buy anything. Ask what they would do around it, which parts you could do yourself, and what to leave alone. Get the answers in writing. Until then, leave that wall as it is. If bare foam is already up on a basement wall with a window, keep flames, heaters and people away, and call your building department today. The new frame holds only drywall: do not cut, move or remove any post, beam, joist or wall. Plan on a helper and several days.",
       "parts": [
         { "title": "Check this guide fits", "from": "This guide is for one straight basement wall of block or poured concrete that has passed the Prep a basement wall guide, with a concrete floor, open joists overhead and a height of 10 feet or less." }
+      ],
+      "stop": [
+        "If the wall has a window or an outside door, stop here.",
+        "Ask a contractor to look at it before you buy anything.",
+        "Ask what they would do around it, which parts you could do yourself, and what to leave alone.",
+        "Get the answers in writing.",
+        "Until then, leave that wall as it is.",
+        "If bare foam is already up on a basement wall with a window, keep flames, heaters and people away, and call your building department today."
       ],
       "image": "steps/foam-stud-wall/words.webp",
       "alt": "A finished 2x3 stud frame standing in front of blue foam board on a basement wall."

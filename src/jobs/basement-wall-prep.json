@@ -1,7 +1,7 @@
 {
   "id": "basement-wall-prep",
   "title": "Prep a basement wall",
-  "summary": "Take old furring strips and plastic off a concrete or block basement wall, and check it's dry and sound before anything new goes on.",
+  "summary": "Take old furring strips and plastic off a concrete or block basement wall, and check it's dry and sound before anything new goes on. Not for a wall with a window.",
   "sources": [
     "University of Minnesota Agricultural Extension Service, basement moisture publication (taped foil test, 24 to 48 hours): https://conservancy.umn.edu/server/api/core/bitstreams/1c70c7b6-cac7-4ba3-89d3-25f426b0a102/content",
     "This Old House, how to waterproof a basement (foil test: wet outside means humid air, wet behind means seepage): https://www.thisoldhouse.com/foundations/how-to-waterproof-a-basement",
@@ -149,9 +149,16 @@
   ],
   "steps": [
     {
-      "text": "Know the words, and check this guide fits. Furring strips are flat pieces of wood fixed to the wall. Block is a wall built from big hollow concrete blocks. A hairline crack is thinner than 1/16 inch. This guide is only for a basement wall of block or poured concrete, with the strips and plastic already in view. If someone will sleep in this basement room, do the Check a basement bedroom guide before this one. A wall that was always bare fits too: tick the steps about plastic, insulation, strips and nails, but do every look, the damp test, the rain check and the cleaning. It isn't for wood-framed walls, walls above ground, shower or garage walls, or a wall still covered by drywall. If paneling still covers it, do the Take off old paneling guide first. It ends with a bare wall, ready for the Put up continuous foam board guide. If the wall needs outlets, finish this guide first, then use Foam board and a 2x3 wall.",
+      "text": "Know the words, and check this guide fits. Furring strips are flat pieces of wood fixed to the wall. Block is a wall built from big hollow concrete blocks. A hairline crack is thinner than 1/16 inch. This guide is only for a basement wall of block or poured concrete, with the strips and plastic already in view. If someone will sleep in this basement room, do the Check a basement bedroom guide before this one. A wall that was always bare fits too: tick the steps about plastic, insulation, strips and nails, but do every look, the damp test, the rain check and the cleaning. It isn't for wood-framed walls, walls above ground, shower or garage walls, or a wall still covered by drywall. If the wall has a window, stop here, even if the wall is already bare. Ask a contractor to look at it before anything comes off or goes up. Ask what they would do around the window, which parts you could do yourself, and what to leave alone. Get the answers in writing. Until then, leave that wall as it is. If paneling still covers it, do the Take off old paneling guide first. It ends with a bare wall, ready for the Put up continuous foam board guide. If the wall needs outlets, finish this guide first, then use Foam board and a 2x3 wall.",
       "parts": [
         { "title": "Check this guide fits", "from": "This guide is only for a basement wall of block or poured concrete, with the strips and plastic already in view." }
+      ],
+      "stop": [
+        "If the wall has a window, stop here, even if the wall is already bare.",
+        "Ask a contractor to look at it before anything comes off or goes up.",
+        "Ask what they would do around the window, which parts you could do yourself, and what to leave alone.",
+        "Get the answers in writing.",
+        "Until then, leave that wall as it is."
       ],
       "image": "steps/basement-wall-prep/words.webp",
       "alt": "A block basement wall with upright wood strips and clear plastic behind them, below ground level."

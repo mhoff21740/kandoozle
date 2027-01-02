@@ -190,12 +190,19 @@
         "For a gas pipe, don't do this yourself: have a licensed gas fitter protect it."
       ],
       "image": "steps/hang-drywall/metal-plate.webp", "alt": "A hand holds a steel plate on the front of a metal stud, over the spot where a cable passes through.", "only": ["metal"] },
-    { "text": "Check the spacing. Measure from the left edge of one upright to the left edge of the next. It is usually 16 or 24 inches, and this decides how close your screws go. If any gap is more than 24 inches, stop and have a carpenter add support. Don't count the doorway of a room door.",
+    { "text": "Check the spacing. Measure from the left edge of one upright to the left edge of the next. It is usually 16 or 24 inches, and this decides how close your screws go. If any gap is more than 24 inches, stop and have a carpenter add support. Don't count a window or the doorway of a room door, and never put a stud across one.",
       "stop": [
-        "If any gap is more than 24 inches, stop and have a carpenter add support."
+        "If any gap is more than 24 inches, stop and have a carpenter add support.",
+        "Don't count a window or the doorway of a room door, and never put a stud across one."
       ],
       "image": "steps/hang-drywall/wood-spacing.webp", "alt": "A tape measure runs from the left edge of one stud to the left edge of the next.", "only": ["wood", "metal"] },
-    { "text": "Check the spacing. Measure from the left edge of one strip to the left edge of the next. It is usually 16 or 24 inches, and this decides how close your screws go. If any gap is more than 24 inches, add another strip, fixed like the others.", "image": "steps/hang-drywall/furring-spacing.webp", "alt": "A tape measure runs from the left edge of one strip to the left edge of the next.", "only": ["furring"] },
+    { "text": "Check the spacing. Measure from the left edge of one strip to the left edge of the next. It is usually 16 or 24 inches, and this decides how close your screws go. If any gap is more than 24 inches, add another strip, fixed like the others. Never put a strip across a window or door. If a gap that wide is a window or door, leave it open: a later step checks for wood around it. If bare foam is already up on a basement wall with a window, keep flames, heaters and people away, and call your building department today.",
+      "stop": [
+        "Never put a strip across a window or door.",
+        "If a gap that wide is a window or door, leave it open: a later step checks for wood around it.",
+        "If bare foam is already up on a basement wall with a window, keep flames, heaters and people away, and call your building department today."
+      ],
+      "image": "steps/hang-drywall/furring-spacing.webp", "alt": "A tape measure runs from the left edge of one strip to the left edge of the next.", "only": ["furring"] },
     { "text": "Measure the wall. Measure the width near the ceiling, in the middle and near the floor. Measure the height at both ends and in the middle. Write all six down. If they differ, the room isn't square, which is normal: always cut to the measurement where that piece will actually go.", "image": "steps/hang-drywall/measure-wall.webp", "alt": "Six tape measures on an open wall: three across its width and three from floor to ceiling." },
     { "text": "Draw the wall on paper and plan the sheets. Sideways (long edge across the uprights) usually means fewer joints. Every end of a sheet must land on the middle of an upright. If an end would miss, cut the sheet shorter so it lands there.", "image": "steps/hang-drywall/plan-on-paper.webp", "alt": "A pencil sketch of a wall with two rows of sheets, each ending on an upright." },
     { "text": "Plan the height, leaving a 1/4-inch gap at the floor so the board never soaks up water. On a 96-inch wall: top row 48 inches, gap 1/4, so cut the bottom row to 47-3/4 inches. On a taller wall, add another row and cut the lowest one. Keep 1/4 inch off concrete or block too. If foam is behind the studs in a basement, leave 1/2 inch instead, and cut the bottom row 1/4 inch shorter.",
@@ -212,7 +219,12 @@
         "If support is missing, stop and have a carpenter add it."
       ],
       "image": "steps/hang-drywall/wood-support.webp", "alt": "The outline of a sheet over a wall of studs, with both ends on the middle of a stud.", "only": ["wood", "metal"] },
-    { "text": "Check for something to screw into at every end of every sheet and at both corners of the wall. Long edges that run across the strips need nothing behind them. Where support is missing, add another strip, fixed like the others.", "image": "steps/hang-drywall/furring-support.webp", "alt": "The outline of a sheet over a wall of strips, with both ends on the middle of a strip.", "only": ["furring"] },
+    { "text": "Check for something to screw into at every end of every sheet and at both corners of the wall. Long edges that run across the strips need nothing behind them. Where support is missing, add another strip, fixed like the others. Never put a strip across a window or door. If support is missing around one, ask a contractor.",
+      "stop": [
+        "Never put a strip across a window or door.",
+        "If support is missing around one, ask a contractor."
+      ],
+      "image": "steps/hang-drywall/furring-support.webp", "alt": "The outline of a sheet over a wall of strips, with both ends on the middle of a strip.", "only": ["furring"] },
     { "text": "Check for plumb. Hold a level upright against each upright, the longer the level the better. The bubble should sit between the lines. The building industry accepts about 1/4 inch off over 8 feet. That is a guideline, not code. If it is off by more, stop and have a carpenter look.",
       "stop": [
         "If it is off by more, stop and have a carpenter look."
