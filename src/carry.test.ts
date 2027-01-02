@@ -26,7 +26,7 @@ test('clearing forgets everything', () => {
   expect(findPassed('insulate-wall', 'wood')).toBeUndefined()
 })
 
-test.each(['not json', 'null', '[]', '{"insulate-wall":5}', '{"insulate-wall":{"variant":"wood","date":"soon"}}'])(
+test.each(['not json', 'null', '[]', '{"insulate-wall":5}', '{"insulate-wall":{"variant":"wood","date":"soon"}}', '{"insulate-wall":{"variant":"wood","date":["2026-12-26"]}}'])(
   'damaged data %s finds nothing',
   (raw) => {
     localStorage.setItem(KEY, raw)
@@ -43,4 +43,13 @@ test('blocked storage is not an error', () => {
   expect(() => savePassed('insulate-wall', 'wood')).not.toThrow()
   expect(() => clearPassed()).not.toThrow()
   expect(findPassed('insulate-wall', 'wood')).toBeUndefined()
+})
+
+test('reads and writes the format the live site already uses', () => {
+  const raw = '{"insulate-wall":{"variant":"wood","date":"2026-12-26"}}'
+  localStorage.setItem(KEY, raw)
+  expect(findPassed('insulate-wall', 'wood')).toEqual({ variant: 'wood', date: '2026-12-26' })
+  localStorage.clear()
+  savePassed('insulate-wall', 'wood', new Date(2026, 11, 26))
+  expect(localStorage.getItem(KEY)).toBe(raw)
 })

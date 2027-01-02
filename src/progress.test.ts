@@ -48,3 +48,12 @@ test('blocked storage does not throw', () => {
   expect(() => saveProgress('a', ['One.'], {})).not.toThrow()
   expect(findProgress('a')).toBeUndefined()
 })
+
+test('reads and writes the format the live site already uses', () => {
+  const raw = '{"a/wood":{"done":["Cut."],"answers":{"q":"no"},"date":"2026-12-28"}}'
+  localStorage.setItem('nofeardiy-app:progress', raw)
+  expect(findProgress('a/wood')).toEqual({ done: ['Cut.'], answers: { q: 'no' }, date: '2026-12-28' })
+  localStorage.clear()
+  saveProgress('a/wood', ['Cut.'], { q: 'no' }, day)
+  expect(localStorage.getItem('nofeardiy-app:progress')).toBe(raw)
+})
