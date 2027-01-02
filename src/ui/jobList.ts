@@ -18,8 +18,13 @@ export const WALL_STAGES: { title?: string; hint?: string; jobs: string[] }[] = 
     jobs: ['bedroom-check'],
   },
   {
+    title: 'Does the wall have a window?',
+    hint: "If yes, do this before anything comes off the wall. If there's no window, go to step 3.",
+    jobs: ['window-wall-plan'],
+  },
+  {
     title: 'Is there paneling on the wall?',
-    hint: 'If not, go to step 3.',
+    hint: 'If not, go to step 4.',
     jobs: ['paneling-removal'],
   },
   { jobs: ['basement-wall-prep'] },

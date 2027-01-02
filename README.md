@@ -4,7 +4,7 @@
 
 **Try it: https://mhoff21740.github.io/kandoozle/**
 
-> **Status: live, with 12 picture guides.** The guides haven't been tested on real jobs yet.
+> **Status: live, with 13 picture guides.** The guides haven't been tested on real jobs yet.
 
 ## The problem
 
@@ -26,15 +26,16 @@ Most tutorials start after you've already decided to do it yourself. For a begin
 **Finish a basement wall**, in this order:
 
 1. Check a basement bedroom, if someone will sleep in the room
-2. Take off old paneling, if there is any
-3. Prep a basement wall
-4. Insulate it, one of three ways:
+2. Plan a wall around a basement window, if the wall has one
+3. Take off old paneling, if there is any
+4. Prep a basement wall
+5. Insulate it, one of three ways:
    - Put up continuous foam board
    - Foam board and a 2x3 wall
    - Insulate a wall that already has studs or furring strips
-5. Hang drywall, on wood studs, furring strips or metal studs
-6. Tape and mud drywall
-7. Prime and paint new drywall
+6. Hang drywall, on wood studs, furring strips or metal studs
+7. Tape and mud drywall
+8. Prime and paint new drywall
 
 ## How it works
 

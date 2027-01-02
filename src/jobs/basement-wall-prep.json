@@ -1,7 +1,7 @@
 {
   "id": "basement-wall-prep",
   "title": "Prep a basement wall",
-  "summary": "Take old furring strips and plastic off a concrete or block basement wall, and check it's dry and sound before anything new goes on. Not for a wall with a window.",
+  "summary": "Take old furring strips and plastic off a concrete or block basement wall, and check it's dry and sound before anything new goes on. If the wall has a window, do the Plan a wall around a basement window guide first.",
   "sources": [
     "University of Minnesota Agricultural Extension Service, basement moisture publication (taped foil test, 24 to 48 hours): https://conservancy.umn.edu/server/api/core/bitstreams/1c70c7b6-cac7-4ba3-89d3-25f426b0a102/content",
     "This Old House, how to waterproof a basement (foil test: wet outside means humid air, wet behind means seepage): https://www.thisoldhouse.com/foundations/how-to-waterproof-a-basement",
@@ -104,7 +104,7 @@
     "Brushing off white crust and carrying on. It's a sign of water.",
     "Trusting a damp test done in dry weather."
   ],
-  "goodEnough": "The wall is bare and flat, with no nails sticking out. It stayed dry behind the foil and after hard rain. Nothing on the stop list is there. Small chips and patched nail holes are fine.",
+  "goodEnough": "The wall is bare and flat, with no nails sticking out. It stayed dry behind the foil and after hard rain. Nothing on the stop list is there. Small chips and patched nail holes are fine. Pieces on your written list can stay at the window. The contractor checks behind them.",
   "comparisons": [
     {
       "caption": "Using the pry bar",
@@ -149,16 +149,13 @@
   ],
   "steps": [
     {
-      "text": "Know the words, and check this guide fits. Furring strips are flat pieces of wood fixed to the wall. Block is a wall built from big hollow concrete blocks. A hairline crack is thinner than 1/16 inch. This guide is only for a basement wall of block or poured concrete, with the strips and plastic already in view. If someone will sleep in this basement room, do the Check a basement bedroom guide before this one. A wall that was always bare fits too: tick the steps about plastic, insulation, strips and nails, but do every look, the damp test, the rain check and the cleaning. It isn't for wood-framed walls, walls above ground, shower or garage walls, or a wall still covered by drywall. If the wall has a window, stop here, even if the wall is already bare. Ask a contractor to look at it before anything comes off or goes up. Ask what they would do around the window, which parts you could do yourself, and what to leave alone. Get the answers in writing. Until then, leave that wall as it is. If paneling still covers it, do the Take off old paneling guide first. It ends with a bare wall, ready for the Put up continuous foam board guide. If the wall needs outlets, finish this guide first, then use Foam board and a 2x3 wall.",
+      "text": "Know the words, and check this guide fits. Furring strips are flat pieces of wood fixed to the wall. Block is a wall built from big hollow concrete blocks. A hairline crack is thinner than 1/16 inch. This guide is only for a basement wall of block or poured concrete, with the strips and plastic already in view. If someone will sleep in this basement room, do the Check a basement bedroom guide before this one. A wall that was always bare fits too: tick the steps about plastic, insulation, strips and nails, but do every look, the damp test, the rain check and the cleaning. It isn't for wood-framed walls, walls above ground, shower or garage walls, or a wall still covered by drywall. If the wall has a window, stop here, even if it's already bare, unless a contractor has given you a written list of what to leave alone. If not, do the Plan a wall around a basement window guide first. If paneling still covers the wall, do the Take off old paneling guide first. It ends with a bare wall, ready for the Put up continuous foam board guide. If the wall needs outlets, finish this guide first, then use Foam board and a 2x3 wall.",
       "parts": [
         { "title": "Check this guide fits", "from": "This guide is only for a basement wall of block or poured concrete, with the strips and plastic already in view." }
       ],
       "stop": [
-        "If the wall has a window, stop here, even if the wall is already bare.",
-        "Ask a contractor to look at it before anything comes off or goes up.",
-        "Ask what they would do around the window, which parts you could do yourself, and what to leave alone.",
-        "Get the answers in writing.",
-        "Until then, leave that wall as it is."
+        "If the wall has a window, stop here, even if it's already bare, unless a contractor has given you a written list of what to leave alone.",
+        "If not, do the Plan a wall around a basement window guide first."
       ],
       "image": "steps/basement-wall-prep/words.webp",
       "alt": "A block basement wall with upright wood strips and clear plastic behind them, below ground level."
@@ -238,7 +235,7 @@
       "alt": "Gloved hands lower a fluffy batt into an open trash bag beside a block wall."
     },
     {
-      "text": "Take the strips off, one at a time. Start with one strip in a corner for practice. If a strip is taller than you, have a helper hold it. Look behind each strip as it loosens. If you see a cable, pipe, glue that hasn't been tested, or anything else from the stop list, stop. If it has screws, back them out. If it has nails, slide the flat end of the pry bar behind the strip, right beside a nail. Put the scrap block between the bar and the wall, then push a little at a time and move to the next nail. Never pry on bare block. If it won't move, stop prying and shine the light behind its edges. If you see glue that hasn't been tested, or you can't tell, stop. If there's no glue, or it's tested and safe, split the strip beside the nail with the pry bar and take it off in pieces. Carry each strip to your wood pile, nails pointing down, before you start the next one.",
+      "text": "Take the strips off, one at a time. Leave any strip that touches the window's trim or lining, and anything on your written list. Start with one strip in a corner for practice. If a strip is taller than you, have a helper hold it. Look behind each strip as it loosens. If you see a cable, pipe, glue that hasn't been tested, or anything else from the stop list, stop. If it has screws, back them out. If it has nails, slide the flat end of the pry bar behind the strip, right beside a nail. Put the scrap block between the bar and the wall, then push a little at a time and move to the next nail. Never pry on bare block. If it won't move, stop prying and shine the light behind its edges. If you see glue that hasn't been tested, or you can't tell, stop. If there's no glue, or it's tested and safe, split the strip beside the nail with the pry bar and take it off in pieces. Carry each strip to your wood pile, nails pointing down, before you start the next one.",
       "parts": [
         { "title": "Loosen the strip", "from": "If it has screws, back them out." },
         { "title": "If it won't move", "from": "If it won't move, stop prying and shine the light behind its edges." },
@@ -246,7 +243,8 @@
       ],
       "stop": [
         "If you see a cable, pipe, glue that hasn't been tested, or anything else from the stop list, stop.",
-        "If you see glue that hasn't been tested, or you can't tell, stop."
+        "If you see glue that hasn't been tested, or you can't tell, stop.",
+        "Leave any strip that touches the window's trim or lining, and anything on your written list."
       ],
       "image": "steps/basement-wall-prep/pry-strip.webp",
       "alt": "A pry bar behind a wood strip, beside a nail, resting on a scrap block held against the block wall.",
@@ -271,7 +269,7 @@
       "alt": "A putty knife lifts a loose bit of old glue off a block wall."
     },
     {
-      "text": "Fourth look, now the whole wall is bare. Go over all of it slowly with the light. Step back and look along it from one end to see if it bows. If you see anything from the stop list, stop. If it's clear, photograph the whole wall in sections, with a tape measure in each picture.",
+      "text": "Fourth look, now the whole wall is bare. Go over all of it slowly with the light. Step back and look along it from one end to see if it bows. If you see anything from the stop list, stop. If it's clear, photograph the whole wall in sections, with a tape measure in each picture. Pieces on your written list can stay at the window. The contractor checks behind them.",
       "stop": [
         "If you see anything from the stop list, stop."
       ],
@@ -326,12 +324,13 @@
       "alt": "A putty knife presses gray patch into a nail hole, with a spray bottle and a vacuum on the floor."
     },
     {
-      "text": "Last look. Hold the work light close to the wall and compare every section with your photos. If a crack has grown, or there's anything from the stop list, stop. If the wall is clear, turn the power back on, unless a wire is damaged or waiting for an electrician. Bag the floor plastic with the dust folded inside. Leave the wall bare until your building department has answered you, and don't put plastic sheeting back up: it traps water in the wall.",
+      "text": "Last look. Hold the work light close to the wall and compare every section with your photos. If a crack has grown, or there's anything from the stop list, stop. If the wall is clear, turn the power back on, unless a wire is damaged or waiting for an electrician. Bag the floor plastic with the dust folded inside. Leave the wall bare until your building department has answered you, and don't put plastic sheeting back up: it traps water in the wall. If this wall has a window and the contractor's part isn't finished and checked, don't put up any foam: tap \"Start over\" and go back to the Plan a wall around a basement window guide.",
       "parts": [
         { "title": "If it's all clear", "from": "If the wall is clear, turn the power back on, unless a wire is damaged or waiting for an electrician." }
       ],
       "stop": [
-        "If a crack has grown, or there's anything from the stop list, stop."
+        "If a crack has grown, or there's anything from the stop list, stop.",
+        "If this wall has a window and the contractor's part isn't finished and checked, don't put up any foam: tap \"Start over\" and go back to the Plan a wall around a basement window guide."
       ],
       "image": "steps/basement-wall-prep/last-look.webp",
       "alt": "A clean, bare, patched block wall with a work light shining along it and a hand holding a phone photo beside it."

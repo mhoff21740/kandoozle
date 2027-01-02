@@ -403,7 +403,7 @@ describe('bedroom-check', () => {
 
   test('never claims a place has approved 2x3, and says which walls have no steps yet', () => {
     expect(JSON.stringify(job())).not.toContain('Washington County')
-    for (const phrase of ['window or outside door', 'finished ceiling', 'old drywall']) expect(step('Read your result').text).toContain(phrase)
+    for (const phrase of ['wall with an outside door', 'wall with a window', 'finished ceiling', 'old drywall']) expect(step('Read your result').text).toContain(phrase)
   })
 
   // Each of these came from the standalone review of the finished text.
@@ -433,7 +433,7 @@ describe('bedroom-check', () => {
 
   test('leads to the paneling or the wall prep, and every guide that starts on a wall sends bedrooms here', () => {
     expect([job().next?.job, job().orNext?.job]).toEqual(['paneling-removal', 'basement-wall-prep'])
-    for (const id of ['paneling-removal', 'basement-wall-prep', 'foam-board-wall', 'foam-stud-wall', 'insulate-wall']) expect(JSON.stringify(find(id))).toContain(job().title + ' guide')
+    for (const id of ['paneling-removal', 'basement-wall-prep', 'foam-board-wall', 'foam-stud-wall', 'insulate-wall', 'window-wall-plan']) expect(JSON.stringify(find(id))).toContain(job().title + ' guide')
   })
 })
 
@@ -467,8 +467,8 @@ describe('paneling-removal', () => {
   })
 
   test('turns away walls no guide can finish, before anything is opened', () => {
-    for (const phrase of ['window or an outside door', 'finished ceiling above it', 'shower', 'garage']) expect(step('Know the words').text).toContain(phrase)
-    expect(stops('Know the words')).toMatch(/window or an outside door.*leave the paneling and trim on/)
+    for (const phrase of ['has a window', 'outside door', 'finished ceiling above it', 'shower', 'garage']) expect(step('Know the words').text).toContain(phrase)
+    expect(stops('Know the words')).toMatch(/outside door.*leave the paneling and trim on/)
     expect(stops('Know the words')).toMatch(/needs outlets.*finished ceiling.*contractor/)
   })
 
@@ -672,13 +672,45 @@ describe('a wall with a window', () => {
     for (const s of adding) expect(s.stop?.join(' '), s.text).toContain('Never put a strip across a window or door.')
   })
 
-  test('guides that strip or cover a basement wall stop at a window before any work', () => {
-    for (const id of ['basement-wall-prep', 'foam-board-wall', 'foam-stud-wall']) {
-      expect(steps(id)[0].stop?.join(' '), id).toMatch(/has a window.*stop here.*contractor.*in writing/)
-      expect(jobFiles.find(([, j]) => j.id === id)![1].summary, id).toMatch(/Not for a wall with a window/)
+  const plan = 'Plan a wall around a basement window guide'
+  const find = (id: string) => jobs.find((j) => j.id === id)!
+  const stops = (id: string, start: string, version?: string) =>
+    steps(id, version).find((s) => s.text.startsWith(start))!.stop?.join(' ')
+
+  test('guides that strip or cover a basement wall send a window to the plan guide first', () => {
+    for (const id of ['basement-wall-prep', 'foam-board-wall', 'foam-stud-wall', 'paneling-removal']) {
+      expect(steps(id)[0].stop?.join(' '), id).toMatch(/has a window, stop here.*unless a contractor.*If not, do the Plan a wall around a basement window guide first/)
+      expect(find(id).summary, id).toContain(`If the wall has a window, do the ${plan} first.`)
     }
-    expect(steps('basement-wall-prep')[0].stop?.join(' ')).toContain('even if the wall is already bare')
+    expect(steps('basement-wall-prep')[0].stop?.join(' ')).toContain("even if it's already bare")
     expect(steps('foam-board-wall').map((s) => s.text).join(' ')).not.toContain('each side of a window')
+  })
+
+  test('a finished window part lets the reader go on, and its wiring does not stop them', () => {
+    for (const id of ['foam-board-wall', 'foam-stud-wall']) {
+      expect(steps(id)[0].stop?.join(' '), id).toContain("unless a contractor has finished the part around it and you've checked it")
+      const wiring = find(id).questions.find((q) => q.id === 'wiring')!
+      expect(wiring.text, id).toContain("Don't count wiring, boxes or outlets inside a finished window part")
+    }
+  })
+
+  test('an outside door still stops the 2x3 and paneling guides', () => {
+    for (const id of ['foam-stud-wall', 'paneling-removal']) {
+      expect(steps(id)[0].stop?.join(' '), id).toMatch(/If the wall has an outside door,[^.]*(stop here|doesn't fit)/)
+    }
+  })
+
+  test('clearing a wall leaves what the contractor listed, and sends window walls back', () => {
+    expect(stops('basement-wall-prep', 'Take the strips off')).toContain('your written list')
+    for (const start of ['Take the trim off', 'Take a first look', 'Take the paneling off']) {
+      expect(stops('paneling-removal', start), start).toContain('your written list')
+    }
+    expect(find('paneling-removal').goodEnough).toContain('your written list')
+    expect(find('basement-wall-prep').goodEnough).toContain('your written list')
+    expect(stops('basement-wall-prep', 'Last look')).toContain(plan)
+    expect(steps('paint-drywall').at(-1)!.text).toContain(plan)
+    expect(steps('bedroom-check').find((s) => s.text.startsWith('Read your result'))!.text).toContain(plan)
+    expect(steps('hang-drywall', 'furring').find((s) => s.text.startsWith('For a window or door'))!.text).toContain('stop your sheets at its edge')
   })
 
   test('someone with bare foam already up is told how to keep it safe, in every guide they may reopen', () => {
@@ -695,8 +727,40 @@ describe('a wall with a window', () => {
   })
 
   test('the strip insulation guide stops only for a basement wall with a window', () => {
-    expect(steps('insulate-wall', 'furring').flatMap((s) => s.stop ?? []).join(' ')).toMatch(/basement wall with a window, stop.*contractor/)
+    expect(steps('insulate-wall', 'furring').flatMap((s) => s.stop ?? []).join(' ')).toContain(`basement wall with a window, stop here and do the ${plan} first`)
     for (const id of ['wood', 'metal']) expect(steps('insulate-wall', id).flatMap((s) => s.stop ?? []).join(' ')).not.toContain('with a window')
+  })
+})
+
+describe('window-wall-plan', () => {
+  const find = (id: string) => jobs.find((j) => j.id === id)!
+  const job = () => find('window-wall-plan')
+  const stepAt = (start: string) => job().steps!.findIndex((s) => s.text.startsWith(start))
+  const stops = (start: string) => job().steps![stepAt(start)].stop?.join(' ')
+
+  test('tests, asks and signs before anything comes off, and checks after each person works', () => {
+    const order = ['Know the words', 'Check and measure', 'Get old materials tested', 'Call your building department', 'Find a contractor', 'Get it in writing', 'Clear and prep', 'Let the contractor', 'Build the rest', 'Do the last check'].map(stepAt)
+    expect(order).toEqual([...order.keys()])
+    expect(job().steps).toHaveLength(order.length)
+  })
+
+  test('keeps its red warnings', () => {
+    expect(stops('Get old materials tested')).toContain('Nothing comes off yet')
+    expect(stops('Find a contractor')).toContain("Don't build the window part yourself.")
+    expect(stops('Clear and prep')).toContain('written list')
+    expect(stops('Let the contractor')).toContain('No strip, stud or board may cross the window.')
+    expect(stops('Let the contractor')).toContain('No foam may show')
+    expect(stops('Build the rest')).toContain('across the window')
+    expect(job().steps![stepAt('Get it in writing')].text).toContain('written list of what you must leave alone')
+  })
+
+  test('names the other guides by their real titles, and leads to the paneling or the prep', () => {
+    const text = job().steps!.map((s) => s.text).join(' ')
+    for (const id of ['bedroom-check', 'paneling-removal', 'basement-wall-prep', 'foam-board-wall', 'foam-stud-wall', 'hang-drywall', 'tape-drywall', 'paint-drywall']) {
+      expect(text, id).toContain(find(id).title)
+    }
+    expect([job().next?.job, job().orNext?.job]).toEqual(['paneling-removal', 'basement-wall-prep'])
+    expect(decide(job(), calmAnswers(job())).verdict).toBe('try-it')
   })
 })
 

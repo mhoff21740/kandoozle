@@ -1,7 +1,7 @@
 {
   "id": "foam-board-wall",
   "title": "Put up continuous foam board",
-  "summary": "Glue unbroken foam board to a bare, dry basement wall, seal it, and screw wood strips through it so drywall has something to hold on to. Not for a wall with a window.",
+  "summary": "Glue unbroken foam board to a bare, dry basement wall, seal it, and screw wood strips through it so drywall has something to hold on to. If the wall has a window, do the Plan a wall around a basement window guide first.",
   "sources": [
     "Johns Manville, AP Foil foam board on basement walls, BID-0148 (this method: tight joints, upright wood strips up to 24 inches apart, fasteners every 24 inches and about 1 inch into the wall, 1/2-inch drywall over it, no other vapor barrier): https://jm.com/content/dam/jm/global/en/building-insulation/Files/BI%20Toolbox/BID-0148_AP_Foil_Residential_Installation_Instructions-Below_Grade_Interior_Walls.pdf",
     "Owens Corning, FOAMULAR NGX installation (clean, dry, flat wall, start in a corner, keep away from chimneys and heat, don't leave it bare): https://www.owenscorning.com/dms/10026629",
@@ -19,7 +19,7 @@
       "id": "wiring",
       "kind": "safety",
       "hazard": "electrical",
-      "text": "Is there any outlet, switch, light or electrical box on this wall, or any cable running along it, or do you need one here? Or does a cable come through the wall that a licensed electrician hasn't looked at and said is safe to work around?",
+      "text": "Is there any outlet, switch, light or electrical box on this wall, or any cable running along it, or do you need one here? Or does a cable come through the wall that a licensed electrician hasn't looked at and said is safe to work around? Don't count wiring, boxes or outlets inside a finished window part.",
       "why": "You will drill into this wall, and foam can't go flat over boxes or cables. Adding wiring later means tearing out the foam.",
       "stopGuidance": "Call an electrician first. Ask whether everything electrical can be moved off this wall, and tell them you'll be drilling into it. When their work is done and inspected, come back and answer again. If something has to stay, this guide doesn't fit: have a contractor and an electrician do this wall. If you only need new outlets, or your building department says this wall needs them, use the Foam board and a 2x3 wall guide.",
       "image": "signs/old-wiring.webp",
@@ -148,17 +148,14 @@
   ],
   "steps": [
     {
-      "text": "Know the words, and check this guide fits. Foam board is a stiff sheet of insulation. A joint is where two boards, or two blocks, meet. Furring strips are flat pieces of wood that the drywall gets screwed to. Sealant is a flexible paste that closes gaps. Plumb means straight up and down. This guide is only for a basement wall of block or poured concrete that has passed the Prep a basement wall guide. If someone will sleep in the room, do the Check a basement bedroom guide before this one. The wall has to be bare, which means no strips, plastic or insulation on it. Paint that was tested and is safe can stay, if the glue's label says it sticks to paint. This guide isn't for walls with outlets, switches or lights, or with a cable or pipe running along them. It isn't for wood-framed walls, walls above ground, shower or garage walls, foam thicker than 2 inches, or more than one layer. If the wall has a window, stop here. Ask a contractor to look at it before any foam goes up. Ask what they would do around the window, which parts you could do yourself, and what to leave alone. Get the answers in writing. Until then, leave that wall as it is. If bare foam is already up on a basement wall with a window, keep flames, heaters and people away, and call your building department today. This guide doesn't cover the wood on top of the wall (the rim joist), which needs its own insulation. Plan on a helper and more than one day.",
+      "text": "Know the words, and check this guide fits. Foam board is a stiff sheet of insulation. A joint is where two boards, or two blocks, meet. Furring strips are flat pieces of wood that the drywall gets screwed to. Sealant is a flexible paste that closes gaps. Plumb means straight up and down. This guide is only for a basement wall of block or poured concrete that has passed the Prep a basement wall guide. If someone will sleep in the room, do the Check a basement bedroom guide before this one. The wall has to be bare, which means no strips, plastic or insulation on it. Paint that was tested and is safe can stay, if the glue's label says it sticks to paint. This guide isn't for walls with outlets, switches or lights, or with a cable or pipe running along them. It isn't for wood-framed walls, walls above ground, shower or garage walls, foam thicker than 2 inches, or more than one layer. If the wall has a window, stop here unless a contractor has finished the part around it and you've checked it. If not, do the Plan a wall around a basement window guide first. Once it's finished, treat the wall on each side of that part as its own short wall, and never cross it. Unless a contractor has finished the part around the window: if bare foam is already up on a basement wall with a window, keep flames, heaters and people away, and call your building department today. This guide doesn't cover the wood on top of the wall (the rim joist), which needs its own insulation. Plan on a helper and more than one day.",
       "parts": [
         { "title": "Check this guide fits", "from": "This guide is only for a basement wall of block or poured concrete that has passed the Prep a basement wall guide." }
       ],
       "stop": [
-        "If the wall has a window, stop here.",
-        "Ask a contractor to look at it before any foam goes up.",
-        "Ask what they would do around the window, which parts you could do yourself, and what to leave alone.",
-        "Get the answers in writing.",
-        "Until then, leave that wall as it is.",
-        "If bare foam is already up on a basement wall with a window, keep flames, heaters and people away, and call your building department today."
+        "If the wall has a window, stop here unless a contractor has finished the part around it and you've checked it.",
+        "If not, do the Plan a wall around a basement window guide first.",
+        "Unless a contractor has finished the part around the window: if bare foam is already up on a basement wall with a window, keep flames, heaters and people away, and call your building department today."
       ],
       "image": "steps/foam-board-wall/words.webp",
       "alt": "A block basement wall half covered in blue foam board, with upright wood strips on top of the foam."

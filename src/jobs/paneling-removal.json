@@ -1,7 +1,7 @@
 {
   "id": "paneling-removal",
   "title": "Take off old paneling",
-  "summary": "Take old wood paneling and its trim off a basement wall, and find out what the wall needs next. Not for a wall with a window or an outside door, a shower or garage wall, or an outside wall that needs outlets under a finished ceiling.",
+  "summary": "Take old wood paneling and its trim off a basement wall, and find out what the wall needs next. If the wall has a window, do the Plan a wall around a basement window guide first. Not for a wall with an outside door, a shower or garage wall, or an outside wall that needs outlets under a finished ceiling.",
   "sources": [
     "U.S. EPA, Lead-Safe Renovations for DIYers (removing trim and opening walls can make lead dust; have homes built before 1978 tested): https://www.epa.gov/lead/lead-safe-renovations-diyers",
     "U.S. CPSC, Asbestos in the Home (old wall patching compounds; a professional should take the samples): https://www.cpsc.gov/safety-education/safety-guides/home/asbestos-home",
@@ -98,7 +98,7 @@
     "Reaching a hand behind loose paneling, where there may be nails or wires.",
     "Taking off every piece of wood behind the paneling. Some of it may be holding the wall up."
   ],
-  "goodEnough": "The paneling and trim are off, and nothing on the stop list is there. The floor is clear of nails, every wire is safe, and you know which guide or which pro comes next. Small dents and nail holes are fine.",
+  "goodEnough": "The paneling and trim are off, and nothing on the stop list is there. The floor is clear of nails, every wire is safe, and you know which guide or which pro comes next. Small dents and nail holes are fine. Pieces on your written list can stay at the window.",
   "comparisons": [
     {
       "caption": "Using the pry bar",
@@ -179,7 +179,7 @@
   ],
   "steps": [
     {
-      "text": "Know the words, and check this guide fits. Paneling is thin wood, in big sheets or planks, that covers a wall. Trim is the thin wood along its edges. Furring strips are flat pieces of wood the paneling may be nailed to. Studs are the uprights inside a framed wall. Block is a wall built from big hollow concrete blocks. An outside wall has soil or the outdoors behind it, and an inside wall has another room behind it. This guide is for a plain basement wall covered in paneling. If someone will sleep in this room, do the Check a basement bedroom guide before this one. A sound, dry inside wall can keep its paneling, so open it only if you need to. An inside wall with an ordinary room door is fine, but new drywall may not line up with the old door frame, so ask a carpenter about that first. If the wall has a window or an outside door, this guide doesn't fit: leave the paneling and trim on, and ask a contractor about that wall. It doesn't fit a shower or garage wall, a wall shared with another home, or paneling on a ceiling: leave those alone and ask your building department. If an outside wall needs outlets and has a finished ceiling above it, leave the paneling on and agree the work with a contractor first. Treat every inside wall as if it holds up the house. Never cut, move or remove a stud, post or beam.",
+      "text": "Know the words, and check this guide fits. Paneling is thin wood, in big sheets or planks, that covers a wall. Trim is the thin wood along its edges. Furring strips are flat pieces of wood the paneling may be nailed to. Studs are the uprights inside a framed wall. Block is a wall built from big hollow concrete blocks. An outside wall has soil or the outdoors behind it, and an inside wall has another room behind it. This guide is for a plain basement wall covered in paneling. If someone will sleep in this room, do the Check a basement bedroom guide before this one. A sound, dry inside wall can keep its paneling, so open it only if you need to. An inside wall with an ordinary room door is fine, but new drywall may not line up with the old door frame, so ask a carpenter about that first. If the wall has an outside door, this guide doesn't fit: leave the paneling and trim on, and ask a contractor about that wall. If the wall has a window, stop here unless a contractor has given you a written list of what to leave alone. If not, do the Plan a wall around a basement window guide first. This guide doesn't fit a shower or garage wall, a wall shared with another home, or paneling on a ceiling: leave those alone and ask your building department. If an outside wall needs outlets and has a finished ceiling above it, leave the paneling on and agree the work with a contractor first. Treat every inside wall as if it holds up the house. Never cut, move or remove a stud, post or beam.",
       "parts": [
         {
           "title": "Check this guide fits",
@@ -187,7 +187,7 @@
         },
         {
           "title": "Leave the paneling on",
-          "from": "If the wall has a window or an outside door, this guide doesn't fit: leave the paneling and trim on, and ask a contractor about that wall."
+          "from": "If the wall has an outside door, this guide doesn't fit: leave the paneling and trim on, and ask a contractor about that wall."
         },
         {
           "title": "The rule for inside walls",
@@ -195,8 +195,10 @@
         }
       ],
       "stop": [
-        "If the wall has a window or an outside door, this guide doesn't fit: leave the paneling and trim on, and ask a contractor about that wall.",
-        "It doesn't fit a shower or garage wall, a wall shared with another home, or paneling on a ceiling: leave those alone and ask your building department.",
+        "If the wall has an outside door, this guide doesn't fit: leave the paneling and trim on, and ask a contractor about that wall.",
+        "If the wall has a window, stop here unless a contractor has given you a written list of what to leave alone.",
+        "If not, do the Plan a wall around a basement window guide first.",
+        "This guide doesn't fit a shower or garage wall, a wall shared with another home, or paneling on a ceiling: leave those alone and ask your building department.",
         "If an outside wall needs outlets and has a finished ceiling above it, leave the paneling on and agree the work with a contractor first.",
         "Treat every inside wall as if it holds up the house.",
         "Never cut, move or remove a stud, post or beam."
@@ -266,7 +268,7 @@
       "alt": "A work light shines up at the line where a paneled wall meets the ceiling, with a shelf fixed to the wall."
     },
     {
-      "text": "Take the trim off. If paint or caulk sticks the trim to the wall, cut lightly along that line with the knife. Slide the flat end of the pry bar behind the trim, right beside a nail. Put the scrap block between the bar and the wall, then push a little at a time and move to the next nail. When the first top piece is loose, look at the ceiling before you take it off. If the ceiling moves, drops or cracks, stop, get out from under it and call a carpenter. Around a room door, take off only the flat trim. Leave the frame the door hangs in.",
+      "text": "Take the trim off. Leave the window's trim, any paneling that touches it, and anything on your written list. If paint or caulk sticks the trim to the wall, cut lightly along that line with the knife. Slide the flat end of the pry bar behind the trim, right beside a nail. Put the scrap block between the bar and the wall, then push a little at a time and move to the next nail. When the first top piece is loose, look at the ceiling before you take it off. If the ceiling moves, drops or cracks, stop, get out from under it and call a carpenter. Around a room door, take off only the flat trim. Leave the frame the door hangs in.",
       "parts": [
         {
           "title": "Watch the ceiling",
@@ -278,14 +280,15 @@
         }
       ],
       "stop": [
-        "If the ceiling moves, drops or cracks, stop, get out from under it and call a carpenter."
+        "If the ceiling moves, drops or cracks, stop, get out from under it and call a carpenter.",
+        "Leave the window's trim, any paneling that touches it, and anything on your written list."
       ],
       "image": "steps/paneling-removal/trim.webp",
       "alt": "A pry bar resting on a scrap block lifts a strip of trim away from the top of a paneled wall.",
       "caption": "The scrap block protects the wall."
     },
     {
-      "text": "Take a first look behind the paneling. For big sheets, pick a corner, or a seam where two sheets meet. For planks, pick the one at the end of the wall, because planks often lock together. Stay away from any box. Loosen that one edge about an inch, then look and smell behind it with the work light. Learn the stop list. Anything that isn't on your test results, such as glue, paint, plaster or black paper. Loose, pebble-like insulation. Water, stains, white crust, a musty smell or mold. A cable that isn't on your electrician's list, or a pipe nobody told you about. Any cable that is melted, bare or damaged, even if it's on the list. A wall that is bowed, leaning or crumbling, or has a crack wider than a hairline (1/16 inch). Bare wood, metal studs, bare block or concrete, clear plastic and dry, fluffy insulation are fine. If you see anything on the stop list, stop, leave it alone, keep people out and call a pro. Don't sweep up anything that spills. For a cable, call an electrician, and leave the breakers off until they say otherwise. For a pipe, call a plumber. For water or mold, call a basement waterproofing contractor. For a damaged wall, call a structural engineer. For pebble-like insulation or anything untested, call a certified asbestos and lead professional. If you smell gas, leave and call your gas company from outside. When the pro has finished, tap \"Start over\" at the bottom of this page and pick this guide again before you do any more. If you see old drywall, stop here, even if it tested clear: press the edge back, tape it, and ask a drywall contractor to take it from there. Now see what holds the paneling on. If it has nails, go on. If it has screws, back them out. If it's stuck with glue that tested clear, try gentle pressure. If the glue won't let go, stop and call a contractor. Never use a heat gun, solvent or power saw, and never cut into the paneling: you can't see what is behind it.",
+      "text": "Take a first look behind the paneling. Leave the window's trim, any paneling that touches it, and anything on your written list. For big sheets, pick a corner, or a seam where two sheets meet. For planks, pick the one at the end of the wall, because planks often lock together. Stay away from any box. Loosen that one edge about an inch, then look and smell behind it with the work light. Learn the stop list. Anything that isn't on your test results, such as glue, paint, plaster or black paper. Loose, pebble-like insulation. Water, stains, white crust, a musty smell or mold. A cable that isn't on your electrician's list, or a pipe nobody told you about. Any cable that is melted, bare or damaged, even if it's on the list. A wall that is bowed, leaning or crumbling, or has a crack wider than a hairline (1/16 inch). Bare wood, metal studs, bare block or concrete, clear plastic and dry, fluffy insulation are fine. If you see anything on the stop list, stop, leave it alone, keep people out and call a pro. Don't sweep up anything that spills. For a cable, call an electrician, and leave the breakers off until they say otherwise. For a pipe, call a plumber. For water or mold, call a basement waterproofing contractor. For a damaged wall, call a structural engineer. For pebble-like insulation or anything untested, call a certified asbestos and lead professional. If you smell gas, leave and call your gas company from outside. When the pro has finished, tap \"Start over\" at the bottom of this page and pick this guide again before you do any more. If you see old drywall, stop here, even if it tested clear: press the edge back, tape it, and ask a drywall contractor to take it from there. Now see what holds the paneling on. If it has nails, go on. If it has screws, back them out. If it's stuck with glue that tested clear, try gentle pressure. If the glue won't let go, stop and call a contractor. Never use a heat gun, solvent or power saw, and never cut into the paneling: you can't see what is behind it.",
       "parts": [
         {
           "title": "The stop list",
@@ -319,14 +322,15 @@
         "Don't sweep up anything that spills.",
         "If you see old drywall, stop here, even if it tested clear: press the edge back, tape it, and ask a drywall contractor to take it from there.",
         "If the glue won't let go, stop and call a contractor.",
-        "If you smell gas, leave and call your gas company from outside."
+        "If you smell gas, leave and call your gas company from outside.",
+        "Leave the window's trim, any paneling that touches it, and anything on your written list."
       ],
       "image": "steps/paneling-removal/first-look.webp",
       "alt": "A gloved hand holds one edge of the paneling about an inch off the wall while a work light shines into the gap.",
       "caption": "One edge, about an inch."
     },
     {
-      "text": "Take the paneling off, one piece at a time. For planks, start at the end you loosened and work along the wall. For big sheets, have a helper hold the sheet before you loosen the last nails. Pry beside each nail with the scrap block behind the bar, and look behind the piece before you pull it free. If you see anything from the stop list, or old drywall, stop. Press the piece back and tape it. If it won't stay up, lower it with your helper, close the room and keep people out. For old drywall, call a drywall contractor. For anything else, use the list of who to call in the first look step. If you uncover a cable, stop prying and do the whole tester check on it. If the tester signals, or the cable has a metal cover the tester can't read through, stop and call an electrician. If a piece won't move, or is trapped behind the next wall's paneling, don't force it or cut it: stop and ask a carpenter. Never reach behind a loose piece. Where there is a box, ease the piece straight off over it. If a box or cable moves with the paneling, stop and call an electrician. Carry each piece to your pile before you start the next one, nails pointing down, and keep the pile out of the way out.",
+      "text": "Take the paneling off, one piece at a time. Leave the window's trim, any paneling that touches it, and anything on your written list. For planks, start at the end you loosened and work along the wall. For big sheets, have a helper hold the sheet before you loosen the last nails. Pry beside each nail with the scrap block behind the bar, and look behind the piece before you pull it free. If you see anything from the stop list, or old drywall, stop. Press the piece back and tape it. If it won't stay up, lower it with your helper, close the room and keep people out. For old drywall, call a drywall contractor. For anything else, use the list of who to call in the first look step. If you uncover a cable, stop prying and do the whole tester check on it. If the tester signals, or the cable has a metal cover the tester can't read through, stop and call an electrician. If a piece won't move, or is trapped behind the next wall's paneling, don't force it or cut it: stop and ask a carpenter. Never reach behind a loose piece. Where there is a box, ease the piece straight off over it. If a box or cable moves with the paneling, stop and call an electrician. Carry each piece to your pile before you start the next one, nails pointing down, and keep the pile out of the way out.",
       "parts": [
         {
           "title": "Look behind every piece",
@@ -351,7 +355,8 @@
         "For old drywall, call a drywall contractor.",
         "If you uncover a cable, stop prying and do the whole tester check on it.",
         "If the tester signals, or the cable has a metal cover the tester can't read through, stop and call an electrician.",
-        "If a piece won't move, or is trapped behind the next wall's paneling, don't force it or cut it: stop and ask a carpenter."
+        "If a piece won't move, or is trapped behind the next wall's paneling, don't force it or cut it: stop and ask a carpenter.",
+        "Leave the window's trim, any paneling that touches it, and anything on your written list."
       ],
       "image": "steps/paneling-removal/take-off.webp",
       "alt": "Two people seen from behind ease a loose sheet of paneling off a wall, with upright studs showing behind it."
