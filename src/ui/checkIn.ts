@@ -1,5 +1,5 @@
 import type { Answer, Job } from '../types'
-import { element, picture } from './dom'
+import { backToJobs, element, picture } from './dom'
 
 const LABELS: Record<Answer, string> = { yes: 'Yes', no: 'No', 'not-sure': 'Not sure' }
 const SAFETY_CHOICES: Answer[] = ['yes', 'no', 'not-sure']
@@ -35,11 +35,7 @@ export function renderCheckIn(
   }
 
   function backControl(): HTMLElement {
-    if (index === 0) {
-      const link = element('a', 'Back to jobs', 'back')
-      link.href = '#/'
-      return link
-    }
+    if (index === 0) return backToJobs()
     const button = element('button', 'Back', 'back')
     button.type = 'button'
     button.addEventListener('click', () => {

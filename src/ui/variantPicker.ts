@@ -1,5 +1,5 @@
 import type { Job } from '../types'
-import { element } from './dom'
+import { backToJobs, element } from './dom'
 
 // Shown before the check-in for jobs that come in more than one version.
 export function renderVariantPicker(root: HTMLElement, job: Job): void {
@@ -12,13 +12,11 @@ export function renderVariantPicker(root: HTMLElement, job: Job): void {
     item.append(link)
     list.append(item)
   }
-  const back = element('a', 'Back to jobs', 'back')
-  back.href = '#/'
   root.replaceChildren(
     element('p', job.title, 'progress'),
     element('p', job.summary),
     element('h1', 'What kind of wall is it?'),
     list,
-    back,
+    backToJobs(),
   )
 }

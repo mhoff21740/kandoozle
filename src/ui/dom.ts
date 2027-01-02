@@ -31,3 +31,9 @@ export function picture(path: string, alt: string, className?: string): HTMLImag
   image.setAttribute('loading', 'lazy')
   return image
 }
+
+export function backToJobs(): HTMLAnchorElement {
+  const link = element('a', 'Back to jobs', 'back')
+  link.href = '#/'
+  return link
+}

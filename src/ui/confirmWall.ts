@@ -1,5 +1,5 @@
 import type { Question } from '../types'
-import { element } from './dom'
+import { backToJobs, element } from './dom'
 
 // Replaces questions the reader already passed in the guide before with one screen about today.
 export function renderConfirmWall(
@@ -22,7 +22,5 @@ export function renderConfirmWall(
     })
     buttons.append(button)
   }
-  const back = element('a', 'Back to jobs', 'back')
-  back.href = '#/'
-  root.replaceChildren(element('h1', copy.heading), element('p', checked, 'why'), list, buttons, back)
+  root.replaceChildren(element('h1', copy.heading), element('p', checked, 'why'), list, buttons, backToJobs())
 }
