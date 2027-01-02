@@ -28,3 +28,13 @@ dist-ssr
 
 # Local assistant settings: never publish
 .claude/
+
+# Codebase map made by graphify: local only
+graphify-out/
+
+# Private planning notes and review reports: local only
+/bedroom_review_findings.md
+/concepts_brief.md
+/window_wall_brief.md
+/window_wall_questions.md
+/*_report.md
