@@ -5,7 +5,7 @@ import { element, picture } from './dom'
 import { icon } from './icons'
 
 const DISCLAIMER =
-  'This is general guidance, not professional advice. Rules and conditions vary, so follow local codes and the maker’s instructions.'
+  'This is general guidance, not professional advice. If you’re unsure about anything, contact the right professional before you go on. Rules and conditions vary, so follow local codes and the maker’s instructions.'
 
 function section(title: string, ...content: HTMLElement[]): HTMLElement {
   const box = element('section')

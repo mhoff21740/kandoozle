@@ -5,7 +5,7 @@ import type { Decision, Verdict } from '../types'
 import { renderVerdict } from './verdictPage'
 
 const job = jobs.find((j) => j.id === 'drywall-cut-fit')!
-const DISCLAIMER = 'general guidance, not professional advice'
+const DISCLAIMER = 'general guidance, not professional advice. If you’re unsure about anything, contact the right professional'
 
 function draw(decision: Decision): HTMLElement {
   const root = document.createElement('div')

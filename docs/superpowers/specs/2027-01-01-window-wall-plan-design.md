@@ -1,6 +1,6 @@
 # Design: Plan a wall around a basement window
 
-Status: version 4, 2027-01-01. The owner approved the outline (version 2), and its safety fix is live. This version has the guide's full wording, changed after review. The owner approved it, and it is built on the `window-wall-plan` branch with its pictures. It isn't published.
+Status: version 4, 2027-01-01. The owner approved the outline (version 2), and its safety fix is live. This version has the guide's full wording, changed after review. The owner approved it, and it is built on the `window-wall-plan` branch with its pictures. The owner published it on 2027-01-01 before a tradesperson had checked it.
 
 ## Why
 
