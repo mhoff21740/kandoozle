@@ -20,6 +20,10 @@ describe('job files', () => {
     expect(jobFiles.length).toBeGreaterThan(0)
   })
 
+  test('every file is named after its job id', () => {
+    expect(jobFiles.map(([file]) => file)).toEqual(jobFiles.map(([, job]) => `./${job.id}.json`))
+  })
+
   test('includes the patch-a-small-hole job', () => {
     expect(jobFiles.map(([, job]) => job.id)).toContain('drywall-patch-hole')
   })
