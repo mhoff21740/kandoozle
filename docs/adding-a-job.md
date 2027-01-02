@@ -15,7 +15,7 @@ Copy an existing job file, rename it (for example `toilet-flapper.json`), and ch
 
 | Field | What it is |
 |---|---|
-| `id` | Short name used in the web address. Lowercase with dashes, different from every other job |
+| `id` | Short name used in the web address. Lowercase with dashes, different from every other job. The file name must match it |
 | `title`, `summary` | The job list shows the title. The first screen after a tap shows both |
 | `sources` | Real pages or manuals the advice comes from. At least one |
 | `questions` | 3 to 7 questions, including at least one safety question |
@@ -49,7 +49,7 @@ If you reword one of those sentences in `text`, change it here too. The tests te
 
 ### Pictures
 
-Every step and every tool needs a picture, or the tests fail. Save them as `.webp` files under `public/` (`steps/<job id>/`, `tools/`, `signs/`, `compare/`) and write the path without `public/`, like `tools/dust-mask.webp`. The prompts used so far are in [step-image-prompts.md](step-image-prompts.md). Check each generated picture by eye: a backwards one teaches the mistake.
+Every step and every tool needs a picture, or the tests fail. Save them as `.webp` files under `public/` (`steps/<job id>/`, `tools/`, `signs/`, `compare/`) and write the path without `public/`, like `tools/dust-mask.webp`. The prompts used so far are in the files in `docs/` whose names end in `image-prompts.md`: one for most guides, and [step-image-prompts.md](step-image-prompts.md) for the first ones. Check each generated picture by eye: a backwards one teaches the mistake.
 
 ## Reading errors
 
@@ -58,6 +58,8 @@ Run `npm test`. Problems with a job are written in plain English and name the jo
 > toilet-flapper: the hazard 'gas' isn't covered. Add a safety question about it, or add a 'notApplicable' entry with a reason.
 
 An error mentioning `JSON` or `Unexpected token` usually means a missing comma or quote near the line it points to.
+
+On Windows, if every test file fails at once with `reading 'config'`, the terminal opened the folder as `c:` instead of `C:`. Run `cd "C:\path\to\the\project"` with a capital C and try again.
 
 ## Step wording and saved ticks
 
