@@ -35,17 +35,35 @@ function canResume(job: Job, saved: Progress): boolean {
   )
 }
 
+// One reader's visit to one guide.
+interface Visit {
+  root: HTMLElement
+  jobs: Job[]
+  found: Job // as it is in the job list
+  job: Job // the chosen version of it
+  variantId?: string
+  key: string // the job's address, and what its answers are saved under
+  store: AnswerStore
+}
+
+function openResult({ key, store }: Visit, answers: Record<string, Answer>): void {
+  store.set(key, answers)
+  window.location.hash = `#/job/${key}/result`
+}
+
+// The reader reported a danger, or may have. Keeps the ticks, but nothing answered before may open the guide again.
+function forget({ key, store }: Visit): void {
+  clearPassed()
+  store.delete(key)
+  const done = findProgress(key)?.done
+  if (done) saveProgress(key, done, {})
+}
+
+const isCovered = (q: Question) => q.kind === 'safety' && q.coveredBy !== undefined
+
 // Runs the check-in, first offering to confirm what the guide before this one already asked.
-function startCheckIn(
-  root: HTMLElement,
-  job: Job,
-  found: Job,
-  jobs: Job[],
-  variantId: string | undefined,
-  onDone: (answers: Record<string, Answer>) => void,
-  forget: () => void, // the reader reported a danger, or may have
-): void {
-  const isCovered = (q: Question) => q.kind === 'safety' && q.coveredBy !== undefined
+function startCheckIn(visit: Visit): void {
+  const { root, jobs, found, job, variantId, key } = visit
   const ask = (questions: Question[], alreadyNo: Question[]) =>
     renderCheckIn(
       root,
@@ -55,9 +73,11 @@ function startCheckIn(
         // Remember a pass only when the guide after this one can use it.
         const next = jobs.find((j) => j.id === found.next?.job)
         if (next?.questions.some(isCovered) && decide(job, answers).verdict !== 'stop') savePassed(found.id, variantId)
-        onDone(answers)
+        const done = findProgress(key)?.done
+        if (done) saveProgress(key, done, answers)
+        openResult(visit, answers)
       },
-      forget,
+      () => forget(visit),
     )
 
   // Read the plain job list: forVariant rewrites the next link.
@@ -75,10 +95,58 @@ function startCheckIn(
     if (noneTrue) {
       ask(job.questions.filter((q) => !isCovered(q)), covered)
     } else {
-      forget()
+      forget(visit)
       ask(job.questions, [])
     }
   })
+}
+
+// Welcomes back a reader whose saved work still fits; everyone else gets the check-in.
+function showCheckIn(visit: Visit): void {
+  const { root, job, key } = visit
+  const saved = findProgress(key)
+  if (!saved || !canResume(job, saved)) {
+    startCheckIn(visit)
+    return
+  }
+  const steps = job.steps ?? []
+  const count = steps.filter((step) => saved.done.includes(step.text)).length
+  renderConfirmWall(
+    root,
+    job.questions.filter((q) => q.kind === 'safety'),
+    `You last worked on this on ${longDate(saved.date)}. You have done ${count} of ${steps.length} steps.`,
+    (noneTrue) => {
+      if (noneTrue) {
+        resumeKey = key
+        openResult(visit, saved.answers) // not saved again, so the date stays
+      } else {
+        forget(visit)
+        startCheckIn(visit)
+      }
+    },
+    { heading: 'Welcome back. Is any of this true today?', other: 'Yes or not sure' },
+  )
+}
+
+function showResult(visit: Visit): void {
+  const { root, jobs, found, job, key, store } = visit
+  const answers = store.get(key)
+  if (!answers) {
+    // Refreshed, or opened a result link directly: there's nothing to show, so start the check-in.
+    window.location.replace(`#/job/${key}`)
+    showCheckIn(visit)
+    return
+  }
+  // forVariant adds this version to the next link; a next job without versions takes its plain address.
+  const isPlainNext = found.next && !jobs.find((j) => j.id === found.next!.job)?.variants
+  renderVerdict(root, isPlainNext ? { ...job, next: found.next } : job, decide(job, answers), {
+    done: findProgress(key)?.done ?? [],
+    onChange: (done) => saveProgress(key, done, answers),
+  })
+  if (resumeKey === key) {
+    resumeKey = undefined
+    root.querySelector('.steps li:not(.done)')?.scrollIntoView?.()
+  }
 }
 
 // Decides which screen to draw for the current web address.
@@ -94,73 +162,8 @@ export function renderApp(root: HTMLElement, hash: string, jobs: Job[], store: A
     renderVariantPicker(root, found)
     return
   }
-  // The job's address, and the key its answers are saved under.
   const key = found.variants ? `${job.id}/${route.variantId}` : job.id
-  if (route.screen === 'checkin') {
-    const finish = (answers: Record<string, Answer>) => {
-      store.set(key, answers)
-      window.location.hash = `#/job/${key}/result`
-    }
-    // Keeps the ticks, but nothing answered before may open the guide again.
-    const forget = () => {
-      clearPassed()
-      store.delete(key)
-      const done = findProgress(key)?.done
-      if (done) saveProgress(key, done, {})
-    }
-    const checkIn = () =>
-      startCheckIn(
-        root,
-        job,
-        found,
-        jobs,
-        route.variantId,
-        (answers) => {
-          const done = findProgress(key)?.done
-          if (done) saveProgress(key, done, answers)
-          finish(answers)
-        },
-        forget,
-      )
-    const saved = findProgress(key)
-    if (!saved || !canResume(job, saved)) {
-      checkIn()
-      return
-    }
-    const steps = job.steps ?? []
-    const count = steps.filter((step) => saved.done.includes(step.text)).length
-    renderConfirmWall(
-      root,
-      job.questions.filter((q) => q.kind === 'safety'),
-      `You last worked on this on ${longDate(saved.date)}. You have done ${count} of ${steps.length} steps.`,
-      (noneTrue) => {
-        if (noneTrue) {
-          resumeKey = key
-          finish(saved.answers)
-        } else {
-          forget()
-          checkIn()
-        }
-      },
-      { heading: 'Welcome back. Is any of this true today?', other: 'Yes or not sure' },
-    )
-    return
-  }
-  const answers = store.get(key)
-  if (!answers) {
-    // Refreshed, or opened a result link directly: there's nothing to show, so start the check-in.
-    window.location.replace(`#/job/${key}`)
-    renderApp(root, `#/job/${key}`, jobs, store)
-    return
-  }
-  // forVariant adds this version to the next link; a next job without versions takes its plain address.
-  const isPlainNext = found.next && !jobs.find((j) => j.id === found.next!.job)?.variants
-  renderVerdict(root, isPlainNext ? { ...job, next: found.next } : job, decide(job, answers), {
-    done: findProgress(key)?.done ?? [],
-    onChange: (done) => saveProgress(key, done, answers),
-  })
-  if (resumeKey === key) {
-    resumeKey = undefined
-    root.querySelector('.steps li:not(.done)')?.scrollIntoView?.()
-  }
+  const visit: Visit = { root, jobs, found, job, variantId: route.variantId, key, store }
+  if (route.screen === 'checkin') showCheckIn(visit)
+  else showResult(visit)
 }

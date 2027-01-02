@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { beforeEach, expect, test, describe } from 'vitest'
+import { beforeEach, expect, test, describe, vi } from 'vitest'
 import { jobs } from './jobs'
 import { renderApp } from './app'
 import { findProgress, saveProgress } from './progress'
@@ -305,6 +305,23 @@ describe('saved progress', () => {
     const readiness = guide.questions.find((q) => q.kind === 'readiness')!
     saveProgress(key, [first], { ...allNo, [readiness.id]: 'not-sure' })
     expect(open(`#/job/${key}`).root.textContent).toContain('Question 1 of')
+  })
+
+  test('a returning reader lands on their first unticked step, once', () => {
+    const scroll = vi.fn()
+    Element.prototype.scrollIntoView = scroll
+    try {
+      saveProgress(key, [first], allNo)
+      const welcomeBack = open(`#/job/${key}`)
+      welcomeBack.click('No, none of these')
+      const { root } = open(`#/job/${key}/result`, welcomeBack.store)
+      expect(scroll).toHaveBeenCalledTimes(1)
+      expect(scroll.mock.contexts[0]).toBe(root.querySelector('.steps li:not(.done)'))
+      open(`#/job/${key}/result`, welcomeBack.store)
+      expect(scroll).toHaveBeenCalledTimes(1)
+    } finally {
+      delete (Element.prototype as Partial<Element>).scrollIntoView
+    }
   })
 
   test('wood ticks do not appear for metal', () => {
